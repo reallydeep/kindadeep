@@ -1,23 +1,104 @@
 {
- "generated_utc": "2026-11-29T13:24:19Z",
- "count": 48,
+ "generated_utc": "2026-11-29T21:23:15Z",
+ "count": 45,
  "items": [
   {
-   "id": "f2262b71cd452df7eba455cf2571d660",
-   "url": "https://t.me/OSINTWarfare/8273",
+   "id": "2ba3485364b6b877f8674043ab58ad19",
+   "url": "https://t.me/MenchOsint/564",
    "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇯🇵\n🇷🇺\n⚡️\n— Japan will deploy Type-25 Hyper Velocity Gliding Projectile (HVGP) systems at the Kamifurano military base on Hokkaido in December, bringing them within close proximity of the Russian Kuril Islands.\nThe systems are designed to strike enemy ships and forces attempting to land on Japanese islands. This will mark the first deployment of Type-25 systems in northern Japan, close to the Russian border.\nA unit has already been deployed at the Fuji base, while another is scheduled to be stationed on the island of Kyushu by March 2027.\n@OSINTWarfare",
-   "timestamp": "2026-11-29T12:52:31+00:00",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n⚡\nIRGC Navy says three oil tankers caught fire today in the Strait of Hormuz.",
+   "timestamp": "2026-11-29T21:16:16+00:00",
    "has_media": true
   },
   {
-   "id": "b40035324cb3078b3ab64904cd46d927",
-   "url": "https://t.me/OSINTWarfare/8272",
+   "id": "c8c8707ddd90491984e0ddfc65fac26c",
+   "url": "https://t.me/OSINTWarfare/8302",
    "source": "telegram",
    "channel": "OSINTWarfare",
-   "text": "🎆\n/\n🏴\n— A lone IS-Y (Yemen Branch) fighter threatened the Houthis in a transmission that mentions Aden, stating:\n\"𝗧𝗵𝗲𝘆 𝘁𝗵𝗶𝗻𝗸 𝗶𝘁'𝘀 𝗷𝘂𝘀𝘁 𝗮 𝗿𝗼𝗮𝗱 𝘁𝗼 𝘁𝗵𝗲 𝗰𝗶𝘁𝘆 𝗯𝘂𝘁 𝗱𝗼𝗻'𝘁 𝗸𝗻𝗼𝘄 𝘄𝗵𝗼'𝘀 𝗿𝗲𝗮𝗹𝗹𝘆 𝗼𝘂𝘁 𝘁𝗵𝗲𝗿𝗲. 𝗧𝗵𝗲𝘆'𝗿𝗲 𝗴𝗼𝗻𝗻𝗮 𝗳𝗶𝗻𝗱 𝗼𝘂𝘁 𝗲𝘃𝗲𝗻𝘁𝘂𝗮𝗹𝗹𝘆.\"\nAlthough, this is just one individual, it is not enough to treat it as evidence of an actual plan or ambush.\nThe individual has also been downloading AQAP propaganda media from a random file (unsecure) server as well, showing the group ambushing the Houthis\n.\n📡\n|\n@sigintt",
-   "timestamp": "2026-11-29T10:10:47+00:00",
+   "text": "🇨🇳\n⚡️\n— A model of the J-10CSE multirole fighter will be displayed at the 16th China International Aviation & Aerospace Exhibition, better known as Airshow China or the Zhuhai Airshow.\nThe J-10CSE is a proposed two-seat export variant of the J-10CE, apparently intended for complex multirole operations. I wonder whether China will offer Loyal Wingman integration.\n@OSINTWarfare",
+   "timestamp": "2026-11-29T20:57:51+00:00",
+   "has_media": true
+  },
+  {
+   "id": "93fb8068d07a68355cde57a0c358d4fe",
+   "url": "https://t.me/OSINTWarfare/8300",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇹🇭\n🇸🇪\n⚡️\n— The Royal Thai Air Force (RTAF) will combine the second and third phases of its Saab Gripen E/F procurement programme into a single contract covering eight additional fighters.\nFunding preparations are set to begin in 2027, with the procurement programme scheduled to move forward in 2028, an RTAF spokesperson said on November 26.\nThe eight aircraft will join the four Gripen E/F fighters ordered in August 2025, bringing Thailand's planned fleet to 12 aircraft.\nBy 2034, Thailand aims to form a 12-aircraft Gripen squadron to replace the ageing F-16A/Bs currently operated by the 102nd Squadron of the 1st Wing at Korat Air Base.\n@OSINTWarfare",
+   "timestamp": "2026-11-29T18:59:43+00:00",
+   "has_media": true
+  },
+  {
+   "id": "1f4f75b9ab7b211f0af1608d6294155e",
+   "url": "https://t.me/OSINTWarfare/8299",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇦\n⚡️\n— The Ukrainian Air Force has released a video showcasing the development of Ukraine's radar surveillance network and the evolution of its operational tactics throughout the war.\nFor the first time, the footage shows the Swedish-donated Saab 340 AEW&C (ASC 890) airborne early warning and control aircraft, equipped with the PS-890 Erieye radar, as well as Israeli-made Multi-Mission Hemispheric Radar (MHR).\n@OSINTWarfare",
+   "timestamp": "2026-11-29T18:09:10+00:00",
+   "has_media": false
+  },
+  {
+   "id": "ab00fdfd904b9b21e66fdfb62592ce5c",
+   "url": "https://t.me/TerrorAlarm/99",
+   "source": "telegram",
+   "channel": "terroralarm",
+   "text": "Removing Netanyahu right now would send a dangerous signal of weakness. The moment Netanyahu is removed from office, Iran will see an opening and launch preemptive and retaliatory strikes on Israel.",
+   "timestamp": "2026-11-29T17:59:09+00:00",
+   "has_media": false
+  },
+  {
+   "id": "a7e201b0e3c41384416441f10f495902",
+   "url": "https://t.me/OSINTWarfare/8288",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n🇲🇲\n⚡️\n— Russia's state-owned Zvezda TV network, operated by the Ministry of Defence, has confirmed in the latest episode of Military Acceptance that Myanmar has received a batch of Russian-made T-90S main battle tanks.  The programme travels to Southeast…",
+   "timestamp": "2026-11-29T17:27:16+00:00",
+   "has_media": true
+  },
+  {
+   "id": "79d85834046677e7867670178f20e690",
+   "url": "https://t.me/OSINTWarfare/8287",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n🇲🇲\n⚡️\n— Russia's state-owned Zvezda TV network, operated by the Ministry of Defence, has confirmed in the latest episode of Military Acceptance that Myanmar has received a batch of Russian-made T-90S main battle tanks.  The programme travels to Southeast…",
+   "timestamp": "2026-11-29T17:27:09+00:00",
+   "has_media": true
+  },
+  {
+   "id": "642bf77bcb01ef1fc2a3aaecfe7d4af6",
+   "url": "https://t.me/warmonitors/46833",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nSpaceX: There is no evidence, either internally or from the Pentagon, that Iran used Starlink.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-11-29T17:26:47+00:00",
+   "has_media": false
+  },
+  {
+   "id": "83370af66ac130c8498e0b2e2691b252",
+   "url": "https://t.me/OSINTWarfare/8286",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n🇲🇲\n⚡️\n— Russia's state-owned Zvezda TV network, operated by the Ministry of Defence, has confirmed in the latest episode of Military Acceptance that Myanmar has received a batch of Russian-made T-90S main battle tanks.\nThe programme travels to Southeast Asia to take a closer look at the tanks, which are now entering service with the Myanmar Armed Forces.\nThe footage also shows the maintenance and repair vehicles delivered alongside the tanks, as well as the training of new tank crews.\n@OSINTWarfare",
+   "timestamp": "2026-11-29T16:40:00+00:00",
+   "has_media": false
+  },
+  {
+   "id": "e5af3e93763c95764ff3a17e8103ea30",
+   "url": "https://t.me/OSINTWarfare/8285",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇾🇪\n🇾🇪\n⚡️\n— An Ansar Allah (Houthi) attack struck an oil refinery near Al-Hofuf in Saudi Arabia's Eastern Province.\nThe facility sustained a direct hit, and workers are being evacuated following the strike.\n@OSINTWarfare",
+   "timestamp": "2026-11-29T15:36:25+00:00",
+   "has_media": true
+  },
+  {
+   "id": "1b9c5f0a03af40848d4eb42fe788b351",
+   "url": "https://t.me/OSINTWarfare/8283",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n🇺🇦\n⚡️\n— Today, between 09:05 and 09:40, Russian Geran-4 loitering munitions struck the Koryukivka Technical Paper Factory in the town of Koryukivka, Chernihiv Oblast.\n@OSINTWarfare",
+   "timestamp": "2026-11-29T15:18:02+00:00",
    "has_media": false
   },
   {
@@ -39,39 +120,12 @@
    "has_media": false
   },
   {
-   "id": "b7a217b1198318bfe062933bf30ed264",
-   "url": "https://t.me/OSINTWarfare/8271",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇷🇺\n⚡️\n— An RS-24 Yars intercontinental ballistic missile (ICBM) convoy has been spotted moving through Barnaul, in Russia's Altai Krai, Western Siberia.\n@OSINTWarfare",
-   "timestamp": "2026-11-28T21:34:39+00:00",
-   "has_media": true
-  },
-  {
    "id": "45ddbcf03d183c729e77fb9bc0f1be8a",
    "url": "https://t.me/warmonitors/46826",
    "source": "telegram",
    "channel": "WarMonitors",
    "text": "⚡\n#BREAKING\nIranian media: Explosions heard on Qeshm Island\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-11-28T20:20:50+00:00",
-   "has_media": false
-  },
-  {
-   "id": "fcd2148a06df1f3752519087bc187b8f",
-   "url": "https://t.me/OSINTWarfare/8270",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇾🇪\n🇾🇪\n⚡️\n— Ansar Allah (Houthis) has released footage showing its forces pushing pro-Presidential Leadership Council (PLC) troops out of their remaining positions and mountain strongholds in Al-Mudharabah and Ras al-Arah districts.  @OSINTWarfare",
-   "timestamp": "2026-11-28T20:01:30+00:00",
-   "has_media": true
-  },
-  {
-   "id": "696b448eb556bd4c8923a5748e1f2575",
-   "url": "https://t.me/OSINTWarfare/8269",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇾🇪\n🇾🇪\n⚡️\n— Ansar Allah (Houthis) has released footage showing its forces pushing pro-Presidential Leadership Council (PLC) troops out of their remaining positions and mountain strongholds in Al-Mudharabah and Ras al-Arah districts.\n@OSINTWarfare",
-   "timestamp": "2026-11-28T20:00:45+00:00",
    "has_media": false
   },
   {
@@ -84,42 +138,6 @@
    "has_media": false
   },
   {
-   "id": "1b3525bd8049d4f8d805171bdd9cb0c4",
-   "url": "https://t.me/OSINTWarfare/8266",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇷🇺\n🇺🇦\n⚡️\n— A Russian jet-powered Geran-type loitering munition struck an ammunition depot in the village of Ivano-Yaryzivka, Dnipropetrovsk Oblast, triggering secondary explosions.\n@OSINTWarfare",
-   "timestamp": "2026-11-28T16:35:46+00:00",
-   "has_media": true
-  },
-  {
-   "id": "d20da777866bad601cb9bed8c97daf23",
-   "url": "https://t.me/OSINTWarfare/8265",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇷\n⚡️\n— The Islamic Republic of Iran Army announced that it had shot down a surveillance unmanned aerial vehicle (UAV) over the Strait of Hormuz.\nThe wreckage looks similar to a UAE-made Yabhon-type UAV.\n@OSINTWarfare",
-   "timestamp": "2026-11-28T16:13:30+00:00",
-   "has_media": true
-  },
-  {
-   "id": "f86c30bb82451c84419858a1bed5e464",
-   "url": "https://t.me/OSINTWarfare/8263",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇱\n🇺🇦\n❌\n🇷🇺\n— The WSJ reports that Ukraine used Israel’s HiSKY satellite communications (SATCOM) system in some of the munitions used during its November attacks on the Crimean Bridge.\n@OSINTWarfare",
-   "timestamp": "2026-11-28T14:58:47+00:00",
-   "has_media": false
-  },
-  {
-   "id": "6fda095df686d7a500b06d17b7a03dbb",
-   "url": "https://t.me/OSINTWarfare/8262",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇷\n⚡️\n— A vessel is seen burning after being targeted by the IRGC Navy in the Strait of Hormuz, off the coast of Khasab, Oman.\n@OSINTWarfare",
-   "timestamp": "2026-11-28T14:23:04+00:00",
-   "has_media": true
-  },
-  {
    "id": "fb76eca5592b479face9f025de756031",
    "url": "https://t.me/MenchOsint/559",
    "source": "telegram",
@@ -127,15 +145,6 @@
    "text": "⚔️\n🇸🇦\n🇾🇪\nMap of latest Yemen's Ansarallah military operations against Saudi Arabia:",
    "timestamp": "2026-11-28T13:17:47+00:00",
    "has_media": true
-  },
-  {
-   "id": "0b612526bf697a0aab9b44c45c98308c",
-   "url": "https://t.me/OSINTWarfare/8260",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇷🇺\n🇺🇦\n⚡️\n— Operations by the 50th Separate Unmanned Systems Brigade “Varyag” targeting Ukrainian logistics and supply infrastructure, as well as energy facilities, using Geran-4 loitering munitions equipped with electro-optical (EO) seekers.  The strikes targeted…",
-   "timestamp": "2026-11-28T13:15:51+00:00",
-   "has_media": false
   },
   {
    "id": "f7e17ed6a87e7105219b7e78aea5bffe",
@@ -163,24 +172,6 @@
    "text": "⚡\nSaudi Arabia: A ballistic missile launched by the Houthis towards the southern region was intercepted and destroyed.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-11-28T09:40:25+00:00",
    "has_media": false
-  },
-  {
-   "id": "1283591095dca9256a590834dbfdcaf8",
-   "url": "https://t.me/OSINTWarfare/8257",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇷🇺\n🇺🇦\n⚡️\n— Operations by the 50th Separate Unmanned Systems Brigade “Varyag” targeting Ukrainian logistics and supply infrastructure, as well as energy facilities, using Geran-4 loitering munitions equipped with electro-optical (EO) seekers.\nThe strikes targeted the following targets:\n• 0:08 – 330 kV electrical substation\n• 0:21  – 110 kV electrical substation\n• 0:29 – 110 kV electrical substation\n• 0:41  – Locomotive\n• 0:58 – Gas station\n• 1:16   – Logistics center\n• 1:25  – Oil extraction plant\n• 1:33  – Fuel and lubricants depot\n@OSINTWarfare",
-   "timestamp": "2026-11-28T09:31:21+00:00",
-   "has_media": false
-  },
-  {
-   "id": "83f91e69e4ec12034df6d8fd3b246223",
-   "url": "https://t.me/OSINTWarfare/8255",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇨🇳\n⚡️\n— The export variant of the J-35A, designated J-35AE, has arrived in Zhuhai to participate in the 16th China International Aviation & Aerospace Exhibition, also known as Airshow China or the Zhuhai Airshow.  @OSINTWarfare",
-   "timestamp": "2026-11-28T07:37:01+00:00",
-   "has_media": true
   },
   {
    "id": "501361fa4cb350081869f798d8766719",
@@ -237,30 +228,12 @@
    "has_media": true
   },
   {
-   "id": "2ce3ffc49f7ec0bf67e1ecc74149945e",
-   "url": "https://t.me/MenchOsint/543",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "⭕️\nEarly warning alerts were issued in the Saudi Southern region (Abha & Khamis Mushait) few minutes ago.\nAt the same time disruption were observed over the Eastern region.",
-   "timestamp": "2026-11-26T22:19:22+00:00",
-   "has_media": true
-  },
-  {
    "id": "380f008fdb6c89d6b8518ccf7f948186",
    "url": "https://t.me/warmonitors/46814",
    "source": "telegram",
    "channel": "WarMonitors",
    "text": "⚡\nItalian news agency ANSA: Two Italian workers killed in Iranian strike in Kuwait\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-11-26T14:08:47+00:00",
-   "has_media": false
-  },
-  {
-   "id": "92d9cd0a1e1e6af24ed0f27e3f4f8a08",
-   "url": "https://t.me/warmonitors/46811",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\n#BREAKING\nKuwaiti Army: Iranian attack targeted a vital site; falling shrapnel injured 4 people\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-11-26T13:13:45+00:00",
    "has_media": false
   },
   {
