@@ -1,7 +1,70 @@
 {
- "generated_utc": "2026-12-03T17:35:32Z",
- "count": 56,
+ "generated_utc": "2026-12-04T09:15:34Z",
+ "count": 54,
  "items": [
+  {
+   "id": "f18d72f329c3be1124825cb84cd1d84b",
+   "url": "https://t.me/OSINTWarfare/8401",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇨🇳\n🇵🇰\n⚡️\n— China's Aviation Industry Corporation of China (AVIC) has officially confirmed that the Lightweight Dual-Mode Fighter (LDMF) is the next-generation successor to the JF-17 Thunder.\nHowever, it remains unclear whether the aircraft is part of Pakistan's Fighter Experimental (PFX) programme, a replacement for it, or an entirely separate project.\n@OSINTWarfare",
+   "timestamp": "2026-12-04T08:59:37+00:00",
+   "has_media": true
+  },
+  {
+   "id": "71de02bc578bd7e8fce5801e596bff27",
+   "url": "https://t.me/OSINTWarfare/8400",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇰🇵\n⚡️\n— North Korea is in the final stages of building its first nuclear-powered submarine. Its commissioning date is not yet known.\n@OSINTWarfare",
+   "timestamp": "2026-12-04T08:23:12+00:00",
+   "has_media": false
+  },
+  {
+   "id": "3428d17ae2c870b32d17d30adc17cb4f",
+   "url": "https://t.me/MenchOsint/760",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇾🇪\n🆒\n🚫\n🇸🇦\n⚡️\nNOW: An alert has been issued by the Saudi National Early Warning Platform in the Al Sulayyil Governorate.\n@MenchOsint",
+   "timestamp": "2026-12-03T22:58:55+00:00",
+   "has_media": true
+  },
+  {
+   "id": "f32a1cefad5a733b69e40b7d4f9f8aa8",
+   "url": "https://t.me/OSINTWarfare/8399",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇮🇷\n🇺🇸\n🇧🇭\n⚡️\n— According to The New York Times, Iran destroyed a Patriot air defense radar in Bahrain using a one-way attack drone on 21 November.\n@OSINTWarfare",
+   "timestamp": "2026-12-03T22:55:54+00:00",
+   "has_media": false
+  },
+  {
+   "id": "a31027b7653b7e2e150b324aef7b68d3",
+   "url": "https://t.me/OSINTWarfare/8396",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇩🇿\n🇲🇱\n🏳️\n⚡️\n— The Algerian Air Force (AAF) carried out airstrikes targeting gold-mining facilities and vehicles belonging to the Azawad Liberation Front (ALF) in Mali.\n@OSINTWarfare",
+   "timestamp": "2026-12-03T22:22:20+00:00",
+   "has_media": true
+  },
+  {
+   "id": "946227a26a59acd2cd62d51022543137",
+   "url": "https://t.me/MenchOsint/756",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🚫\n🇺🇸\n⚡️\nIt would appear bulk carrier STAR HELENA is attempting to sail through the USN blockade. She set off from Iran's port of Bandar Khomeni couple of days back and has transited the SoH, she's currently cruising towards the USN blockade line, heading east at about 12 kn in the Gulf of Oman. AIS destination declared is Santos, Brazil.\nTracking by AIS.\n@MenchOsint",
+   "timestamp": "2026-12-03T21:21:56+00:00",
+   "has_media": true
+  },
+  {
+   "id": "f70e9e406ba4f1c9feea7273986d05cf",
+   "url": "https://t.me/MenchOsint/753",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🤔\n⚡️\nAP confirms what most people suspected:  The Syrian mercenaries, including the commander of the Syrian Navy, were killed in a strike carried out by Yemen's Ansarallah, and not during an \"accidental error\".  @MenchOsint",
+   "timestamp": "2026-12-03T17:43:32+00:00",
+   "has_media": true
+  },
   {
    "id": "a72c4b4d5a2f8ba74930f5b36d436216",
    "url": "https://t.me/MenchOsint/752",
@@ -111,75 +174,12 @@
    "has_media": false
   },
   {
-   "id": "9396fbd00228baca19f8b161941beb02",
-   "url": "https://t.me/MenchOsint/741",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇨🇳\n🇮🇷\n🇺🇸\n⚡️\nNvidia A800 chips → Chinese AI → Satellite sold to Iran → Surveillance of US bases\nThe Chinese company Chang Guang Satellite Technology (operator of the Jilin-1 constellation) trained its AI model CGEarthEye using 16 Nvidia A800 chips over 150 days.\nThis is stated in black and white in their scientific paper published on arXiv on July 1, 2025. The model is used to analyze satellite imagery and detect targets (aircraft, ships, infrastructure, etc.).\nIn September 2024, the Islamic Revolutionary Guard Corps (IRGC) bought the TEE-01B satellite from the Jilin-1 network for approximately $36.6 million while it was already in orbit.\nAccording to leaked Iranian military documents (Financial Times), this satellite was used in March 2026 to photograph several US and allied bases (Prince Sultan in Saudi Arabia, a base in Jordan, areas near the 5th Fleet in Bahrain, etc.) before and after Iranian drone and missile strikes.\nIn May 2026, the United States sanctioned Chang Guang for providing satellite imagery that aided Iran.\nNvidia stated that the A800 is a legacy product (discontinued since 2023) and that shipments complied with the export controls in place at the time. It remains unclear exactly when Chang Guang purchased these chips.\nMain source: December 3, 2026 CNBC investigation, based on documents from the intelligence firm Tesari.\n@MenchOsint",
-   "timestamp": "2026-12-03T13:00:15+00:00",
-   "has_media": true
-  },
-  {
    "id": "a738df494d33b43388473ea1afef0969",
    "url": "https://t.me/OSINTWarfare/8388",
    "source": "telegram",
    "channel": "OSINTWarfare",
    "text": "🇷🇺\n🇺🇦\n⚡️\n— Footage shows Russian Geran-5 K5-K loitering munitions/missiles, call them whatever you want, striking the Oasis Shopping Mall in Kyiv and the settlement of Chabany in Kyiv Oblast.\n@OSINTWarfare",
    "timestamp": "2026-12-03T12:46:29+00:00",
-   "has_media": true
-  },
-  {
-   "id": "a0cc17503759b869b7a8457458351379",
-   "url": "https://t.me/MenchOsint/740",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇹\n🇺🇦\n🇷🇺\n⚡️\nItaly issues warning regarding the spread of the Russo-Ukrainian war into the Mediterranean and Africa\n🤔\nLuciano Portolano, Chief of the Defence Staff of the Italian Armed Forces, warned on Thursday that the war between Russia and Ukraine could spread to the Mediterranean and Africa.\n🤔\nIn an interview with the newspaper *La Repubblica*, Portolano stated: \"The Ukrainian attack on Russian vessels in the port of Benghazi, Libya, highlights the risk that the conflict between Kyiv and Moscow could gradually extend to the Mediterranean and Africa—regions that are highly sensitive to Italy’s security.\"\n@MenchOsint",
-   "timestamp": "2026-12-03T12:17:57+00:00",
-   "has_media": true
-  },
-  {
-   "id": "e0aa85b124b0a482c80578340918993e",
-   "url": "https://t.me/MenchOsint/736",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇾🇪\n🆒\n🚫\n🇸🇦\n⚡️\nDuring the attack last night on the towers in Riyadh, no alert was triggered. This points to a fundamental failure in detecting the attack and contradicts the claim by the aggressive coalition that it intercepted the rocket and that the building was…",
-   "timestamp": "2026-12-03T11:50:15+00:00",
-   "has_media": true
-  },
-  {
-   "id": "5097799d30fa48987dd37d1549535fcc",
-   "url": "https://t.me/MenchOsint/735",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇸🇾\n🇸🇦\n⚡️\nThe Syrian Ministry of Defense stated that several Syrian officers were killed and others wounded this morning in an accident that occurred during a military exercise at a Saudi naval base.  According to the Ministry, an official Syrian team was in Saudi…",
-   "timestamp": "2026-12-03T11:45:19+00:00",
-   "has_media": true
-  },
-  {
-   "id": "4e94730572b0563802236743a8ed9c62",
-   "url": "https://t.me/MenchOsint/733",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n⚡️\nIRGC Navy announced this morning that a 'rogue' tanker was struck while trying to cross the strait of Hormuz via the southern corridor.\n@MenchOsint",
-   "timestamp": "2026-12-03T11:43:40+00:00",
-   "has_media": true
-  },
-  {
-   "id": "e318d5b36b5809bbe9906fb72989404e",
-   "url": "https://t.me/MenchOsint/732",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇸🇾\n🇸🇦\n⚡️\nColonel Mohamed Saoud, the naval commander for Joulani’s armed groups, was killed during an attack by Yemeni armed forces on a Saudi camp where Syrian mercenaries were stationed.  @MenchOsint",
-   "timestamp": "2026-12-03T11:36:47+00:00",
-   "has_media": false
-  },
-  {
-   "id": "20d11cc67773487c3204275db4f43a7b",
-   "url": "https://t.me/MenchOsint/731",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇸🇾\n🇸🇦\n⚡️\nThe Syrian Ministry of Defense stated that several Syrian officers were killed and others wounded this morning in an accident that occurred during a military exercise at a Saudi naval base.  According to the Ministry, an official Syrian team was in Saudi…",
-   "timestamp": "2026-12-03T11:32:40+00:00",
    "has_media": true
   },
   {
@@ -246,15 +246,6 @@
    "has_media": true
   },
   {
-   "id": "67326df842e3952588e2c138ff9a9adc",
-   "url": "https://t.me/OSINTWarfare/8375",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇦\n⚡️\n— Colonel Serhii Musiienko, Head of the Main Directorate of Missile Forces, Artillery and Joint Fire Support of the General Staff of the Armed Forces of Ukraine, announced that the Sapsan (Hrim-2) tactical ballistic missile has entered the final stage of state trials.\nAccording to Musiienko, several systems have already been manufactured, with trials expected to conclude with the missile's official adoption into service.\nThe Sapsan currently has a range of 280 km, although developers plan to extend it to 480 km.\n@OSINTWarfare",
-   "timestamp": "2026-12-02T17:10:46+00:00",
-   "has_media": true
-  },
-  {
    "id": "bc5f364737e7614dbfa8c59345f8e03e",
    "url": "https://t.me/warmonitors/46870",
    "source": "telegram",
@@ -280,15 +271,6 @@
    "text": "⚡\nRussian Foreign Ministry: Ukraine launched drone boats from Albania to attack our ships in Libya\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-02T14:39:57+00:00",
    "has_media": false
-  },
-  {
-   "id": "7cc3a919b615046afd9dbf1c92c9b238",
-   "url": "https://t.me/OSINTWarfare/8373",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇷🇺\n🇺🇦\n⚡️\n— Earlier today, a Russian Geran-5 K5-5 jet-powered hit a 25-story building in Kyiv.\n@OSINTWarfare",
-   "timestamp": "2026-12-02T13:57:48+00:00",
-   "has_media": true
   },
   {
    "id": "fee3767d5df576dd2529e189c4ad5ebc",
