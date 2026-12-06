@@ -1,7 +1,34 @@
 {
- "generated_utc": "2026-12-05T23:20:23Z",
- "count": 56,
+ "generated_utc": "2026-12-06T04:05:24Z",
+ "count": 51,
  "items": [
+  {
+   "id": "be0aa59fcce228064c2a54e9ba2270f7",
+   "url": "https://t.me/OSINTWarfare/8469",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n🇶🇦\n⚡️\n— The U.S. State Department has approved a possible $432 million Foreign Military Sale (FMS) to Qatar for 400 AIM-9X Sidewinder Block II tactical air-to-air missiles.\nThe proposed package includes:\n• 400 × AIM-9X Sidewinder Block II tactical missiles;\n• 60 × AIM-9X Sidewinder Block II Tactical Guidance Units;\n• Missile containers, spare parts and support equipment;\n• U.S. Government and contractor engineering, technical and logistical support services.\nRTX Corporation, based in Arlington, Virginia, will serve as the principal contractor.",
+   "timestamp": "2026-12-06T01:10:11+00:00",
+   "has_media": true
+  },
+  {
+   "id": "ace5652de487402741e684425c7352f2",
+   "url": "https://t.me/MenchOsint/819",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇸🇦\n🇱🇧\n⚡️\nIn 2017, Iran kidnapped Lebanon's Prime Minister, held him in Tehran and forced him to resign on live TV, interfering in Lebanese politics at the highest level.\nWait... sorry, that was Saudi Arabia and he was held in Riyadh.\n@MenchOsint",
+   "timestamp": "2026-12-06T00:33:52+00:00",
+   "has_media": true
+  },
+  {
+   "id": "be236a57d7657f1cde0ba116643bd94b",
+   "url": "https://t.me/OSINTWarfare/8461",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇨🇳\n⚡️\n— On December 5, a People's Liberation Army Navy (PLAN) task group arrived at the Gaolan Maritime Equipment Display Area in Zhuhai ahead of the 16th China International Aviation and Aerospace Exhibition (Zhuhai Airshow).\nThe task group consists of the Type 075 amphibious assault ship Hubei (34), the Type 054A guided-missile frigate Huangshan (570), and the newly commissioned Type 055 guided-missile destroyer Zhuhai (183).\nThe Hubei carries Z-8C, Z-20J and Z-8D helicopters on its flight deck. The task group also brought embarked aircraft and amphibious equipment.",
+   "timestamp": "2026-12-06T00:14:03+00:00",
+   "has_media": true
+  },
   {
    "id": "7d3e23449f35703ad039e6bd93d65dda",
    "url": "https://t.me/OSINTWarfare/8460",
@@ -165,24 +192,6 @@
    "has_media": false
   },
   {
-   "id": "09c033eaaa4df4ef8339e68a253e7849",
-   "url": "https://t.me/OSINTWarfare/8449",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇧🇾\n🇰🇿\n🇺🇦\n🚩\n32 years ago, Belarus, Kazakhstan and Ukraine signed the Budapest Memorandum, agreeing to give up the nuclear weapons left on their territory after the collapse of the Soviet Union and join the NPT as non-nuclear-weapon states.",
-   "timestamp": "2026-12-05T15:22:36+00:00",
-   "has_media": false
-  },
-  {
-   "id": "633eda16673cf3b7408fa302da4240c9",
-   "url": "https://t.me/OSINTWarfare/8446",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇸🇾\n🇮🇱\n⚡️\n— Clashes broke out earlier between six armed Syrian men and the IDF in southern Syria.  According to the IDF, the men attempted to infiltrate the Israeli-controlled buffer zone in the Golan Heights and shot at Israeli drones using small arms and an…",
-   "timestamp": "2026-12-05T14:22:19+00:00",
-   "has_media": true
-  },
-  {
    "id": "4d2d9223c0e08c04844b93389c7d2cc6",
    "url": "https://t.me/MenchOsint/797",
    "source": "telegram",
@@ -192,57 +201,12 @@
    "has_media": true
   },
   {
-   "id": "1d2dd5fec0ea319f4ed6415586db3f14",
-   "url": "https://t.me/MenchOsint/795",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇨🇳\n🛰️\n⚡️\nAnalysis: China's Orbital Ballistic Missile Interception Test (Shiyan-33)\nRevealed in early December 2026, the test conducted in late October 2026 marks a potentially major milestone: it would be the first known attempt to intercept a ballistic missile using an interceptor launched from low-Earth orbit (LEO). In the absence of an official statement from Beijing on this aspect, the analysis relies on cross-referencing U.S. source reports, orbital tracking data, commercial radars, and non-terrestrial imagery.\n1. The Orbital Platform: Shiyan-33\nPlaced into orbit on March 27, 2026, from the Jiuquan launch center aboard a Long March 2C rocket equipped with the maneuvering Yuanzheng-1S upper stage, the Shiyan-33 satellite (NORAD 68405, COSPAR 2026-064A) operates in a low sun-synchronous orbit at roughly 478 to 488 km altitude (about a 97.5° inclination).\nOfficial Cover: Like many satellites in the Shiyan series, it was publicly presented for space environment observation and new technology validation. Using a Yuanzheng-1S upper stage nonetheless points to demanding maneuvering or orbital insertion precision requirements.\nObserved Configuration: On August 23, 2026, the commercial space company Vantor captured close-range orbital imagery (from roughly 50 km away) showing a spacecraft roughly the size of an SUV, fitted with steerable thrusters and an antenna, but with no visible external launch tube. This layout suggests that a potential interceptor or sub-satellite is housed inside an internal bay to preserve its profile as well as thermal and radiative protection.\n2. Test Timeline and Corroborated Indicators\nThe test window emerges from several converging signals:\nTrajectory Anomalies (September 2 and October 27, 2026): Commercial radar networks operated by LeoLabs recorded kinematic variations and atypical behavior along Shiyan-33's orbit, indicating maneuvering or preparation activity.\nCorrelation with the Taiyuan Launch (October 31, 2026, ~05:00 UTC): Independent analysts linked Shiyan-33's ground track with notices to airmen (NOTAMs) and indicators of a ballistic/suborbital launch from the Taiyuan site. The pass geometry placed the satellite in a configuration consistent with observing or engaging a vehicle in ballistic flight.\nPost-Test Observation (November 2026): New imagery acquired by Vantor on November 10 shows the satellite still intact, while no significant cloud of space debris was cataloged following the event.\n3. Technical Stakes and Analytical Limitations\nWhat the Absence of Debris Means\nIn a high-relative-speed kinetic (hit-to-kill) intercept in orbit, a collision frequently produces observable fragments if it occurs high enough. The absence of cataloged debris after October 31 points to several possibilities:\n1. A shot without a direct impact (terminal guidance error, tracking/telemetry test, or an intentional fly-by close approach).\n2. A low-altitude intercept whose potential debris re-entered the atmosphere rapidly.\n3. A partial test (ejection of a sub-satellite or kinetic surrogate without an actual encounter with the target).\nStrategic Implications and Technological Dual-Use\nIntercepting a ballistic missile from low-Earth orbit requires solving complex challenges: detecting and tracking a fast-moving target from a platform traveling at roughly 7.6 km/s, precise terminal guidance, and interceptor maneuvering capability.\nStrategically, this architecture carries strong dual-use implications: a space-based interceptor capable of striking a ballistic missile shares closely related building blocks with a direct-ascent or co-orbital anti-satellite (ASAT) capability capable of threatening satellites in low-Earth orbit.\nLimitations of Open Sources\nPublic catalogs (TLEs) and commercial radars such as LeoLabs have limited resolution and sensitivity when tracking very small objects or low-RCS targets released during a maneuver.\n@MenchOsint",
-   "timestamp": "2026-12-05T14:08:34+00:00",
-   "has_media": true
-  },
-  {
-   "id": "82b84e99beb0a7634e4020964cd6883c",
-   "url": "https://t.me/OSINTWarfare/8445",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇷\n🇺🇸\n⚡️\n— The IRGC Navy has released footage offering a closer look at the U.S. Corsair unmanned surface vessel (USV), which was apparently struck before being seized and brought ashore near Sirik in southern Iran.",
-   "timestamp": "2026-12-05T13:50:19+00:00",
-   "has_media": false
-  },
-  {
-   "id": "803e20e388cff45bdf06770257f2774e",
-   "url": "https://t.me/OSINTWarfare/8444",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇷\n🇺🇸\n⚡️\n— The IRGC Navy announced that it had recovered a U.S. unmanned surface vessel (USV) from the Strait of Hormuz yesterday.",
-   "timestamp": "2026-12-05T13:47:35+00:00",
-   "has_media": false
-  },
-  {
    "id": "bb4992365f5639f5dc54d2aa99e85a89",
    "url": "https://t.me/warmonitors/46902",
    "source": "telegram",
    "channel": "WarMonitors",
    "text": "Germans have developed “Ukrainian fatigue”\n📉\nIn the fifth year of the conflict, the solidarity battery of the citizens has noticeably run down. Volunteer Michael Wazke, who collects Christmas gifts for Kyiv children in schools, complains that fewer and fewer boxes are being brought:\n“It’s clear that many people are now experiencing stress, and social interaction has become not so simple.”\nOn a national scale, the charitable fervor is also cooling down. According to a recent study by the Körber Foundation, only 46% of Germans support military support for Ukraine — the figure has dropped from 59% over the past year.\nPolitical analyst Nicole Deitelhoff explains the “\ncooling\n” simply: Germans don’t see the results of the multibillion‑dollar aid and feel that Germany “\ncan no longer afford to support others\n.”\n#Germany\n#Ukraine\n#Poll\n🇪🇺\nKeep up with the latest\nStar Union News\n🖥",
    "timestamp": "2026-12-05T13:42:40+00:00",
-   "has_media": true
-  },
-  {
-   "id": "0e49a2a4477413e8f6b8129c0db72fe8",
-   "url": "https://t.me/OSINTWarfare/8442",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇦\n🇷🇺\n⚡️\n— On 25 November 2026, the Armed Forces of Ukraine (AFU) struck Savasleyka Air Base in Russia's Nizhny Novgorod Oblast.\nSatellite imagery confirms fires at aircraft storage hangars. According to initial assessments, three MiG-31I aircraft and one Su-34 were destroyed inside the hangars, while another Su-34 was damaged.\nThe MiG-31I is a specialised variant designed to carry and launch Kh-47M2 Kinzhal aeroballistic missiles. Unlike the MiG-31K, it is equipped with a digital flight control system that automatically guides the aircraft onto the required launch trajectory and initiates the launch at the designated moment, without pilot input.\n📸\n:\n@absreliable",
-   "timestamp": "2026-12-05T13:29:53+00:00",
-   "has_media": true
-  },
-  {
-   "id": "bb3919af18c643c89d6f9ad2458753ae",
-   "url": "https://t.me/OSINTWarfare/8440",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇸🇩\n⚡️\n— The Sudanese are no longer shy and are increasingly releasing footage of airstrikes carried out by Turkish-made Bayraktar Akıncı unmanned combat aerial vehicles (UCAVs) against military vehicles belonging to the UAE-backed Rapid Support Forces (RSF).",
-   "timestamp": "2026-12-05T13:19:41+00:00",
    "has_media": true
   },
   {
@@ -316,15 +280,6 @@
    "text": "Lebanon is a shithole heading for civil war.\nNo way around it.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-04T17:27:04+00:00",
    "has_media": false
-  },
-  {
-   "id": "ca599fef74450f215d1c0ee2a1f3a8af",
-   "url": "https://t.me/warmonitors/46888",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡️\nHezbollah rioters blow the foot off of a Lebanese soldier using some kind of explosive\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-04T17:22:01+00:00",
-   "has_media": true
   },
   {
    "id": "789dc89a1766f10ee06bb56d6f173764",
