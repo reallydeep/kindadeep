@@ -1,33 +1,240 @@
 {
- "generated_utc": "2026-12-15T01:22:08Z",
- "count": 55,
+ "generated_utc": "2026-12-15T20:28:59Z",
+ "count": 51,
  "items": [
   {
-   "id": "0407bd0cf4190c990591059dcd64f2e5",
-   "url": "https://t.me/OSINTWarfare/8735",
+   "id": "131081527396435fbee2a8cfcd052114",
+   "url": "https://t.me/warmonitors/47031",
    "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇸\n⚡️\n— Northrop Grumman announced on December 11, 2026, the successful completion of a developmental flight test of its AGM-88J SiAW (Stand-in Attack Weapon), a tactical air-to-surface missile. During the test, conducted in October, an F-16 fighter jet from the 40th Flight Test Squadron at Eglin Air Force Base launched a prototype near China Lake, California.\nThe article shown was an inert test round, identifiable by its blue band, fitted with telemetry instrumentation marked by an orange band.\nThe test confirmed the missile's overall performance, including its guidance, navigation and mission execution systems.\nThe SiAW is a supersonic missile based on the AGM-88G AARGM-ER. It is designed to hit mobile and time-sensitive targets, including cruise and anti-ship missile launchers, ballistic missile launchers, electronic warfare systems, GPS jammers and command-and-control facilities. Unlike long-range stand-off weapons, it is designed to be launched by aircraft operating inside defended airspace.",
-   "timestamp": "2026-12-14T21:03:27+00:00",
-   "has_media": true
-  },
-  {
-   "id": "cf18f8af8ae33d5ef95c10986be601ab",
-   "url": "https://t.me/OSINTWarfare/8734",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇸🇩\n⚡️\n— THIS IS BIG!\nThe Sudanese Armed Forces (SAF) carried out airstrikes using two laser-guided precision munitions against a gathering of troops at Moraya Jangi Camp, a military base and training facility operated by the Rapid Support Forces (RSF) near Nyala in South Darfur.\nAccording to field reports, more than 50 RSF fighters were killed in the strikes.\nThe strikes were carried out using a Turkish-made Bayraktar Akıncı unmanned combat aerial vehicle (UCAV).",
-   "timestamp": "2026-12-14T20:19:47+00:00",
-   "has_media": true
-  },
-  {
-   "id": "080514c7fb763e21dfe3b05cef039d54",
-   "url": "https://t.me/OSINTWarfare/8733",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇾🇪\n🇸🇦\n⚡️\n— Ansar Allah (Houthis) announced that they had shot down a Turkish-made Bayraktar Akıncı unmanned combat aerial vehicle (UCAV) operated by the Royal Saudi Air Force (RSAF) over Yemen's Al-Jawf Governorate.",
-   "timestamp": "2026-12-14T19:24:34+00:00",
+   "channel": "WarMonitors",
+   "text": "⚡\nUkrainian authorities: 4 killed in ballistic missile attack on Kyiv\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-15T20:13:07+00:00",
    "has_media": false
+  },
+  {
+   "id": "ef35a338b21b995df4a9f8dca01e90fb",
+   "url": "https://t.me/MenchOsint/1104",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🚫\n🇺🇸\n⚡️\nIRAN: ORDERS GIVEN TO BREAK THE AMERICAN BLOCKADE\nThe Secretary of Iran's Supreme National Security Council, Mohsen Rezaei, announced on Monday, December 14, 2026, that formal orders have been issued to the armed forces to break the American naval blockade.\nWhat he stated (State TV interview):\n\"The first order aimed at breaking the blockade has been given to the armed forces by the General Staff. There will be subsequent steps.\"\nClear threat: if American warships approach within a certain distance to inspect Iranian vessels, \"we will strike them without the slightest doubt.\"\nConcrete measures (both military and economic) are already underway.\n@MenchOsint",
+   "timestamp": "2026-12-15T20:10:53+00:00",
+   "has_media": false
+  },
+  {
+   "id": "9edeb704e06f952aeb6a8ab775508d1e",
+   "url": "https://t.me/OSINTWarfare/8757",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n🇺🇦\n⚡️\n— Six to eight Russian-modified RM-48U ballistic missiles, launched from S-400 systems, struck Kyiv's Heating Plant No. 2.  Russia still has the following missiles ready for use:  • Up to 20 Iskander-M ballistic missiles in the Bryansk region; • A large…",
+   "timestamp": "2026-12-15T19:59:46+00:00",
+   "has_media": true
+  },
+  {
+   "id": "be54adb5563a0b2576226ae7bbc31671",
+   "url": "https://t.me/MenchOsint/1103",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇱\n🤝\n🇲🇦\n⚡️\nKan news: President Herzog and the new Prime Minister, Eisenkot, may visit Morocco in early 2027. The visits depend on no unexpected regional events disrupting plans.\nThe same window could see Israel and Morocco upgrade ties to full ambassadors.\nYossi Ben David, currently head of Israel's liaison office in Morocco, is expected to present his credentials to King Mohammed VI. He would then serve as Israel's full ambassador in Rabat. Preparations have already begun.\nZainab Ben Tahila, Morocco's first ambassador to Israel, is expected to arrive in the coming weeks.\n@MenchOsint",
+   "timestamp": "2026-12-15T19:59:33+00:00",
+   "has_media": false
+  },
+  {
+   "id": "7263c0cb94320b43b41f440cf2934445",
+   "url": "https://t.me/warmonitors/47029",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nSky News correspondent reports: A series of violent explosions in the center of Kyiv.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-15T19:53:06+00:00",
+   "has_media": false
+  },
+  {
+   "id": "4cde937fa9d591be9556e14b6b52c0fa",
+   "url": "https://t.me/OSINTWarfare/8753",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n🇺🇦\n⚡️\n— Six to eight Russian-modified RM-48U ballistic missiles, launched from S-400 systems, struck Kyiv's Heating Plant No. 2.\nRussia still has the following missiles ready for use:\n• Up to 20 Iskander-M ballistic missiles in the Bryansk region;\n• A large number of RM-48U missiles, also stationed in the Bryansk region;\n• 3M22 Zircon hypersonic missiles in the Kursk and Rostov regions;\n• 3M55 Oniks cruise missiles in the Bryansk and Kursk regions.",
+   "timestamp": "2026-12-15T19:46:28+00:00",
+   "has_media": true
+  },
+  {
+   "id": "e23b4e8574cec233c01275b9efad0be1",
+   "url": "https://t.me/OSINTWarfare/8751",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n🇺🇦\n⚡️\n— 3–4 Iskander-M ballistic missiles struck targets in Ukraine's Dnipropetrovsk Oblast.",
+   "timestamp": "2026-12-15T19:36:08+00:00",
+   "has_media": true
+  },
+  {
+   "id": "b04b7c0e19ef7ccb5a8811c7e3a2b79b",
+   "url": "https://t.me/warmonitors/47025",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡️\n#BREAKING\nAirstrike alert in România, Cluj region\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-15T18:53:03+00:00",
+   "has_media": true
+  },
+  {
+   "id": "fef8011ca4dfbc1d0fbbb24a0c80d275",
+   "url": "https://t.me/MenchOsint/1102",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇾🇪\n🆒\n🚫\n🇸🇦\n⚡️\nYemeni Armed Forces:\nWe have carried out six large-scale military operations targeting the Al Faisaliah Tower in Riyadh, the port of Jeddah, the Riyadh power plant, the Riyadh oil refinery, and the Sadara Petrochemical company in Jeddah—located in the Eastern Province—as well as enemy concentrations and a recently established camp in the Maysoon area of Jizan. By the grace of God, these operations have successfully achieved their objectives.\n@MenchOsint",
+   "timestamp": "2026-12-15T18:48:08+00:00",
+   "has_media": false
+  },
+  {
+   "id": "71855ad7280cc02caf2b752f3a4d1896",
+   "url": "https://t.me/warmonitors/47024",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡️\nIsraeli soldiers stormed a wedding celebration in Qalqilya and detained Palestinians present at the event.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-15T18:48:03+00:00",
+   "has_media": true
+  },
+  {
+   "id": "e1b343aa7905d75588d1cbd768beca65",
+   "url": "https://t.me/MenchOsint/1101",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇷🇴\n⚡️\nAlertes drones in Romania.",
+   "timestamp": "2026-12-15T18:43:09+00:00",
+   "has_media": false
+  },
+  {
+   "id": "08a749d92bedf2348ee06995982d3247",
+   "url": "https://t.me/MenchOsint/1100",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇷🇴\n⚡️\nAlertes drones in Romania.",
+   "timestamp": "2026-12-15T18:41:29+00:00",
+   "has_media": true
+  },
+  {
+   "id": "329e997f3fce3b67a3c521fa4ebfbfc4",
+   "url": "https://t.me/MenchOsint/1099",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🇦🇪\n🇮🇶\n| About an hour ago, 2 missiles struck a tanker that was docked near the coast of Basra, Iraq.\nThe ship is reportedly owned by the UAE (\nvia MenchOsint\n)\n@FotrosResistancee",
+   "timestamp": "2026-12-15T18:39:22+00:00",
+   "has_media": true
+  },
+  {
+   "id": "52c30051693e46ce91d33b832c616606",
+   "url": "https://t.me/MenchOsint/1098",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n❌\n🇺🇸\n- Close to 30 ASMs have been launched by Iran towards the Strait of Hormuz and Gulf of Oman over the last 2 hours.\n@GeoPWatch",
+   "timestamp": "2026-12-15T18:25:00+00:00",
+   "has_media": false
+  },
+  {
+   "id": "27c23cfbc7f53a3bbdb19221add1aeb8",
+   "url": "https://t.me/MenchOsint/1095",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🇮🇷\n🚫\n🇺🇸\n⚡️\nIRGC announces to have seized another US Navy Corsair Unmanned Surface Vessel.\n*video sent to me of a US Army Chinook and Apache looking for the USV\n👀\nFull Statement:\n🔹\nPublic Relations of the Islamic Revolutionary Guard Corps Navy: With the help of God's unwavering power, the brave and dedicated forces of the IRGC Navy have successfully intercepted the third American unmanned vessel in the Strait of Hormuz.\n🔹\nEarly this morning, the second of two American \"Corsair\" unmanned, intelligent, and autonomous vessels, with hull number 307, was targeted within the Strait of Hormuz. The hull, radar, and cameras of this vessel were seized by the IRGC Navy.\n🔹\nAmerican aircraft and helicopters, unaware of the fate of this vessel, are still searching for it in the southern part of the Strait of Hormuz, seemingly confused.\n🔹\nThis American unmanned vessel was used by the American smuggling force to guide and deceive other vessels in the southern part of the Strait of Hormuz, after American warships and manned vessels withdrew from the Persian Gulf and the Sea of Oman.\n🔹\nWith the interception of this American enemy vessel, a complete multi-hundred-page record of American losses has been filled, and the second volume is now being started.\n🔹\nA message from the elite and young officers of the IRGC Navy to the global market and the owners of these vessels:\n🔹\nYou are now witnessing the daily, extensive, and multi-billion dollar losses of the United States. This is the disastrous state of the self-proclaimed most powerful army in the world. An army that cannot withstand losses for more than a week, and forces that cannot even save their own assets. Can they promise you security in the Strait of Hormuz? The Strait of Hormuz is completely under the control of the Islamic Revolutionary Guard Corps.\n@MenchOsint",
+   "timestamp": "2026-12-15T18:18:29+00:00",
+   "has_media": true
+  },
+  {
+   "id": "8895b5f779928776a681636f4780aec5",
+   "url": "https://t.me/MenchOsint/1094",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇶\n🚢\n⚡️\nAn Oil Tanker was was struck by a drone today near the Iraqi port of Basra. – Iraqi media\n@MenchOsint",
+   "timestamp": "2026-12-15T16:46:13+00:00",
+   "has_media": false
+  },
+  {
+   "id": "4b2e19e5755af7cbdfb7d3a7e0086db6",
+   "url": "https://t.me/MenchOsint/1092",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🚫\n🇮🇷\n⚡️\nTrump:\nIran launched 11 missiles toward our aircraft carrier.\n@MenchOsint",
+   "timestamp": "2026-12-15T16:04:18+00:00",
+   "has_media": true
+  },
+  {
+   "id": "adf641cd6a658f0dbd8bca4f2b1b87c1",
+   "url": "https://t.me/MenchOsint/1091",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n⚡️\nIranian Defence Minister Akhlaghi:\nThe world has realised that, relying on our indigenous defence industry, we are becoming more prepared and stronger every day. Meanwhile, you are telling more and more lies every day.\nYou say that Iran’s defensive capabilities have been destroyed. Then why have you brought so many warships and military assets into the region? Especially warships that don’t even dare to come close.\n@MenchOsint",
+   "timestamp": "2026-12-15T15:32:46+00:00",
+   "has_media": true
+  },
+  {
+   "id": "71d242a5e7b83e660b026be9b4399f12",
+   "url": "https://t.me/MenchOsint/1090",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇱\n🌍\n🇮🇷\n⚡️\nIsrael's supporters are worried about Iran's presence in Africa, calling the move \"a threat to Israel's interests in the continent\".  @MenchOsint",
+   "timestamp": "2026-12-15T15:18:44+00:00",
+   "has_media": true
+  },
+  {
+   "id": "d48c17fef1996a8e30031e17e87f93b1",
+   "url": "https://t.me/MenchOsint/1089",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇱\n🌍\n🇮🇷\n⚡️\nIsrael's supporters are worried about Iran's presence in Africa, calling the move \"a threat to Israel's interests in the continent\".\n@MenchOsint",
+   "timestamp": "2026-12-15T15:14:37+00:00",
+   "has_media": true
+  },
+  {
+   "id": "9222f3acc3dc00137c585c22b0914fe0",
+   "url": "https://t.me/MenchOsint/1088",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇵🇸\n🇵🇸\n🇲🇦\n🇮🇱\n⚡️\nHamas condemned the appointment of a Moroccan ambassador to the Israeli occupation:\nIn a statement issued today, December 15, 2026, the Islamic Resistance Movement (Hamas) strongly condemned the decision to appoint a new Moroccan ambassador to the Israeli occupation. The movement asserted that this move represents a dangerous escalation, occurring amidst the occupation’s ongoing aggression, war of extermination, and the blockade imposed on the Palestinian people in the Gaza Strip.\nIt also coincides with the intensification of the occupation’s settlement activities, attempts at \"Judaization\" in the West Bank, Jerusalem, the Al-Aqsa Mosque, and various Islamic and Christian holy sites, as well as the occupation’s continued aggressive policies toward Arab nations.\nHamas emphasized that the current reality necessitates strengthening Arab and Islamic stances in support of the rights of the Palestinian people, and intensifying political and diplomatic efforts to halt the occupation’s aggression and end the suffering of the Palestinians. The movement called for a reconsideration of this step, an end to the path of normalization, and the severance of ties with the Israeli occupation—in line with the ni responsibilities held by Arab and Islamic nations—and Morocco in particular—toward Palestine and Jerusalem.\nFurthermore, Hamas expressed its pride in the Moroccan people, acknowledging their historic support for Palestine and Jerusalem, their steadfast solidarity with the rights of the Palestinian people and their just cause, their rejection of normalization, and their commitment to the core principles and foundational positions of the nation regarding the Palestinian cause.\"\n@MenchOsint",
+   "timestamp": "2026-12-15T15:12:59+00:00",
+   "has_media": true
+  },
+  {
+   "id": "29907491affe0651790d7237002231d6",
+   "url": "https://t.me/OSINTWarfare/8743",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇮🇷\n🇳🇪\n🇧🇫\n🇲🇱\n⚡️\n— Tehran announced a new partnership with Burkina Faso, Niger, and Mali, collectively known as the Alliance of Sahel States (AES), following the first round of joint talks held in Niamey on 14 December.\nThe partnership aims to strengthen military and economic cooperation, while opposing Western interference and unilateral sanctions.",
+   "timestamp": "2026-12-15T14:02:55+00:00",
+   "has_media": true
+  },
+  {
+   "id": "e903d799973cd68398a2f0795cff72e7",
+   "url": "https://t.me/MenchOsint/1087",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\nTwo Non-Compliant Oil Tankers Explode and Catch Fire North of Khasab and East of the Strait; CENTCOM’s Security Assurances Under Scrutiny:\nThe Public Relations Department of the Islamic Revolutionary Guard Corps Navy stated:\n🔹\nLast night, two non-compliant oil tankers in waters north of Khasab Port and east of the Strait of Hormuz suffered powerful explosions and caught fire after striking naval mines.\n🔹\nThese incidents once again exposed the serious dangers of navigating unauthorised routes through the Strait of Hormuz, a waterway whose realities cannot be altered by the grandiose assurances of CENTCOM commanders.\n🔹\nThe IRGC Navy issued a serious warning to tanker owners and shipping companies: Do not entrust your capital and credibility to the baseless assurances of the U.S. military. Navigating unauthorised routes and disregarding maritime warnings entails grave and potentially irreparable risks.\n🔹\nThe conduct of U.S. officials, the statement argued, reflects not an effort to guarantee maritime security but an attempt to compel tanker owners to accept risks partly created by U.S. actions. By resorting simultaneously to threats and inducements, U.S. commanders are placing vessel owners in a cycle of coercion, forcing them to bear the financial costs of U.S. political and military decisions, as well as the risks to their vessels and crews.\n🔹\nThe statement posed a pointed question: How can vessel owners trust a party claiming to provide security when its message to them amounts to:\n“Either pass through, or you will be struck”?\n🔹\nThe Strait of Hormuz cannot be governed through declarations and promises. Its security, the IRGC Navy asserted, depends on compliance with the maritime regulations of the Islamic Republic of Iran, not on assurances from U.S. commanders or the imposition of risks arising from their decisions on commercial vessels.\n🔻\n@enemywatch",
+   "timestamp": "2026-12-15T13:13:37+00:00",
+   "has_media": true
+  },
+  {
+   "id": "1ee92137a1d9fbee5289a1df9428ad4f",
+   "url": "https://t.me/MenchOsint/1085",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "✍️\n🇮🇱\n⚡️\nIsrael pulled the \"new government\" trick and many Arab nations are part of this trick, trying to absolve the entity of the crimes it committed/commits, at a moment their regime and their main backer (US-EU) is the weakest.  @MenchOsint",
+   "timestamp": "2026-12-15T12:03:38+00:00",
+   "has_media": true
+  },
+  {
+   "id": "fbce3ab81df3a048017224ce77b85fac",
+   "url": "https://t.me/OSINTWarfare/8742",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇵🇭\n🇰🇷\n⚡️\n— The Philippine Army has received the first batch of South Korean-made AT-1K Raybolt third-generation anti-tank guided missile (ATGM) systems.\nThe delivery includes five launch units and ten guided missiles.\nThe Raybolt uses an infrared imaging seeker with fire-and-forget capability, offering both top-attack and direct-attack modes.\n• Effective range: Approximately 2.5–3 km.\n• Maximum speed: Up to Mach 1.7.",
+   "timestamp": "2026-12-15T11:59:47+00:00",
+   "has_media": true
+  },
+  {
+   "id": "ec64e796815702436c321a4bb7ba0b2a",
+   "url": "https://t.me/OSINTWarfare/8740",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n⚡️\n— Photos show Russian S-400 air defence batteries deployed near Moscow State University, alongside a Pantsir short-range air defence system (SHORAD).\nA total of 16 S-300/400 transporter-erector-launchers (TELs) are visible.\nThe deployment also includes a 96L6 early-warning and target acquisition radar, a 92N6 fire-control and engagement radar, and another radar, possibly a 30N6 from the S-300P series, mounted on 40V6M masts.",
+   "timestamp": "2026-12-15T11:39:50+00:00",
+   "has_media": true
   },
   {
    "id": "c2592f2fc3d7932c0e7c71b5faba6f0c",
@@ -48,15 +255,6 @@
    "has_media": false
   },
   {
-   "id": "7dc5fdf6d787f0878b815e06c8b04382",
-   "url": "https://t.me/OSINTWarfare/8732",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "Dude looks tired as hell... I wonder if it's because of the Houthis or if it's just the coke\n🤔",
-   "timestamp": "2026-12-14T19:09:48+00:00",
-   "has_media": true
-  },
-  {
    "id": "14b073ff9c89bc4988f5f29bfa1ce1dd",
    "url": "https://t.me/TerrorAlarm/104",
    "source": "telegram",
@@ -64,240 +262,6 @@
    "text": "A global internet shutdown happening soon, AI warns.",
    "timestamp": "2026-12-14T16:30:57+00:00",
    "has_media": false
-  },
-  {
-   "id": "d77a7279237b95da85d161f228a6d4b9",
-   "url": "https://t.me/OSINTWarfare/8726",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇦\n🇷🇺\n⚡️\n— Exhausted Russian soldiers surrendered to the 119th Territorial Defense Brigade of the 14th Army Corps in Sumy Oblast after displaying a white flag and a note reading “Help.”\nAccording to Ukraine's Army Media, drone operators from the 119th Separate Territorial Defense Brigade helped guide the four soldiers safely to Ukrainian positions.",
-   "timestamp": "2026-12-14T16:28:07+00:00",
-   "has_media": true
-  },
-  {
-   "id": "3cf53b3207635a7f5f7468a7b73df6df",
-   "url": "https://t.me/warmonitors/47009",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡️\nIsraeli strike on south Lebanon\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-14T16:06:53+00:00",
-   "has_media": true
-  },
-  {
-   "id": "927e55b7df1fc283cc46de9688365139",
-   "url": "https://t.me/warmonitors/47008",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "A year ago, I put together this video showing the horrors of the Israeli crimes in Gaza.\nEvery time I have posted it, it got taken down.\nSharing it again now because we simply cannot forget.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-14T14:06:51+00:00",
-   "has_media": true
-  },
-  {
-   "id": "b90406ba0c4ec293c31fa8f4f1808245",
-   "url": "https://t.me/MenchOsint/1076",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇶\n🇮🇷\n🇺🇸\n🇮🇱\n⚡️\nThe Iraqi Foreign Minister confirms that Baghdad has suffered $60 Billion in economic losses so far due to the Regional War\nThe total damage in the Middle East exceeds $1 Trillion.\n@MenchOsint",
-   "timestamp": "2026-12-14T13:07:54+00:00",
-   "has_media": true
-  },
-  {
-   "id": "ed171c5b03fa7ba9aefb77ba43bb448d",
-   "url": "https://t.me/MenchOsint/1073",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇹🇷\n🇮🇱\n🇵🇸\n⚡️\nTurkey, as a guarantor for the ceasefire, condemns Israel's actions in Gaza.\nTurkey also continues to QUIETLY supply Israel with the oil it needs, with a network of shady oil tankers.\n@MenchOsint",
-   "timestamp": "2026-12-14T13:06:38+00:00",
-   "has_media": true
-  },
-  {
-   "id": "57e0012437749c1e524a20b596b9a184",
-   "url": "https://t.me/OSINTWarfare/8724",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇾🇪\n🇸🇦\n⚡️\n— Ansar Allah (Houthis) announced that they had shot down a Turkish-made Bayraktar Akıncı unmanned combat aerial vehicle (UCAV) operated by the Royal Saudi Air Force (RSAF) over Yemen's Al-Jawf Governorate.",
-   "timestamp": "2026-12-14T12:50:22+00:00",
-   "has_media": true
-  },
-  {
-   "id": "2a9bc4258a9a54bf014e5f5d4be9116c",
-   "url": "https://t.me/MenchOsint/1069",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇸🇩\n🚫\n🇸🇩\n🇦🇪\n🇪🇹\n⚡️\nSudanese Armed Forces reported this morning that the UAE-backed RSF militia deployed in Ethiopia fired Kamikaze Drones towards Khartoum.\n@MenchOsint",
-   "timestamp": "2026-12-14T12:06:48+00:00",
-   "has_media": false
-  },
-  {
-   "id": "6512d226bfacfa6128c847acad34f6dd",
-   "url": "https://t.me/MenchOsint/1068",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🇮🇷\n🚫\n🇰🇼\n🇺🇸\n⚡️\nIRGC Claims Destruction of US Drone Control Center at Kuwait’s Ali Al Salem Air Base  Iran’s IRGC says its Aerospace Force launched missile and drone strikes on Ali Al Salem Air Base in Kuwait, destroying a communications hub used to remotely…",
-   "timestamp": "2026-12-14T11:59:24+00:00",
-   "has_media": false
-  },
-  {
-   "id": "dd2e5329ab99e3992ae39f086b4f74b9",
-   "url": "https://t.me/OSINTWarfare/8722",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇷🇺\n⚡️\n— Russia's latest RS-28 Sarmat (Satan II) intercontinental ballistic missile (ICBM) has been placed on combat duty.\nThe Sarmat is a super-heavy, liquid-fueled, silo-based ICBM designed to carry multiple independently targetable nuclear reentry vehicles (MIRVs) or Avangard hypersonic glide vehicles. It is intended to replace the Soviet-era R-36M2 Voevoda strategic missile system.\nPutin said the missile can reach targets via both the North and South Poles and carry advanced systems designed to penetrate any missile defence system.\nHe added that Russia will continue refining the missile, improving individual components and conducting further test launches, even though the first Sarmat regiment has already been placed on combat duty.",
-   "timestamp": "2026-12-14T11:16:55+00:00",
-   "has_media": false
-  },
-  {
-   "id": "403f575fa39ec51b3ce297f1fb963f97",
-   "url": "https://t.me/MenchOsint/1065",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇸🇦\n🚫\n🇾🇪\n🆒\n⚡️\nSince 2017, Saudi Arabia has barred foreign journalists from flying to Sana'a to hide its war crimes.\nJust like Israel in Gaza, they ban independent press and then let outlets like Reuters discredit local reporting with labels like \"Houthi-run\" or \"Hamas-run\" media.\n@MenchOsint",
-   "timestamp": "2026-12-14T10:59:35+00:00",
-   "has_media": true
-  },
-  {
-   "id": "cb1030e0cf6cc3c633c1b05e94c17b01",
-   "url": "https://t.me/MenchOsint/1063",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n⚡️\nUKMTO with a time-late report confirming another tanker was struck on December 13, 19h50 UTC.\nAt the same time, we can conform the ALRAYA has successfully transited using the Iranian corridor.\n@MenchOsint",
-   "timestamp": "2026-12-14T10:54:46+00:00",
-   "has_media": true
-  },
-  {
-   "id": "4f328f44ea30d85b94f4da59fcca83d6",
-   "url": "https://t.me/OSINTWarfare/8720",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇸🇦\n🇾🇪\n⚡️\n— CCTV footage shows several bombs, believed to be GBU-12s, dropped by Royal Saudi Air Force (RSAF) aircraft striking an Ansar Allah Security Department prison in Saada. The strike killed 60 people, most of them prisoners.\nThe prisoners were said to be affiliated with the Islah Party, which opposes Ansar Allah, or to be associates and supporters of the Saudi-backed government led by Rashad al-Alimi, President of Yemen's Presidential Leadership Council (PLC).",
-   "timestamp": "2026-12-14T10:35:51+00:00",
-   "has_media": true
-  },
-  {
-   "id": "e65eaf0dd746010116e18c1f36960da7",
-   "url": "https://t.me/OSINTWarfare/8719",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇷\n🇰🇼\n🇺🇸\n⚡️\n— The IRGC Aerospace Force carried out an attack on a radio communications center at Ali Al-Salem Air Base in Kuwait, using Zolfaghar short-range ballistic missiles (SRBMs) and Shahed-136 loitering munitions.",
-   "timestamp": "2026-12-14T08:45:24+00:00",
-   "has_media": false
-  },
-  {
-   "id": "658f16d2a5e68cb6ff1b53ca6b4317ad",
-   "url": "https://t.me/MenchOsint/1060",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇾🇪\n🆒\n🚫\n🇸🇦\n⚡️\nAn alert has been issued by the Saudi National Early Warning Platform in the Sharurah Governorate.\n@MenchOsint",
-   "timestamp": "2026-12-14T07:52:36+00:00",
-   "has_media": true
-  },
-  {
-   "id": "4fda85e7dd70d7bf49cf2cea7697811b",
-   "url": "https://t.me/MenchOsint/1059",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇺🇸\n🇸🇦\n🇾🇪\n🆒\n⚡️\nTrump, in his meeting with Saudi Arabia:\n\"You have to remember one other thing. As goes Iran, so goes the Houthis. The Houthis right now, we get along with them. We're gonna have to tell them to stop shooting missiles at Saudi Arabia.\"\n@MenchOsint",
-   "timestamp": "2026-12-14T07:47:29+00:00",
-   "has_media": true
-  },
-  {
-   "id": "27f31432733aac9635d1dd9bd02f3553",
-   "url": "https://t.me/MenchOsint/1058",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🇮🇷\n🚫\n🇰🇼\n🇺🇸\n⚡️\nIRGC targeted the Communication center (used to guide U.S. drones supporting oil smuggling in the Strait of Hormuz) at the Ali Al-Salem base in Kuwait using missiles and drones. –  Statement  @MenchOsint",
-   "timestamp": "2026-12-14T07:06:21+00:00",
-   "has_media": true
-  },
-  {
-   "id": "b62cdb0b7eef94c6c35528ed0291993a",
-   "url": "https://t.me/MenchOsint/1057",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🇮🇷\n🚫\n🇰🇼\n🇺🇸\n⚡️\nIRGC targeted the Communication center (used to guide U.S. drones supporting oil smuggling in the Strait of Hormuz) at the Ali Al-Salem base in Kuwait using missiles and drones. –  Statement\n@MenchOsint",
-   "timestamp": "2026-12-14T06:59:35+00:00",
-   "has_media": true
-  },
-  {
-   "id": "8a78d24568e6fb3ebb70ac5a7c66d965",
-   "url": "https://t.me/warmonitors/47003",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nTrump: We are not currently engaged in combat with Iran and our forces on board the ships are monitoring the situation.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-14T01:01:17+00:00",
-   "has_media": false
-  },
-  {
-   "id": "fade1a7f84aca5cc6f8ae8ad40955333",
-   "url": "https://t.me/warmonitors/47004",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nTrump: We are achieving a great victory in the war against Iran and Iran can never be allowed to possess a nuclear weapon.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-14T01:01:17+00:00",
-   "has_media": false
-  },
-  {
-   "id": "f1b241c80eb0e01d86a46f07c5cc4d46",
-   "url": "https://t.me/MenchOsint/1056",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇳🇪\n🇷🇺\n🇮🇷\n🇺🇸\n🇫🇷\nIn 2024, Washington threatened Niger not to partner with Russia or Iran.\nAnd today, Russia and Iran are in, and the U.S. & France are out.\nA big\n🖕\nto imperialism.\n@MenchOsint",
-   "timestamp": "2026-12-13T21:57:37+00:00",
-   "has_media": true
-  },
-  {
-   "id": "947dcb8e8c96b37327689c6ab25237e1",
-   "url": "https://t.me/MenchOsint/1055",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇸🇦\n🚫\n🇾🇪\n🆒\nThe Saudi mercenary army is using Israel's playbook.\nSame as israel, every accusation is a confession.\n@MenchOsint",
-   "timestamp": "2026-12-13T21:34:59+00:00",
-   "has_media": true
-  },
-  {
-   "id": "789483a857ba4f5f47a748816d85b92d",
-   "url": "https://t.me/OSINTWarfare/8717",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇦\n❌\n🇷🇺\n— Ukrainian drones struck the Voronezhsintezkauchuk synthetic rubber plant in Voronezh, triggering a large-scale fire at the facility.\nOne of Russia's largest synthetic rubber producers, the plant manufactures materials used in tire production, including tires for military aircraft and heavy wheeled vehicles. Its products are classified as dual-use goods.",
-   "timestamp": "2026-12-13T21:27:45+00:00",
-   "has_media": true
-  },
-  {
-   "id": "86d892f512e3786b326129979a9db00f",
-   "url": "https://t.me/OSINTWarfare/8716",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇷🇺\n🇺🇦\n⚡️\n— The aftermath of a Russian Geran-5 strike on the roadway of the Cable-Stayed Bridge in Zaporizhzhia, Ukraine.\n📍\n47.8439139, 35.0907937",
-   "timestamp": "2026-12-13T20:36:53+00:00",
-   "has_media": true
-  },
-  {
-   "id": "39b326ee42ad5909c12af5a139d257c0",
-   "url": "https://t.me/warmonitors/47002",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nCENTCOM: Iran's claims about the explosion of 5 commercial vessels while crossing the Strait of Hormuz today are false.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-13T19:51:04+00:00",
-   "has_media": false
-  },
-  {
-   "id": "486ee0e9949b18bbf44311be86c8980b",
-   "url": "https://t.me/warmonitors/47001",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "I do wonder when Hezbollah and their crowd will realise that it is in fact over?\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-13T18:46:01+00:00",
-   "has_media": false
-  },
-  {
-   "id": "76791843be078bbfe175311b790a1e33",
-   "url": "https://t.me/warmonitors/46998",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡️\nRussian Geran-5k5 jet-drone strikes targeted the ruins of the Antonovskyi Bridge in Kherson Oblast and the hydroelectric power plant in Zaporizhzhia City.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-13T15:50:56+00:00",
-   "has_media": true
   },
   {
    "id": "6ea7b525907c3645a46ff04c0a654457",
