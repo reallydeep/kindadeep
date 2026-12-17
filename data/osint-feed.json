@@ -1,7 +1,52 @@
 {
- "generated_utc": "2026-12-16T19:28:15Z",
- "count": 48,
+ "generated_utc": "2026-12-17T00:58:55Z",
+ "count": 46,
  "items": [
+  {
+   "id": "bfe8d8d33c51afed32a29c8ff4e4d2b0",
+   "url": "https://t.me/OSINTWarfare/8777",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇦\n🇷🇺\n⚡️\n— Ukraine says preliminary analysis of warhead fragments from a Russian R-60 missile and debris from a drone recovered by the Security Service of Ukraine (SBU) near Taranske, Sumy Oblast, identified the presence of uranium-238 and uranium-235.",
+   "timestamp": "2026-12-16T22:14:22+00:00",
+   "has_media": true
+  },
+  {
+   "id": "95e3337397458bb5dd339da4924f7432",
+   "url": "https://t.me/MenchOsint/1165",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇾🇪\n🇾🇪\n🚫\n🇩🇯\n🇸🇦\n⚡️\nNobody has taken credit for sinking the Saudi tanker LILAC yet. But as I've been saying, the recent operations along the Red Sea coast and Lahj have created new opportunities for enforcing a blockade on the Bab al-Mandab by allowing Ansarallah to now fire some of their most numerous anti-ship cruise missiles and ASBMs from the safety of Al-Wazi'iyah district and under the concealment of the Kahboub mountain range into the Gulf of Aden. USVs launched from Dhubab can also reach this area.\nBY\n@bonzerbarry\nin x\n@MenchOsint",
+   "timestamp": "2026-12-16T20:34:41+00:00",
+   "has_media": true
+  },
+  {
+   "id": "8ee76e7ceb3bf934c553a5395bd2c8ac",
+   "url": "https://t.me/MenchOsint/1159",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n⚡️\nThe Strait of Hormuz faces incessant anti-ship missile fire on a daily basis.\n@MenchOsint",
+   "timestamp": "2026-12-16T20:27:50+00:00",
+   "has_media": false
+  },
+  {
+   "id": "3479a98142a20ab42c4eaf0f73f696ab",
+   "url": "https://t.me/MenchOsint/1158",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n💸\n🚫\n🇮🇷\n⚡️\nTrump threatens to reject any defense budget that would limit war with Iran.\n@MenchOsint",
+   "timestamp": "2026-12-16T20:25:41+00:00",
+   "has_media": false
+  },
+  {
+   "id": "d6239074833007ca50c990c0b78458e8",
+   "url": "https://t.me/warmonitors/47039",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "🇺🇦\n🇷🇺\n⚡\nUkraine's permanent representative to international organizations stated that nuclear materials were found in the wreckage of an R-60 missile launched at Sumy.\n@IntelSlava",
+   "timestamp": "2026-12-16T20:09:33+00:00",
+   "has_media": false
+  },
   {
    "id": "796eb23cb990e8aa3cb642eec0a31059",
    "url": "https://t.me/MenchOsint/1150",
@@ -39,33 +84,6 @@
    "has_media": false
   },
   {
-   "id": "c681e0a90ba13ae2a03fcd43ca5e89fb",
-   "url": "https://t.me/MenchOsint/1145",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇳🇵\n🇮🇱\n🇺🇳\n⚡️\nNepal Foreign minister refuses to condemn Israel, he says:\n\"I held a telephone conversation with Israel’s Foreign Minister, Yair Lapid, who conveyed his heartfelt condolences and expressed Israel’s solidarity with Nepal.\"\n@MenchOsint",
-   "timestamp": "2026-12-16T18:08:42+00:00",
-   "has_media": true
-  },
-  {
-   "id": "4ab55f81a9b4bd398c9c6c6c0e782798",
-   "url": "https://t.me/MenchOsint/1144",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇱\n🚫\n🇵🇸\n⚡️\nIsraeli fire killed one Palestinian and wounded 28 others across Gaza over the past 24 hours, the Health Ministry in Gaza said early Wednesday. The ministry's latest totals:\n🔴\n1,786 killed and 6,471 wounded since the Oct. 11, 2025 ceasefire\n🔴\n74,906 killed and 176,616 wounded since October 2023\n@MenchOsint",
-   "timestamp": "2026-12-16T17:59:33+00:00",
-   "has_media": false
-  },
-  {
-   "id": "b6c6351c553531381e7dcaf3196812d6",
-   "url": "https://t.me/MenchOsint/1140",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇶\n🇺🇸\n⚡️\nUS-backed government in Baghdad claims to have seized six likely Hadid-110 kamikaze drones in Al-Muthanna.\n@MenchOsint",
-   "timestamp": "2026-12-16T16:19:23+00:00",
-   "has_media": true
-  },
-  {
    "id": "3b21828c697ec4ca49a49bee0e6916a1",
    "url": "https://t.me/OSINTWarfare/8772",
    "source": "telegram",
@@ -84,39 +102,12 @@
    "has_media": true
   },
   {
-   "id": "7487b70d9d15f0d0a91884a86f5121fb",
-   "url": "https://t.me/MenchOsint/1136",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "Developing story—awaiting confirmation, but several UN peacekeepers may have been killed.",
-   "timestamp": "2026-12-16T15:16:02+00:00",
-   "has_media": false
-  },
-  {
-   "id": "3e38271fcb081b50d84c351434cc6836",
-   "url": "https://t.me/MenchOsint/1135",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🔴\n🇺🇸\n🇮🇱\n⚡️\nAn American aircraft, while undergoing refueling, issued a distress call south of the Israel.\n@MenchOsint",
-   "timestamp": "2026-12-16T15:14:19+00:00",
-   "has_media": false
-  },
-  {
    "id": "c09a5566390171508f2220b3dba2e20c",
    "url": "https://t.me/warmonitors/47035",
    "source": "telegram",
    "channel": "WarMonitors",
    "text": "⚡\nIsraeli media: Two dead and 15 injured, including four critically, in a shooting at a UN facility in Syria.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-16T15:04:12+00:00",
-   "has_media": false
-  },
-  {
-   "id": "36787bb0a5b99d72f812a8529771e3bb",
-   "url": "https://t.me/MenchOsint/1134",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇱\n🚫\n🇺🇳\n⚡️\nIsraeli Army: A short while ago, a shot fired by Israeli military forces deviated from its intended path and struck a UN base. We regret this incident.  @MenchOsint",
-   "timestamp": "2026-12-16T14:53:00+00:00",
    "has_media": false
   },
   {
@@ -199,15 +190,6 @@
    "text": "⚡\nSky News correspondent reports: A series of violent explosions in the center of Kyiv.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-15T19:53:06+00:00",
    "has_media": false
-  },
-  {
-   "id": "4cde937fa9d591be9556e14b6b52c0fa",
-   "url": "https://t.me/OSINTWarfare/8753",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇷🇺\n🇺🇦\n⚡️\n— Six to eight Russian-modified RM-48U ballistic missiles, launched from S-400 systems, struck Kyiv's Heating Plant No. 2.\nRussia still has the following missiles ready for use:\n• Up to 20 Iskander-M ballistic missiles in the Bryansk region;\n• A large number of RM-48U missiles, also stationed in the Bryansk region;\n• 3M22 Zircon hypersonic missiles in the Kursk and Rostov regions;\n• 3M55 Oniks cruise missiles in the Bryansk and Kursk regions.",
-   "timestamp": "2026-12-15T19:46:28+00:00",
-   "has_media": true
   },
   {
    "id": "b04b7c0e19ef7ccb5a8811c7e3a2b79b",
