@@ -30,7 +30,7 @@
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&display=swap" rel="stylesheet"/>
 
   <!-- Twitter widget script removed — X no longer supports embedded list timelines without login -->
 <style>
@@ -1628,6 +1628,112 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   outline:2px solid #4fc3f7;outline-offset:1px;
 }
 
+/* ═══════════════════════════════════════════
+   DEEP OCEAN 2.0 LAYER
+   Overrides only. No IDs, classes or JS hooks renamed.
+═══════════════════════════════════════════ */
+:root{
+  --sea-surface:#1e6fa8;
+  --sea-twilight:#0b3a63;
+  --sea-midnight:#061d38;
+  --sea-abyss:#02070f;
+  --lume:#5ce1e6;
+  --lume-soft:rgba(92,225,230,.42);
+  --lume-faint:rgba(92,225,230,.10);
+  --xrp:#f2c14e;
+  --ink:#e6f1f7;
+  --ink-dim:#8fb3c9;
+  --body:'Pixelify Sans',system-ui,sans-serif;
+  --panel:rgba(2,7,15,.92);
+  --drop:4px 4px 0 rgba(0,0,0,.55);
+  /* legacy tokens converge on the new palette */
+  --cyan:var(--lume);
+  --text-dim:var(--ink-dim);
+  --gold:var(--xrp);
+  --void:var(--sea-abyss);
+  --green:#7ee3b8;
+  --pink:var(--lume);
+  --purple:var(--lume);
+}
+
+/* Hard pixel edges stay sharp on 4K / Retina */
+svg{shape-rendering:crispEdges}
+img{image-rendering:auto}
+
+/* Repaint-free versions of the old glow keyframes (opacity only) */
+@keyframes glow-c{0%,100%{opacity:.82}50%{opacity:1}}
+@keyframes glow-g{0%,100%{opacity:.82}50%{opacity:1}}
+@keyframes glow-gr{0%,100%{opacity:.82}50%{opacity:1}}
+@keyframes pixel-border-flow{0%,100%{opacity:.85}50%{opacity:1}}
+.hero-shimmer{animation:none;background:none;-webkit-text-fill-color:var(--lume);color:var(--lume)}
+
+/* Off-screen sections stop animating */
+.sec.do-off *,.sec.do-off *::before,.sec.do-off *::after{animation-play-state:paused!important}
+
+/* ── Shared panel ─────────────────────────── */
+.dlg,.dlg-gold,.dlg-green{
+  background:var(--panel);
+  border:2px solid var(--lume-soft);
+  box-shadow:var(--drop);
+}
+.dlg-gold{border-color:rgba(242,193,78,.55)}
+.dlg-title,.dlg-title-gold,.dlg-title-green{
+  background:var(--sea-abyss);
+  border:2px solid var(--lume-soft);
+  color:var(--lume);
+  top:-15px;
+}
+.dlg-title-gold{border-color:rgba(242,193,78,.55);color:var(--xrp)}
+
+/* ── Buttons ──────────────────────────────── */
+.pbtn{font-size:10px;letter-spacing:1px;padding:13px 20px}
+.pbtn-c,.pbtn-g,.pbtn-gr{
+  background:var(--sea-abyss);
+  color:var(--lume);
+  border:2px solid var(--lume);
+  box-shadow:4px 4px 0 rgba(0,0,0,.6);
+}
+.pbtn-gr{background:var(--lume);color:var(--sea-abyss)}
+.pbtn:hover{filter:none;transform:translate(-2px,-2px);box-shadow:6px 6px 0 rgba(0,0,0,.6)}
+.pbtn:focus-visible,.mm-btn:focus-visible,button:focus-visible,a:focus-visible{
+  outline:2px solid var(--lume);outline-offset:3px;
+}
+
+/* ── Minimap ──────────────────────────────── */
+.mm-btn{background:var(--panel);border:2px solid var(--lume-soft);box-shadow:none}
+.mm-btn:hover{border-color:var(--lume);box-shadow:none;transform:none}
+.mm-btn.active{background:var(--lume-faint);border-color:var(--lume);box-shadow:inset 0 0 0 2px var(--lume)}
+.mm-line{background:var(--lume-soft);opacity:.5}
+
+/* ── Dock: one instrument bar ─────────────── */
+#news-widget,#osint-widget,#market-widget,#threat-widget,#spotify-widget{
+  background:var(--panel)!important;
+  border:2px solid var(--lume-soft)!important;
+  box-shadow:var(--drop)!important;
+  border-radius:0!important;
+}
+#market-widget{border-color:rgba(242,193,78,.55)!important}
+.news-bar,.osint-bar,.market-bar,.threat-bar,.spotify-bar{
+  background:var(--lume-faint)!important;
+  border-bottom:2px solid rgba(92,225,230,.16)!important;
+}
+.market-bar{background:rgba(242,193,78,.08)!important;border-bottom-color:rgba(242,193,78,.2)!important}
+.news-title,.osint-title,.market-title,.threat-title,.spotify-title{color:var(--ink)!important;text-shadow:none!important}
+.news-minimize,.osint-minimize,.market-minimize,.threat-minimize,.spotify-minimize{color:var(--ink-dim)!important}
+#news-widget:not(.minimized) .news-title,
+#osint-widget:not(.minimized) .osint-title,
+#threat-widget:not(.minimized) .threat-title,
+#spotify-widget:not(.minimized) .spotify-title{color:var(--lume)!important}
+#market-widget:not(.minimized) .market-title{color:var(--xrp)!important}
+.threat-live-dot{background:var(--lume);box-shadow:none}
+
+/* ── Depth HUD ────────────────────────────── */
+#depth-hud .hud-line1,#depth-hud .hud-line2{color:var(--lume);text-shadow:0 1px 0 rgba(0,0,0,.9)}
+#depth-hud .hud-line2{color:var(--ink-dim)}
+
+@media(prefers-reduced-motion:reduce){
+  .sec *,.sec *::before,.sec *::after{animation:none!important;transition:none!important}
+}
 </style>
 </head>
 <body>
@@ -4415,6 +4521,7 @@ document.getElementById('dive') && document.getElementById('dive').addEventListe
       animEls.forEach(function(el){
         el.style.animationPlayState = e.isIntersecting ? 'running' : 'paused';
       });
+      e.target.classList.toggle('do-off', !e.isIntersecting);
     });
   }, {rootMargin: '100px 0px 100px 0px', threshold: 0});
   sections.forEach(function(s){ io.observe(s); });
