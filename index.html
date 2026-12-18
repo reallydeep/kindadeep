@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover"/>
-  <title>Deep Snehal Patel · Dive In 🌊</title>
+  <title>Deep Snehal Patel | Digital Content Analyst / Business Analyst</title>
 
   <!-- Primary Meta -->
   <meta name="description" content="Deep Snehal Patel, Digital Content Analyst and Business Analyst at Colgate-Palmolive. Product content systems (PIM and DAM), workflow design, SQL and integrations. Rutgers University alum."/>
@@ -15,18 +15,24 @@
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://way2deep.xyz/"/>
-  <meta property="og:title" content="Deep Patel · Portfolio"/>
-  <meta property="og:description" content="Digital Content Analyst / Business Analyst at Colgate-Palmolive · PIM · DAM · Stibo · SQL · APIs · An 8-bit ocean dive portfolio."/>
-  <meta property="og:image" content="https://way2deep.xyz/preview.png"/>
+  <meta property="og:title" content="Deep Snehal Patel | Digital Content Analyst / Business Analyst"/>
+  <meta property="og:site_name" content="way2deep.xyz"/>
+  <meta property="og:description" content="An 8-bit ocean dive from the surface to 120 meters, with live news, markets and music. Product content (PIM, DAM, Stibo), SQL, APIs and AI workflows."/>
+  <meta property="og:image" content="https://way2deep.xyz/og.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="Pixel-art ocean scene with the name plate Deep Snehal Patel, Digital Content Analyst / Business Analyst"/>
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="Deep Patel · Portfolio"/>
-  <meta name="twitter:description" content="Digital Content Analyst / Business Analyst at Colgate-Palmolive · PIM · DAM · Stibo · SQL · APIs · An 8-bit ocean dive portfolio."/>
-  <meta name="twitter:image" content="https://way2deep.xyz/preview.png"/>
+  <meta name="twitter:title" content="Deep Snehal Patel | Digital Content Analyst / Business Analyst"/>
+  <meta name="twitter:description" content="An 8-bit ocean dive from the surface to 120 meters, with live news, markets and music. Product content (PIM, DAM, Stibo), SQL, APIs and AI workflows."/>
+  <meta name="twitter:image" content="https://way2deep.xyz/og.png"/>
 
-  <!-- Favicon (inline SVG — no external file needed) -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>"/>
+  <!-- Favicon: pixel "D" over a wave -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -1966,6 +1972,18 @@ body{timeline-scope:--dive}
   #s1 .do-sky img{width:330px}
 }
 
+/* Dolphins: swim left to right off screen, leaping out of and diving back into the water */
+@keyframes do-swim-r{from{transform:translateX(-200px)}to{transform:translateX(calc(100vw + 200px))}}
+@keyframes do-leap-arc{
+  0%{transform:translateY(64px) rotate(28deg)}
+  30%{transform:translateY(-34px) rotate(-18deg)}
+  50%{transform:translateY(-44px) rotate(0deg)}
+  72%{transform:translateY(-6px) rotate(22deg)}
+  86%,100%{transform:translateY(64px) rotate(30deg)}
+}
+#s1 .do-dolph-a img,#s1 .do-dolph-b img{animation:do-leap-arc 2.6s ease-in-out infinite;transform-origin:50% 60%}
+#s1 .do-dolph-b img{animation-delay:-.45s}
+
 @media(prefers-reduced-motion:reduce){
   .sec *,.sec *::before,.sec *::after{animation:none!important;transition:none!important}
 }
@@ -2418,9 +2436,9 @@ body{timeline-scope:--dive}
   <div style="position:absolute;z-index:8;pointer-events:none;animation:fish-l 47s linear infinite;animation-delay:-33s;top:24%"><span class="do-2f"><img src="img/scene/gull-a.webp" width="46" alt="" decoding="async" draggable="false"><img src="img/scene/gull-b.webp" width="46" alt="" decoding="async" draggable="false"></span></div>
   
   <!-- pixel dolphin jumping -->
-  <div class="do-art do-dolph-a" style="position:absolute;bottom:calc(var(--hz) - 30px);left:calc(50% - 110px);z-index:5;pointer-events:none;animation:do-dolph 3.4s ease-in-out infinite"><img src="img/scene/dolphin-a.webp" width="74" alt="" decoding="async" draggable="false"></div>
+  <div class="do-art do-dolph-a" style="position:absolute;bottom:calc(var(--hz) - 30px);left:0;z-index:5;pointer-events:none;animation:do-swim-r 26s linear infinite;animation-delay:-9s"><img src="img/scene/dolphin-a.webp" width="74" alt="" decoding="async" draggable="false"></div>
   <!-- second leaping dolphin -->
-  <div class="do-art do-dolph-b" style="position:absolute;bottom:calc(var(--hz) - 30px);left:calc(50% - 30px);z-index:5;pointer-events:none;animation:do-dolph 3.4s ease-in-out infinite;animation-delay:-1.7s"><img src="img/scene/dolphin-b.webp" width="84" alt="" decoding="async" draggable="false"></div>
+  <div class="do-art do-dolph-b" style="position:absolute;bottom:calc(var(--hz) - 30px);left:0;z-index:5;pointer-events:none;animation:do-swim-r 26s linear infinite;animation-delay:-7.6s"><img src="img/scene/dolphin-b.webp" width="84" alt="" decoding="async" draggable="false"></div>
   <!-- pixel fish jumping from water right side -->
   <div style="position:absolute;bottom:var(--hz);left:63%;z-index:5;animation:do-hop 5.2s ease-in-out infinite;animation-delay:-2s;pointer-events:none">
     <svg xmlns="http://www.w3.org/2000/svg" width="36" height="12" viewBox="0 0 12 4" shape-rendering="crispEdges"><path fill="#0b2340" d="M6 0h3v1h-3zM0 1h2v1h-2zM4 1h2v1h-2zM9 1h1v1h-1zM0 2h1v1h-1zM2 2h2v1h-2zM11 2h1v1h-1zM0 3h2v1h-2zM4 3h2v1h-2zM9 3h1v1h-1z"/><path fill="#3f7fc4" d="M1 2h1v1h-1zM4 2h6v1h-6zM6 3h3v1h-3z"/><path fill="#e6f6ff" fill-opacity="0.85" d="M6 1h3v1h-3z"/><path fill="#0a0a0a" d="M10 2h1v1h-1z"/></svg>
