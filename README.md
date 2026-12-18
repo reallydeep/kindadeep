@@ -48,6 +48,8 @@ Two kinds of data come in:
 
 If a run fails, the site keeps showing the last good file, so a bad run never breaks the page.
 
+**Live News links.** Six channels use YouTube's channel-live player, which always plays whatever that channel is streaming, so they never go stale. The other six (BBC, ABC, Sky, India TV, Fox, ME Cams) block that player, so they point to a specific broadcast. When one of those ends, run `python3 scripts/fetch_live_streams.py` on your own computer and commit `data/live-streams.json`. The site picks up the new links on the next visit. This can't run on a schedule because YouTube blocks requests from GitHub's and Vercel's servers.
+
 ## Project layout
 
 ```

@@ -4133,37 +4133,34 @@ document.getElementById('dive') && document.getElementById('dive').addEventListe
      · intel:true      adds the .intel pixel-color variant to the tab.
 ═══════════════════════════════════════════════════════════════════════ */
 window.NEWS_SOURCES = [
-  { name:'BBC',        short:'BBC',    vid:'-NabWfv-VdA' },
-  { name:'AL JAZEERA', short:'AJ',     vid:'gCNeDWCI0vo' },
-  { name:'NBC',        short:'NBC',    vid:'7r0nbR3nnaA' },
-  { name:'ABC',        short:'ABC',    channelId:'UCBi2mrWuNuyYy4gbM6fU18Q' },
-  { name:'REUTERS',    short:'RTR',    channelId:'UChqUTb7kYRX8-EiaN3XFrSQ' },
+  /* channelId = always plays that channel's current live stream (self-updating).
+     vid = a pinned broadcast, for channels that block the channel-live player;
+     refresh these with scripts/fetch_live_streams.py (writes data/live-streams.json). */
+  { name:'BBC', short:'BBC', vid:'buug6eatlFc' },
+  { name:'AL JAZEERA', short:'AJ', channelId:'UCNye-wNBqNL5ZzHSJj3l8Bg' },
+  { name:'NBC', short:'NBC', channelId:'UCeY0bbntWzzVIaj2z3QigXg' },
+  { name:'ABC', short:'ABC', vid:'rXf1YlxrP9s' },
+  { name:'REUTERS', short:'RTR', channelId:'UChqUTb7kYRX8-EiaN3XFrSQ' },
   { name:'SKY NEWS',   short:'SKY',    channelId:'UCkFclpi8U9VJjfxLYoms7Aw' },
-  { name:'FRANCE 24',  short:'FR24',   channelId:'UCCCPCZNChQdGa9EkATeye4g' },
-  { name:'INDIA TV',   short:'IND',    vid:'Nq2wYlWFucg', si:'vY5Pqik8ZESH6xm7' },
-  { name:'BLOOMBERG',  short:'BLMBRG', vid:'QB5BNdBFujE' },
-  { name:'FOX',        short:'FOX',    vid:'NCgkLZySIl8' },
-  { name:'🔴 ME CAMS', short:'🔴 ME',  vid:'q1NR5q9tZd0', intel:true },
-  { name:'🔵 UA CAMS', short:'🔵 UA',  vid:'e2gC37ILQmk', si:'SOVv65ua9JG1mj6n', intel:true }
+  { name:'FRANCE 24', short:'FR24', channelId:'UCCCPCZNChQdGa9EkATeye4g' },
+  { name:'INDIA TV', short:'IND', vid:'k-izZHjJ8Vw' },
+  { name:'BLOOMBERG', short:'BLMBRG', channelId:'UCIALMKvObZNtJ6AmdCLP7Lg' },
+  { name:'FOX', short:'FOX', vid:'NCgkLZySIl8' },
+  { name:'🔴 ME CAMS', short:'🔴 ME', vid:'q1NR5q9tZd0', intel:true },
+  { name:'🔵 UA CAMS', short:'🔵 UA', channelId:'UCzpQxPIFPy4PgpULtRsE-nA', intel:true }
 ];
 
-/* Live stream IDs: /api/live-streams (Vercel, cached 30 min), else data/live-streams.json.
-   A fresh ID replaces the pinned one; if the file is missing, the pinned IDs above are used. */
+/* Pinned broadcasts get the newest IDs from data/live-streams.json when it is fresher. */
 (function(){
   if (!window.fetch) return;
-  function get(u){ return fetch(u, {cache:'no-store'}).then(function(r){ return r.ok ? r.json() : null; }); }
-  /* Live lookup on Vercel first; the saved file is the backup. */
-  get('/api/live-streams')
-    .then(function(d){ return (d && d.streams && Object.keys(d.streams).length) ? d : get('data/live-streams.json'); })
-    .catch(function(){ return get('data/live-streams.json'); })
+  fetch('data/live-streams.json', {cache:'no-store'})
+    .then(function(r){ return r.ok ? r.json() : null; })
     .then(function(d){
       var live = d && d.streams;
       if (!live) return;
       window.NEWS_SOURCES.forEach(function(s){
         var v = live[s.name];
-        if (typeof v === 'string' && /^[A-Za-z0-9_-]{11}$/.test(v)) {
-          s.vid = v; delete s.si; delete s.channelId;
-        }
+        if (!s.channelId && typeof v === 'string' && /^[A-Za-z0-9_-]{11}$/.test(v)) { s.vid = v; delete s.si; }
       });
     })
     .catch(function(){});
