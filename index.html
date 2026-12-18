@@ -1972,8 +1972,14 @@ body{timeline-scope:--dive}
   #s1 .do-sky img{width:330px}
 }
 
-/* Dolphins: swim left to right off screen, leaping out of and diving back into the water */
-@keyframes do-swim-r{from{transform:translateX(-200px)}to{transform:translateX(calc(100vw + 200px))}}
+/* Dolphins: swim slowly toward the NYC coast, leaping out of and diving back into the water,
+   then slip under the surface just before the shoreline */
+#s1{--coast:650px}
+@keyframes do-swim-r{
+  0%{transform:translateX(24vw);opacity:0}
+  6%,90%{opacity:1}
+  100%{transform:translateX(calc(100vw - var(--coast)));opacity:0}
+}
 @keyframes do-leap-arc{
   0%{transform:translateY(64px) rotate(28deg)}
   30%{transform:translateY(-34px) rotate(-18deg)}
@@ -1981,8 +1987,10 @@ body{timeline-scope:--dive}
   72%{transform:translateY(-6px) rotate(22deg)}
   86%,100%{transform:translateY(64px) rotate(30deg)}
 }
-#s1 .do-dolph-a img,#s1 .do-dolph-b img{animation:do-leap-arc 2.6s ease-in-out infinite;transform-origin:50% 60%}
-#s1 .do-dolph-b img{animation-delay:-.45s}
+#s1 .do-dolph-a img,#s1 .do-dolph-b img{animation:do-leap-arc 4.4s ease-in-out infinite;transform-origin:50% 60%}
+#s1 .do-dolph-b img{animation-delay:-1.3s}
+@media(min-width:1025px) and (max-width:1100px){#s1{--coast:530px}}
+@media(min-width:769px) and (max-width:1024px){#s1{--coast:480px}}
 
 @media(prefers-reduced-motion:reduce){
   .sec *,.sec *::before,.sec *::after{animation:none!important;transition:none!important}
@@ -2436,9 +2444,9 @@ body{timeline-scope:--dive}
   <div style="position:absolute;z-index:8;pointer-events:none;animation:fish-l 47s linear infinite;animation-delay:-33s;top:24%"><span class="do-2f"><img src="img/scene/gull-a.webp" width="46" alt="" decoding="async" draggable="false"><img src="img/scene/gull-b.webp" width="46" alt="" decoding="async" draggable="false"></span></div>
   
   <!-- pixel dolphin jumping -->
-  <div class="do-art do-dolph-a" style="position:absolute;bottom:calc(var(--hz) - 30px);left:0;z-index:5;pointer-events:none;animation:do-swim-r 26s linear infinite;animation-delay:-9s"><img src="img/scene/dolphin-a.webp" width="74" alt="" decoding="async" draggable="false"></div>
+  <div class="do-art do-dolph-a" style="position:absolute;bottom:calc(var(--hz) - 30px);left:0;z-index:5;pointer-events:none;animation:do-swim-r 34s linear infinite;animation-delay:-12s"><img src="img/scene/dolphin-a.webp" width="74" alt="" decoding="async" draggable="false"></div>
   <!-- second leaping dolphin -->
-  <div class="do-art do-dolph-b" style="position:absolute;bottom:calc(var(--hz) - 30px);left:0;z-index:5;pointer-events:none;animation:do-swim-r 26s linear infinite;animation-delay:-7.6s"><img src="img/scene/dolphin-b.webp" width="84" alt="" decoding="async" draggable="false"></div>
+  <div class="do-art do-dolph-b" style="position:absolute;bottom:calc(var(--hz) - 30px);left:0;z-index:5;pointer-events:none;animation:do-swim-r 34s linear infinite;animation-delay:-7s"><img src="img/scene/dolphin-b.webp" width="84" alt="" decoding="async" draggable="false"></div>
   <!-- pixel fish jumping from water right side -->
   <div style="position:absolute;bottom:var(--hz);left:63%;z-index:5;animation:do-hop 5.2s ease-in-out infinite;animation-delay:-2s;pointer-events:none">
     <svg xmlns="http://www.w3.org/2000/svg" width="36" height="12" viewBox="0 0 12 4" shape-rendering="crispEdges"><path fill="#0b2340" d="M6 0h3v1h-3zM0 1h2v1h-2zM4 1h2v1h-2zM9 1h1v1h-1zM0 2h1v1h-1zM2 2h2v1h-2zM11 2h1v1h-1zM0 3h2v1h-2zM4 3h2v1h-2zM9 3h1v1h-1z"/><path fill="#3f7fc4" d="M1 2h1v1h-1zM4 2h6v1h-6zM6 3h3v1h-3z"/><path fill="#e6f6ff" fill-opacity="0.85" d="M6 1h3v1h-3z"/><path fill="#0a0a0a" d="M10 2h1v1h-1z"/></svg>
@@ -2562,7 +2570,7 @@ body{timeline-scope:--dive}
             I'm on the Global Digital Applications team in Piscataway, NJ. Every product has two sides online: its details (name, size, ingredients, claims) and its media (photos, videos, brand files). Those live in two systems, PIM and DAM. My job is to keep them working together, map how content moves from a new product to the page a shopper sees, and fix whatever slows it down.
           </div>
           <div class="do-p" style="margin-bottom:14px">
-            Before Colgate, I spent four years as a business analyst in supply chain technology. At <span style="color:var(--cyan)">Bergen Logistics / Cloud X Systems</span> I wrote the requirements for warehouse management and EDI features. At <span style="color:var(--cyan)">SML Group</span> I handled EDI, RFID and SQL work for retailers like Walmart, Tory Burch, American Eagle and Telfar.
+            Before Colgate, I spent four years as a business analyst in supply chain technology. At <span style="color:var(--cyan)">Bergen Logistics / Cloud X Systems</span> I wrote build-ready requirements for warehouse management, CRM and AI ticketing features, and helped rewrite a legacy WMS into a modern cloud platform. At <span style="color:var(--cyan)">SML Group</span> I handled EDI, RFID and SQL work for retailers like Walmart, Tory Burch, American Eagle and Telfar.
 </div>
           <div class="do-p" style="margin-bottom:18px">
             Rutgers B.A. in IT &amp; Informatics, minor in Business &amp; Entrepreneurship. Dean's List six times, GPA 3.50.
@@ -2908,13 +2916,23 @@ body{timeline-scope:--dive}
     <div class="modal-scroll"><div class="dlg">
       <div class="dlg-title">🚢 BERGEN LOGISTICS / CLOUD X SYSTEMS</div>
       <div style="margin-top:18px">
-        <div style="color:var(--cyan);font-size:11px;margin-bottom:6px">Technical Business Analyst I · WMS/EDI</div>
-        <div style="color:#90caf9;font-size:8px;margin-bottom:22px">Oct 2025 – Aug 2026 · North Bergen, NJ</div>
+        <div style="color:var(--cyan);font-size:11px;margin-bottom:6px">Technical Business Analyst I · WMS, CRM &amp; Internal Tools</div>
+        <div style="color:#90caf9;font-size:8px;margin-bottom:18px">Oct 2025 – Aug 2026 · North Bergen, NJ</div>
+        <div class="do-p" style="margin-bottom:18px;padding:12px 14px;border:2px solid var(--lume-soft, rgba(92,225,230,.35));background:rgba(92,225,230,.06)">
+          <span style="color:var(--gold)">Why it matters:</span> Bergen Logistics is a third-party logistics company that runs fulfillment for fashion, beauty and footwear brands on CloudX, the warehouse management system it builds in-house. Every feature I specified decides how products get received, stored, picked and shipped across its warehouses.
+        </div>
         <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:12px">
-          <li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span>Led requirement gathering for high-impact WMS features across inbound, outbound, retail replenishment &amp; store management, translating Ops/Support/Product needs into user stories, process flows, and tech specs for CloudX dev team.</li>
-          <li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span>Drove Agile delivery through backlog grooming, sprint planning, QA test case validation, end-to-end UAT cycles, demos &amp; successful production deployments to key U.S. warehouse sites.</li>
-          <li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span>Managed EDI integration workflows ensuring seamless data exchange between WMS and external partners &amp; retailers.</li>
+          <li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span><b>Wrote build-ready WMS requirements.</b> Specified CloudX warehouse features across inbound, outbound, picking, retail replenishment and store management, down to the CRUD level: who can create, view, edit, cancel or hold a record, which statuses it moves through, and what validations stop bad data.</li>
+          <li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span><b>Helped rewrite a legacy system into a modern one.</b> Documented what the legacy WMS actually did, kept the business rules that mattered and dropped the ones that didn't, so each module could be rebuilt cleanly on the cloud platform.</li>
+          <li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span><b>Walked developers through the heaviest features.</b> Led feature walkthroughs with the dev team covering data structures, process flows, status logic and edge cases, so builds matched the design the first time.</li>
+          <li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span><b>Designed CRM and internal tools.</b> Wrote requirements for CRM systems and a new internal ticketing system that uses AI to sort tickets, route them to the right team and suggest a fix.</li>
+          <li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span><b>Connected systems to close tickets faster.</b> Linked APIs, EDI feeds and other software so support issues could be traced across systems and resolved at the root, not patched by hand.</li>
+          <li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span><b>Used AI as a daily working tool.</b> Used LLMs to draft specs, check requirements against existing code and standards, and speed up research and test case writing, with every output reviewed before it reached a developer.</li>
+          <li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span><b>Ran Agile delivery end to end.</b> Backlog grooming, sprint planning, QA test cases, UAT, demos and production rollouts to U.S. warehouse sites.</li>
         </ul>
+        <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:8px">
+          <span class="skp">WMS (CloudX)</span><span class="skp">CRUD Requirements</span><span class="skp">Legacy Modernization</span><span class="skp">Feature Walkthroughs</span><span class="skp">CRM Systems</span><span class="skp">AI Ticketing</span><span class="skp">APIs</span><span class="skp">EDI</span><span class="skp">LLM Prompting</span><span class="skp">SQL</span><span class="skp">Agile / Scrum</span><span class="skp">UAT</span><span class="skp">Azure DevOps</span>
+        </div>
       </div>
       <button class="pbtn pbtn-c" style="margin-top:22px" onclick="closeModal('mod-bergen')">✕ Close</button>
     </div></div>
