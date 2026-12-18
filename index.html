@@ -1780,6 +1780,27 @@ img{image-rendering:auto}
 .stat-bar-fill{background:var(--lume)}
 .mob-drawer{border-color:var(--lume-soft)}
 
+/* ── Sonar depth gauge (the signature) ─────
+   Native scroll-driven animation: no JS, runs on the compositor.
+   Browsers without scroll timelines simply show the empty gauge. */
+body{timeline-scope:--dive}
+#dive{scroll-timeline:--dive block}
+#depth-hud::before,#depth-hud::after{
+  content:'';position:fixed;left:26px;top:76px;bottom:96px;width:8px;pointer-events:none;
+}
+#depth-hud::before{
+  border:2px solid var(--lume-soft);
+  background:repeating-linear-gradient(to bottom,transparent 0 10px,rgba(92,225,230,.35) 10px 12px);
+}
+#depth-hud::after{
+  left:30px;width:4px;top:80px;bottom:100px;
+  background:var(--lume);
+  transform-origin:top;transform:scaleY(0);
+  animation:do-gauge linear both;animation-timeline:--dive;
+}
+@keyframes do-gauge{to{transform:scaleY(1)}}
+@supports not (animation-timeline:scroll()){#depth-hud::after{display:none}}
+
 @media(prefers-reduced-motion:reduce){
   .sec *,.sec *::before,.sec *::after{animation:none!important;transition:none!important}
 }
