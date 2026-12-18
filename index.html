@@ -46,7 +46,7 @@
   --text-dim:#b3e5fc;
   --void:#020510;
   /* ─── Unified function-bar dock system (NEWS / OSINT / MARKET / WAR PROB / MIX) ─── */
-  --fbar-w:188px;        /* collapsed bar width — identical for all 5 */
+  --fbar-w:216px;        /* collapsed bar width — identical for all 5 */
   --fbar-w-open:344px;   /* expanded panel width: original full size (one open at a time) */
   --fbar-h:38px;         /* collapsed header min-height — identical for all 5 */
   --fbar-gap:16px;       /* spacing between adjacent docked bars */
@@ -1031,7 +1031,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
     display:block!important;
     left:50%!important;
     transform:translateX(-50%)!important;
-    bottom:calc(var(--hz) - 10px)!important;   /* sits on the waterline */
+    bottom:calc(var(--hz) - 30px)!important;   /* hull sits in the water */
     animation:bob-sm 3s ease-in-out infinite!important;
   }
   /* Scale down SVG for mobile */
@@ -1570,7 +1570,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 /* Laptop (1025–1365px): collapsed bars stay tidy; one open panel keeps a healthy size. */
 @media(min-width:1025px) and (max-width:1365px){
   :root{
-    --fbar-w:158px;
+    --fbar-w:min(212px, calc((50vw - 272px) / 1.5));
     --fbar-w-open:300px;
     --fbar-gap:12px;
     --fbar-edge:14px;
@@ -1878,7 +1878,7 @@ body{timeline-scope:--dive}
   #s1{--hz:max(104px,14vh)}
   #s1 .px-boat{left:4%!important;transform:none!important}
   #s1 .px-boat svg{width:112px!important;height:81px!important}
-  #s1 [style*="right:0;z-index:7"]{transform:scale(.62);transform-origin:bottom right}
+
   #s1 .scroll-arrow{position:relative;z-index:9}
 }
 
@@ -1928,10 +1928,41 @@ body{timeline-scope:--dive}
   #s1 .px-sun img{width:64px}
   #s1 .do-art img[src*="whale"]{width:96px}
   #s1 .do-art img[src*="dolphin"]{width:54px}
-  #s1 [style*="left:calc(55% + 84px)"]{left:calc(55% + 60px)!important}
   #s1 .do-sea{height:70px;background-size:1948px 70px;top:10px;animation-name:do-sea-m}
   @keyframes do-sea-m{to{transform:translateX(-1948px)}}
   #s1 .wave-band{background:linear-gradient(180deg,transparent 0 78px,#2779b1 78px,#1f6aa3 70%,#1e6fa8 100%)!important}
+}
+
+/* Realism: things sit IN the water (wave layer z:6 covers their base), size = distance */
+#s1 .px-boat{left:6%;bottom:calc(var(--hz) - 40px);z-index:5;animation:do-rock 5s ease-in-out infinite}
+#s1 .px-boat img{width:214px}
+@keyframes do-rock{0%,100%{transform:rotate(-1.4deg) translateY(0)}50%{transform:rotate(1.2deg) translateY(-3px)}}
+#s1 .do-whale img[src*="whale"]{width:140px}
+#s1 .do-sky img{width:500px;filter:saturate(.82) contrast(.9) brightness(1.06)}
+#s1 .do-sky{opacity:.94}
+#s1 .hero{margin-top:-4vh}
+@media(max-width:1100px) and (min-width:1025px){#s1 .do-sky img{width:380px}}
+@media(max-width:768px){
+  #s1 .px-boat{left:3%!important;bottom:calc(var(--hz) - 30px)!important}
+  #s1 .do-sky{right:0!important;bottom:calc(var(--hz) - 14px)!important}
+  #s1 .do-sky img{width:228px}
+  #s1 .px-boat img{width:124px}
+  #s1 .hero{margin-top:0}
+}
+
+/* Dock: labels fit at every width (no clipped "WAR PROBABI") */
+.news-title,.osint-title,.market-title,.threat-title,.spotify-title{letter-spacing:.6px!important;white-space:nowrap}
+@media(min-width:769px) and (max-width:940px){html .news-title,html .osint-title,html .market-title,html .threat-title,html .spotify-title{font-size:6px!important;letter-spacing:0!important}}
+@media(min-width:1025px) and (max-width:1180px){:root{--fbar-w:182px;--fbar-slot:196px}html .news-title,html .osint-title,html .market-title,html .threat-title,html .spotify-title{font-size:6.5px!important;letter-spacing:0!important}}
+@media(min-width:1025px) and (max-width:1365px){
+  .news-title,.osint-title,.market-title,.threat-title,.spotify-title{font-size:7px!important;letter-spacing:.3px!important}
+}
+@media(min-width:769px) and (max-width:1024px){
+  :root{--fbar-w:min(178px, calc((50vw - 32px) / 2.5));--fbar-slot:calc(var(--fbar-w) + 10px)}
+  .news-title,.osint-title,.market-title,.threat-title,.spotify-title{font-size:6.5px!important;letter-spacing:0!important}
+  #s1 .do-whale{display:none}
+  #s1 .px-boat img{width:170px}
+  #s1 .do-sky img{width:330px}
 }
 
 @media(prefers-reduced-motion:reduce){
@@ -2386,19 +2417,19 @@ body{timeline-scope:--dive}
   <div style="position:absolute;z-index:8;pointer-events:none;animation:fish-l 47s linear infinite;animation-delay:-33s;top:24%"><span class="do-2f"><img src="img/scene/gull-a.webp" width="46" alt="" decoding="async" draggable="false"><img src="img/scene/gull-b.webp" width="46" alt="" decoding="async" draggable="false"></span></div>
   
   <!-- pixel dolphin jumping -->
-  <div class="do-art" style="position:absolute;bottom:calc(var(--hz) - 18px);left:55%;z-index:5;pointer-events:none;animation:do-dolph 3.4s ease-in-out infinite"><img src="img/scene/dolphin-a.webp" width="74" alt="" decoding="async" draggable="false"></div>
+  <div class="do-art do-dolph-a" style="position:absolute;bottom:calc(var(--hz) - 30px);left:calc(50% - 110px);z-index:5;pointer-events:none;animation:do-dolph 3.4s ease-in-out infinite"><img src="img/scene/dolphin-a.webp" width="74" alt="" decoding="async" draggable="false"></div>
   <!-- second leaping dolphin -->
-  <div class="do-art" style="position:absolute;bottom:calc(var(--hz) - 18px);left:calc(55% + 84px);z-index:5;pointer-events:none;animation:do-dolph 3.4s ease-in-out infinite;animation-delay:-1.7s"><img src="img/scene/dolphin-b.webp" width="84" alt="" decoding="async" draggable="false"></div>
+  <div class="do-art do-dolph-b" style="position:absolute;bottom:calc(var(--hz) - 30px);left:calc(50% - 30px);z-index:5;pointer-events:none;animation:do-dolph 3.4s ease-in-out infinite;animation-delay:-1.7s"><img src="img/scene/dolphin-b.webp" width="84" alt="" decoding="async" draggable="false"></div>
   <!-- pixel fish jumping from water right side -->
   <div style="position:absolute;bottom:var(--hz);left:63%;z-index:5;animation:do-hop 5.2s ease-in-out infinite;animation-delay:-2s;pointer-events:none">
     <svg xmlns="http://www.w3.org/2000/svg" width="36" height="12" viewBox="0 0 12 4" shape-rendering="crispEdges"><path fill="#0b2340" d="M6 0h3v1h-3zM0 1h2v1h-2zM4 1h2v1h-2zM9 1h1v1h-1zM0 2h1v1h-1zM2 2h2v1h-2zM11 2h1v1h-1zM0 3h2v1h-2zM4 3h2v1h-2zM9 3h1v1h-1z"/><path fill="#3f7fc4" d="M1 2h1v1h-1zM4 2h6v1h-6zM6 3h3v1h-3z"/><path fill="#e6f6ff" fill-opacity="0.85" d="M6 1h3v1h-3z"/><path fill="#0a0a0a" d="M10 2h1v1h-1z"/></svg>
   </div>
 
   <!-- pixel whale spouting (far left) -->
-  <div class="do-art" style="position:absolute;bottom:calc(var(--hz) - 14px);left:28%;z-index:5;animation:bob-sm 4s ease-in-out infinite;pointer-events:none"><span class="do-spout"><img src="img/scene/spout.webp" width="40" alt="" decoding="async" draggable="false"></span><img src="img/scene/whale.webp" width="130" alt="" decoding="async" draggable="false"></div>
+  <div class="do-art do-whale" style="position:absolute;bottom:calc(var(--hz) - 30px);left:24%;z-index:5;animation:bob-sm 4s ease-in-out infinite;pointer-events:none"><span class="do-spout"><img src="img/scene/spout.webp" width="40" alt="" decoding="async" draggable="false"></span><img src="img/scene/whale.webp" width="130" alt="" decoding="async" draggable="false"></div>
 
   <!-- pixel NYC skyline (right side, sitting on water) -->
-  <div class="do-art do-sky" style="position:absolute;bottom:calc(var(--hz) - 8px);right:0;z-index:7;pointer-events:none"><img src="img/scene/skyline.webp" width="600" alt="" decoding="async" draggable="false" class="do-nyc"></div>
+  <div class="do-art do-sky" style="position:absolute;bottom:calc(var(--hz) - 18px);right:72px;z-index:5;pointer-events:none"><img src="img/scene/skyline.webp" width="600" alt="" decoding="async" draggable="false" class="do-nyc"></div>
 
   <!-- Pixel sun -->
   <div class="px-sun"><img src="img/scene/sun.webp" width="92" alt="" decoding="async" draggable="false" class="do-sun"></div>
