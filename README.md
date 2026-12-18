@@ -2,7 +2,7 @@
 
 # way2deep.xyz
 
-This is the personal site of Deep Snehal Patel, a Technical Business Analyst working on warehouse management and EDI systems. It is built as an 8-bit ocean dive. You start on the surface, and each section you scroll to sits a little deeper, until you reach the contact page at 120 meters.
+This is the personal site of Deep Snehal Patel, a Digital Content Analyst at Colgate-Palmolive. Before that, Deep spent four years as a business analyst on warehouse management and EDI systems. The site is built as an 8-bit ocean dive. You start on the surface, and each section you scroll to sits a little deeper, until you reach the contact page at 120 meters.
 
 **Live:** [way2deep.xyz](https://way2deep.xyz) · [LinkedIn](https://linkedin.com/in/dspatel00) · [GitHub](https://github.com/reallydeep)
 
@@ -15,7 +15,7 @@ This is the personal site of Deep Snehal Patel, a Technical Business Analyst wor
 | 0 m | Surface | Name plate, sailboat, skyline, seagulls, leaping dolphins, XRP tokens raining from the clouds |
 | 10 m | About | Bio, stats and an ID card, with sardine schools and a sea turtle passing by |
 | 25 m | Skills Reef | A treasure chest that opens to show skills, plus power-level bars and the reef fish you'd expect at that depth |
-| 50 m | Experience Wreck | Work history pinned to a sunken ship. Click a plaque for details |
+| 50 m | Experience Wreck | Work history pinned to a sunken ship, from Colgate-Palmolive back to Rutgers. Click a plaque for details |
 | 65 m | Hobbies | Travel polaroids (click to enlarge), a sand floor with stingrays and hermit crabs |
 | 80 m | Projects | Project cards in the twilight zone, with a manta ray and squid |
 | 120 m | Contact | Email, LinkedIn, GitHub and resume, with anglerfish in the dark |
@@ -104,5 +104,5 @@ The OSINT posts are unverified and are shown as they were posted. Check other so
 
 ## Contact
 
-Deep Snehal Patel, Technical Business Analyst (WMS, EDI).
+Deep Snehal Patel, Digital Content Analyst at Colgate-Palmolive.
 Reach me on [LinkedIn](https://linkedin.com/in/dspatel00) or through the email button on the site.
