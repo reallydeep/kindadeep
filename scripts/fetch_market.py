@@ -1,15 +1,13 @@
 #!/usr/bin/env python3
-"""Build data/market.json from Stooq's free, keyless quote endpoint.
+"""Build data/market.json from free, keyless public quote endpoints.
 
-Yahoo Finance blocks datacenter / CI IP ranges, so the GitHub Action could not
-fetch it. Stooq serves cloud IPs reliably and returns the latest close plus the
-previous close for every symbol in a SINGLE request, from which we compute the
-percentage change. No API key, no login. Crypto is handled live, client-side,
-by CoinGecko (not here).
+Primary source is CNBC's public quote service (one request for every symbol).
+Any index CNBC does not return falls back to Yahoo Finance's chart endpoint,
+one request per symbol. Stooq was the original source but removed its CSV
+endpoint in mid-2026. No API key, no login. Crypto is handled live,
+client-side, by CoinGecko (not here).
 """
 
-import csv
-import io
 import json
 import os
 import sys
@@ -19,26 +17,29 @@ from datetime import datetime, timezone
 import requests
 
 # ── Config (edit freely) ────────────────────────────────────────────────────
-# Each country: code, name, flag, and a list of (stooq_symbol, label, currency).
+# Each country: code, name, flag, and a list of
+# (site_symbol, label, currency, cnbc_symbol, yahoo_symbol). site_symbol is the
+# stable id written to the JSON; a None source symbol means "skip that source".
 # The FIRST index is the headline shown collapsed; the rest appear on drill-down.
 COUNTRIES = [
     {"code": "US", "name": "USA", "flag": "🇺🇸", "indices": [
-        ("^spx", "S&P 500", "USD"), ("^dji", "Dow Jones", "USD"), ("^ndq", "Nasdaq", "USD"),
+        ("^spx", "S&P 500", "USD", ".SPX", "^GSPC"), ("^dji", "Dow Jones", "USD", ".DJI", "^DJI"), ("^ndq", "Nasdaq", "USD", ".IXIC", "^IXIC"),
     ]},
     {"code": "JP", "name": "JAPAN", "flag": "🇯🇵", "indices": [
-        ("^nkx", "Nikkei 225", "JPY"),
+        ("^nkx", "Nikkei 225", "JPY", ".N225", "^N225"),
     ]},
     {"code": "IN", "name": "INDIA", "flag": "🇮🇳", "indices": [
-        ("^snx", "SENSEX", "INR"),
+        ("^snx", "SENSEX", "INR", None, "^BSESN"),
+        ("^nsei", "NIFTY 50", "INR", ".NSEI", "^NSEI"),
     ]},
     {"code": "RU", "name": "RUSSIA", "flag": "🇷🇺", "indices": [
-        ("^moex", "MOEX", "RUB"), ("^rts", "RTS", "USD"),
+        ("^moex", "MOEX", "RUB", None, "IMOEX.ME"), ("^rts", "RTS", "USD", None, "RTSI.ME"),
     ]},
     {"code": "CN", "name": "CHINA", "flag": "🇨🇳", "indices": [
-        ("^shc", "Shanghai", "CNY"), ("^hsi", "Hang Seng", "HKD"),
+        ("^shc", "Shanghai", "CNY", ".SSEC", "000001.SS"), ("^hsi", "Hang Seng", "HKD", ".HSI", "^HSI"),
     ]},
     {"code": "UK", "name": "LONDON", "flag": "🇬🇧", "indices": [
-        ("^ukx", "FTSE 100", "GBP"), ("^ftm", "FTSE 250", "GBP"),
+        ("^ukx", "FTSE 100", "GBP", ".FTSE", "^FTSE"), ("^ftm", "FTSE 250", "GBP", ".FTMC", "^FTMC"),
     ]},
 ]
 
@@ -48,30 +49,24 @@ USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 )
-# f=sohlcp -> Symbol, Open, High, Low, Close, Prev (previous close)
-STOOQ_URL = "https://stooq.com/q/l/?s={}&f=sohlcp&h&e=csv"
+CNBC_URL = ("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol"
+            "?symbols={}&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json")
+YAHOO_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{}?range=5d&interval=1d"
 
 OUT_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "market.json")
 
 
-def fetch_stooq(symbols):
-    """One request for all symbols -> {SYMBOL: {close, prev}} (keys uppercased)."""
-    url = STOOQ_URL.format("+".join(symbols))
+def get_with_retry(url):
     last_exc = None
     for attempt in range(len(BACKOFF) + 1):
         try:
             r = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
             r.raise_for_status()
-            out = {}
-            for row in csv.DictReader(io.StringIO(r.text)):
-                sym = (row.get("Symbol") or "").upper()
-                try:
-                    out[sym] = {"close": float(row["Close"]), "prev": float(row["Prev"])}
-                except (ValueError, KeyError, TypeError):
-                    continue  # N/D rows
-            if out:
-                return out
-            raise ValueError("no parseable rows")
+            return r
+        except requests.HTTPError as exc:
+            if exc.response is not None and 400 <= exc.response.status_code < 500:
+                raise  # blocked or rate-limited: retrying will not help
+            last_exc = exc
         except Exception as exc:
             last_exc = exc
             if attempt < len(BACKOFF):
@@ -79,22 +74,66 @@ def fetch_stooq(symbols):
     raise last_exc
 
 
-def main():
-    all_symbols = [sym for c in COUNTRIES for sym, _, _ in c["indices"]]
-
+def to_num(v):
     try:
-        quotes = fetch_stooq(all_symbols)
-        print("[stooq] {}/{} quotes".format(len(quotes), len(all_symbols)))
+        return float(str(v).replace(",", "").replace("%", ""))
+    except (TypeError, ValueError):
+        return None
+
+
+def fetch_cnbc(symbols):
+    """One request for all CNBC symbols -> {cnbc_symbol: {close, prev}}."""
+    if not symbols:
+        return {}
+    r = get_with_retry(CNBC_URL.format("|".join(symbols)))
+    quotes = r.json().get("FormattedQuoteResult", {}).get("FormattedQuote", [])
+    out = {}
+    for q in quotes:
+        close, prev = to_num(q.get("last")), to_num(q.get("previous_day_closing"))
+        if close and prev:
+            out[q.get("symbol")] = {"close": close, "prev": prev}
+    return out
+
+
+def fetch_yahoo(symbol):
+    """One Yahoo chart request -> {close, prev} or None."""
+    try:
+        r = get_with_retry(YAHOO_URL.format(requests.utils.quote(symbol, safe="")))
+        res = r.json()["chart"]["result"][0]
+        close = res["meta"].get("regularMarketPrice")
+        closes = [c for c in res["indicators"]["quote"][0]["close"] if c is not None]
+        if close and len(closes) >= 2:
+            return {"close": float(close), "prev": float(closes[-2])}
     except Exception as exc:
-        print("[ERROR] Stooq fetch failed: {}; keeping previous feed".format(exc), file=sys.stderr)
-        sys.exit(1)
+        print("[WARN] Yahoo {} failed: {}".format(symbol, exc), file=sys.stderr)
+    return None
+
+
+def main():
+    entries = [e for c in COUNTRIES for e in c["indices"]]
+    try:
+        cnbc = fetch_cnbc([e[3] for e in entries if e[3]])
+    except Exception as exc:
+        print("[WARN] CNBC fetch failed: {}".format(exc), file=sys.stderr)
+        cnbc = {}
+    print("[cnbc] {}/{} quotes".format(len(cnbc), len(entries)))
+
+    quotes = {}
+    for symbol, label, currency, cnbc_sym, yahoo_sym in entries:
+        q = cnbc.get(cnbc_sym) if cnbc_sym else None
+        if not q and yahoo_sym:
+            q = fetch_yahoo(yahoo_sym)
+            if q:
+                print("[yahoo] {} ok".format(label))
+        if q:
+            quotes[symbol] = q
 
     out_countries = []
     total = 0
     for c in COUNTRIES:
         indices = []
-        for symbol, label, currency in c["indices"]:
-            q = quotes.get(symbol.upper())
+        for symbol, label, currency, _cnbc, _yahoo in c["indices"]:
+            q = quotes.get(symbol)
             if not q or not q["prev"]:
                 print("[WARN] {} ({}) missing".format(label, symbol), file=sys.stderr)
                 continue
