@@ -10,20 +10,20 @@
   <meta name="author" content="Deep Patel"/>
   <meta name="color-scheme" content="dark"/>
   <meta name="theme-color" content="#020510"/>
-  <link rel="canonical" href="https://reallydeep.github.io/"/>
+  <link rel="canonical" href="https://way2deep.xyz/"/>
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website"/>
-  <meta property="og:url" content="https://reallydeep.github.io/"/>
+  <meta property="og:url" content="https://way2deep.xyz/"/>
   <meta property="og:title" content="Deep Patel · Portfolio"/>
   <meta property="og:description" content="Technical Business Analyst · WMS · EDI · RFID · SQL · Power BI · Ocean-themed personal portfolio."/>
-  <meta property="og:image" content="https://reallydeep.github.io/preview.png"/>
+  <meta property="og:image" content="https://way2deep.xyz/preview.png"/>
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="Deep Patel · Portfolio"/>
   <meta name="twitter:description" content="Technical Business Analyst · WMS · EDI · RFID · SQL · Power BI · Ocean-themed personal portfolio."/>
-  <meta name="twitter:image" content="https://reallydeep.github.io/preview.png"/>
+  <meta name="twitter:image" content="https://way2deep.xyz/preview.png"/>
 
   <!-- Favicon (inline SVG — no external file needed) -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>"/>
@@ -1859,7 +1859,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
     </div>
   </div>
   <div style="padding:5px 10px;background:rgba(0,0,0,.6);border-top:1px solid rgba(255,179,0,.2);font-family:var(--px);font-size:5px;color:rgba(255,202,40,.3);letter-spacing:.8px;line-height:1.8;flex-shrink:0">
-    ⚠ DATA: YAHOO FINANCE + COINGECKO · DELAYED · NOT FINANCIAL ADVICE
+    ⚠ DATA: CNBC + YAHOO FINANCE + COINGECKO · DELAYED · NOT FINANCIAL ADVICE
   </div>
 </div>
 
@@ -2030,7 +2030,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
       </div>
     </div>
     <div style="padding:5px 10px;background:rgba(0,0,0,.6);border-top:1px solid rgba(255,179,0,.2);font-family:var(--px);font-size:5px;color:rgba(255,202,40,.3);letter-spacing:.8px;line-height:1.8">
-      ⚠ DATA: YAHOO FINANCE + COINGECKO · DELAYED · NOT FINANCIAL ADVICE
+      ⚠ DATA: CNBC + YAHOO FINANCE + COINGECKO · DELAYED · NOT FINANCIAL ADVICE
     </div>
     <div class="osint-footer" style="justify-content:space-between;border-top:1px solid rgba(255,179,0,.15)">
       <div class="osint-count">
@@ -3701,7 +3701,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
     <div class="dlg" style="max-width:520px;width:100%">
       <div class="dlg-title">🌊 MAKE CONTACT</div>
       <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:12px">
-        <a href="/cdn-cgi/l/email-protection#c7a3a2a2b7b7a6b3a2ababf5f7f7f7f287bea6afa8a8e9a4a8aa" style="text-decoration:none"><button class="pbtn pbtn-c">📧 EMAIL</button></a>
+        <a href="mailto:deeppatell20005@yahoo.com" style="text-decoration:none"><button class="pbtn pbtn-c">📧 EMAIL</button></a>
         <a href="https://linkedin.com/in/dspatel00" target="_blank" rel="noopener noreferrer" style="text-decoration:none"><button class="pbtn pbtn-c">🔗 LINKEDIN</button></a>
         <a href="https://github.com/reallydeep" target="_blank" rel="noopener noreferrer" style="text-decoration:none"><button class="pbtn" style="background:#0d1117;color:#e6edf3;border:3px solid #e6edf3;box-shadow:4px 4px 0 #000;font-family:var(--px);font-size:11px;padding:12px 20px;cursor:pointer;text-transform:uppercase;letter-spacing:1px;transition:transform .1s,filter .1s">🐙 GITHUB</button></a>
         <a href="https://github.com/reallydeep" target="_blank" rel="noopener noreferrer" style="text-decoration:none"><button class="pbtn pbtn-gr" type="button">⬇ RESUME</button></a>
@@ -3732,7 +3732,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 <!-- ═══════════════════════════════════════════════
      JAVASCRIPT
 ═══════════════════════════════════════════════ -->
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
 /* ─── iOS / DEVICE DETECTION ─── */
 (function(){
   const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
@@ -4709,7 +4709,7 @@ function toggleThreat() {
       /* footer row: media badge + telegram link */
       '<div style="display:flex;align-items:center;gap:6px;margin-top:6px;flex-wrap:wrap">' +
         media +
-        '<a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" ' +
+        '<a href="' + esc(/^https:\/\//i.test(it.url || '') ? it.url : '#') + '" target="_blank" rel="noopener noreferrer" ' +
           'style="font-family:var(--px);font-size:5px;color:rgba(66,165,245,.6);text-decoration:none;letter-spacing:.5px;margin-left:auto" ' +
           'onmouseover="this.style.color=\'#42a5f5\'" onmouseout="this.style.color=\'rgba(66,165,245,.6)\'">↗ TELEGRAM</a>' +
       '</div>' +
