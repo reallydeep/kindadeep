@@ -38,7 +38,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&display=swap" rel="stylesheet"/>
 
-  <!-- Twitter widget script removed — X no longer supports embedded list timelines without login -->
+  <!-- Twitter widget script removed - X no longer supports embedded list timelines without login -->
 <style>
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -52,9 +52,9 @@
   --text-dim:#b3e5fc;
   --void:#020510;
   /* ─── Unified function-bar dock system (NEWS / OSINT / MARKET / WAR PROB / MIX) ─── */
-  --fbar-w:216px;        /* collapsed bar width — identical for all 5 */
+  --fbar-w:216px;        /* collapsed bar width - identical for all 5 */
   --fbar-w-open:344px;   /* expanded panel width: original full size (one open at a time) */
-  --fbar-h:38px;         /* collapsed header min-height — identical for all 5 */
+  --fbar-h:38px;         /* collapsed header min-height - identical for all 5 */
   --fbar-gap:16px;       /* spacing between adjacent docked bars */
   --fbar-edge:20px;      /* distance from viewport edge */
   --fbar-bottom:20px;    /* distance from viewport bottom (shared baseline) */
@@ -115,11 +115,11 @@ body::after{
 @keyframes stat-fill{from{width:0%}to{width:var(--w)}}
 @keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(2.2);opacity:0}}
 @keyframes float-item{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-10px) rotate(3deg)}}
-/* sharks — fixed at ocean floor level */
+/* sharks - fixed at ocean floor level */
 @keyframes shark-swim-r{from{transform:translateX(-220px)}to{transform:translateX(110vw)}}
 @keyframes shark-swim-l{from{transform:translateX(calc(110vw + 220px)) scaleX(-1)}to{transform:translateX(-220px) scaleX(-1)}}
 .shark{position:absolute;bottom:5%;pointer-events:none;z-index:2;image-rendering:pixelated;will-change:transform}
-/* XRP cloud scene — two clouds, opposite directions */
+/* XRP cloud scene - two clouds, opposite directions */
 @keyframes xrp-cloud-ltr{from{transform:translateX(-200px)}to{transform:translateX(105vw)}}
 @keyframes xrp-cloud-rtl{from{transform:translateX(105vw)}to{transform:translateX(-200px)}}
 @keyframes xrp-token-drop{0%{transform:translateY(0);opacity:1}80%{opacity:.9}100%{transform:translateY(260px);opacity:0}}
@@ -805,7 +805,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
    📱 MOBILE DRAWERS (widget panels)
 ══════════════════════════════════════════ */
 .mob-drawer{
-  /* Always in DOM — use transform+visibility, NOT display:none.
+  /* Always in DOM - use transform+visibility, NOT display:none.
      display:none breaks CSS transitions entirely. */
   display:flex;
   flex-direction:column;
@@ -891,7 +891,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #mob-news-tabs::-webkit-scrollbar{display:none}
 
 /* ══════════════════════════════════════════
-   MODAL CLOSE BUTTON — always visible
+   MODAL CLOSE BUTTON - always visible
 ══════════════════════════════════════════ */
 .modal-bg .modal-close-x{
   display:none; /* only shown on mobile */
@@ -932,7 +932,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
     /* Allow section to grow taller than viewport when content demands it */
     overflow-x:clip;
     overflow-y:visible;
-    /* Ensure sections render their true intrinsic height — never let the
+    /* Ensure sections render their true intrinsic height - never let the
        browser substitute a placeholder (content-visibility was removed from
        the base .sec rule above for this reason) */
     content-visibility:visible!important;
@@ -1033,7 +1033,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
     padding:10px 14px;
     min-height:40px;
   }
-  /* Boat visible on mobile — repositioned to fit smaller viewport */
+  /* Boat visible on mobile - repositioned to fit smaller viewport */
   .px-boat{
     display:block!important;
     left:50%!important;
@@ -1053,7 +1053,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   [style*="padding:20px 90px"],
   [style*="padding:88px 90px"]{
     /* Override position:absolute;inset:0 from inline styles.
-       Now flows as a block inside .sec — section auto-expands to fit.
+       Now flows as a block inside .sec - section auto-expands to fit.
        #dive is the ONLY scroller; no nested overflow contexts. */
     position:relative!important;
     inset:auto!important;
@@ -1156,7 +1156,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
      SEC 4 · EXPERIENCE
   ════════════════════════════════ */
   .exp-nodes-wrap{
-    /* Remove position:absolute;inset:0 — now a normal flow element.
+    /* Remove position:absolute;inset:0 - now a normal flow element.
        Section expands to contain it; #dive is the only scroller. */
     position:relative!important;
     inset:auto!important;
@@ -1322,7 +1322,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   }
 }
 
-/* jelly glow — static, not animated (cheaper than inline filter) */
+/* jelly glow - static, not animated (cheaper than inline filter) */
 .jelly[data-glow="#ff4da6"]{filter:drop-shadow(0 0 5px #ff4da6)}
 .jelly[data-glow="#00e5ff"]{filter:drop-shadow(0 0 5px #00e5ff)}
 .jelly[data-glow="#c084fc"]{filter:drop-shadow(0 0 5px #c084fc)}
@@ -1382,7 +1382,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #osint-feed iframe{
   border:none!important;
   border-radius:0!important;
-  /* max-height removed — was clipping the Twitter embed render */
+  /* max-height removed - was clipping the Twitter embed render */
   display:block;
   width:100%!important;
 }
@@ -1547,7 +1547,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   box-sizing:border-box;
   gap:8px;
 }
-/* Titles never grow the bar or wrap — kills content-based width */
+/* Titles never grow the bar or wrap - kills content-based width */
 .news-title,.osint-title,.spotify-title,.threat-title{
   min-width:0;
   overflow:hidden;
@@ -1557,7 +1557,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .news-minimize,.osint-minimize,.spotify-minimize,.threat-minimize{
   flex-shrink:0;
 }
-/* Secondary OSINT badge is noise in the collapsed bar — hide it there only */
+/* Secondary OSINT badge is noise in the collapsed bar - hide it there only */
 #osint-widget.minimized #osint-count-badge{display:none}
 /* Smooth, GPU-friendly width transition shared by all 4 */
 #news-widget,#osint-widget,#market-widget,#spotify-widget,#threat-widget{
@@ -1992,7 +1992,7 @@ body{timeline-scope:--dive}
 <body>
 
 <!-- ═══════════════════════════════════════════════
-     ██ INTRO — FULL 8-BIT PIXEL ART SCREEN
+     ██ INTRO - FULL 8-BIT PIXEL ART SCREEN
 ═══════════════════════════════════════════════ -->
 <div id="intro">
   <!-- CRT frame -->
@@ -2388,7 +2388,7 @@ body{timeline-scope:--dive}
 ───────────────────────────────── -->
 <section class="sec" id="s1">
 
-  <!-- XRP cloud rain — Cloud A goes left→right, Cloud B goes right→left -->
+  <!-- XRP cloud rain - Cloud A goes left→right, Cloud B goes right→left -->
   <div class="xrp-scene" id="xrp-s1-a" style="top:5%;z-index:8;opacity:0;transition:opacity 1.2s ease .4s"><div class="xrp-scene-inner ltr" id="xrp-cloud-scene-s1"></div></div>
   <div class="xrp-scene" id="xrp-s1-b" style="top:16%;z-index:8;opacity:0;transition:opacity 1.2s ease .9s"><div class="xrp-scene-inner rtl" id="xrp-cloud-scene-s1b"></div></div>
   <div class="xrp-scene" id="xrp-s1-c" style="top:27%;z-index:8;opacity:0;transition:opacity 1.2s ease 1.4s"><div class="xrp-scene-inner ltr" id="xrp-cloud-scene-s1c" style="animation-duration:44s;animation-delay:-20s"></div></div>
@@ -2821,7 +2821,7 @@ body{timeline-scope:--dive}
   </div>
 
   
-  <!-- 8-BIT PIXEL OCTOPUS — roaming the wreck floor -->
+  <!-- 8-BIT PIXEL OCTOPUS - roaming the wreck floor -->
   <!-- Octopus A: large, drifting right slowly -->
   <div style="position:absolute;bottom:56px;z-index:12;pointer-events:none;animation:shark-swim-r 34s linear infinite;animation-delay:-6s">
     <svg xmlns="http://www.w3.org/2000/svg" width="75" height="65" viewBox="0 0 15 13" shape-rendering="crispEdges"><path fill="#2a0833" d="M5 0h5v1h-5zM3 1h2v1h-2zM10 1h2v1h-2zM2 2h1v1h-1zM12 2h1v1h-1zM1 3h1v1h-1zM13 3h1v1h-1zM1 4h1v1h-1zM13 4h1v1h-1zM1 5h1v1h-1zM13 5h1v1h-1zM1 6h1v1h-1zM13 6h1v1h-1zM2 7h1v1h-1zM12 7h1v1h-1zM1 8h1v1h-1zM3 8h1v1h-1zM5 8h1v1h-1zM7 8h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM13 8h1v1h-1zM0 9h1v1h-1zM2 9h1v1h-1zM5 9h1v1h-1zM8 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM0 10h1v1h-1zM4 10h1v1h-1zM8 10h1v1h-1zM11 10h1v1h-1zM14 10h1v1h-1zM1 11h1v1h-1zM5 11h1v1h-1zM8 11h1v1h-1zM11 11h1v1h-1zM6 12h1v1h-1zM11 12h1v1h-1z"/><path fill="#b04fd0" d="M5 1h3v1h-3zM3 2h6v1h-6zM11 2h1v1h-1zM2 3h11v1h-11zM2 4h2v1h-2zM6 4h3v1h-3zM11 4h2v1h-2zM2 5h2v1h-2zM6 5h3v1h-3zM11 5h2v1h-2zM2 6h11v1h-11zM3 7h9v1h-9zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM1 9h1v1h-1zM4 9h1v1h-1zM7 9h1v1h-1zM11 9h1v1h-1zM13 9h1v1h-1zM1 10h1v1h-1zM5 10h1v1h-1zM7 10h1v1h-1zM10 10h1v1h-1zM6 11h1v1h-1zM10 11h1v1h-1z"/><path fill="#e3a3f5" d="M8 1h2v1h-2zM9 2h2v1h-2z"/><path fill="#ffffff" d="M4 4h2v1h-2zM9 4h2v1h-2zM4 5h1v1h-1zM9 5h1v1h-1z"/><path fill="#111111" d="M5 5h1v1h-1zM10 5h1v1h-1z"/></svg>
@@ -3091,7 +3091,7 @@ body{timeline-scope:--dive}
   </div>
 
 
-  <!-- RED PIXEL CRABS in the sand — moved from Experience Wreck -->
+  <!-- RED PIXEL CRABS in the sand - moved from Experience Wreck -->
   <!-- Crab A: walks right across section -->
   <div style="position:absolute;bottom:52px;z-index:12;pointer-events:none;animation:shark-swim-r 20s linear infinite;animation-delay:-3s">
     <svg xmlns="http://www.w3.org/2000/svg" width="39" height="24" viewBox="0 0 13 8" shape-rendering="crispEdges"><path fill="#3a0606" d="M0 0h2v1h-2zM11 0h2v1h-2zM0 1h1v1h-1zM2 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM0 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM12 2h1v1h-1zM1 3h1v1h-1zM3 3h2v1h-2zM6 3h1v1h-1zM8 3h2v1h-2zM11 3h1v1h-1zM2 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM2 7h1v1h-1zM4 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1z"/><path fill="#e0392b" d="M1 1h1v1h-1zM11 1h1v1h-1zM1 2h2v1h-2zM10 2h2v1h-2zM2 3h1v1h-1zM10 3h1v1h-1zM3 4h7v1h-7zM2 5h2v1h-2zM5 5h3v1h-3zM9 5h2v1h-2zM3 6h1v1h-1zM5 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1z"/><path fill="#ff7a6b" d="M4 5h1v1h-1zM8 5h1v1h-1z"/><path fill="#ffffff" d="M5 3h1v1h-1zM7 3h1v1h-1z"/></svg>
@@ -3105,12 +3105,12 @@ body{timeline-scope:--dive}
     <svg xmlns="http://www.w3.org/2000/svg" width="26" height="16" viewBox="0 0 13 8" shape-rendering="crispEdges"><path fill="#3a0606" d="M0 0h2v1h-2zM11 0h2v1h-2zM0 1h1v1h-1zM2 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM0 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM12 2h1v1h-1zM1 3h1v1h-1zM3 3h2v1h-2zM6 3h1v1h-1zM8 3h2v1h-2zM11 3h1v1h-1zM2 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM2 7h1v1h-1zM4 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1z"/><path fill="#e0392b" d="M1 1h1v1h-1zM11 1h1v1h-1zM1 2h2v1h-2zM10 2h2v1h-2zM2 3h1v1h-1zM10 3h1v1h-1zM3 4h7v1h-7zM2 5h2v1h-2zM5 5h3v1h-3zM9 5h2v1h-2zM3 6h1v1h-1zM5 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1z"/><path fill="#ff7a6b" d="M4 5h1v1h-1zM8 5h1v1h-1z"/><path fill="#ffffff" d="M5 3h1v1h-1zM7 3h1v1h-1z"/></svg>
   </div>
 
-  <!-- DECORATIVE TREASURE CHEST — large, centered below hobby panel -->
+  <!-- DECORATIVE TREASURE CHEST - large, centered below hobby panel -->
   <!-- Gold shimmer glow under chest -->
   <div style="position:absolute;bottom:52px;left:50%;transform:translateX(-50%);z-index:10;pointer-events:none;
     width:160px;height:14px;background:radial-gradient(ellipse,rgba(255,215,0,.35) 0%,transparent 75%);
     filter:blur(4px)"></div>
-  <!-- Chest wrapper — centered, bobbing gently -->
+  <!-- Chest wrapper - centered, bobbing gently -->
   <div style="position:absolute;bottom:54px;left:50%;transform:translateX(-50%);z-index:11;pointer-events:none;animation:bob-sm 3s ease-in-out infinite">
     <svg width="126" height="102" viewBox="0 0 126 102" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges"><path fill="#2a1405" d="M18 0h90v6h-90zM12 6h6v6h-6zM108 6h6v6h-6zM6 12h6v6h-6zM114 12h6v6h-6zM6 18h6v6h-6zM114 18h6v6h-6zM0 24h6v6h-6zM120 24h6v6h-6zM0 30h6v6h-6zM120 30h6v6h-6zM0 36h6v6h-6zM120 36h6v6h-6z"/><path fill="#a0522d" d="M18 6h90v6h-90zM12 12h12v6h-12zM30 12h66v6h-66zM102 12h12v6h-12zM6 24h18v6h-18zM30 24h66v6h-66zM102 24h18v6h-18z"/><path fill="#c4703f" d="M12 18h12v6h-12zM30 18h66v6h-66zM102 18h12v6h-12z"/><path fill="#6e3514" d="M6 30h18v6h-18zM30 30h66v6h-66zM102 30h18v6h-18z"/><path fill="#f2c14e" d="M24 12h6v6h-6zM96 12h6v6h-6zM24 18h6v6h-6zM96 18h6v6h-6zM24 24h6v6h-6zM96 24h6v6h-6zM24 30h6v6h-6zM96 30h6v6h-6zM6 36h114v6h-114z"/><g transform="translate(0,42)"><path fill="#2a1405" d="M0 0h54v6h-54zM72 0h54v6h-54zM0 6h6v6h-6zM48 6h6v6h-6zM72 6h6v6h-6zM120 6h6v6h-6zM0 12h6v6h-6zM48 12h6v6h-6zM72 12h6v6h-6zM120 12h6v6h-6zM0 18h6v6h-6zM48 18h6v6h-6zM72 18h6v6h-6zM120 18h6v6h-6zM0 24h6v6h-6zM48 24h30v6h-30zM120 24h6v6h-6zM0 30h6v6h-6zM120 30h6v6h-6zM0 36h6v6h-6zM120 36h6v6h-6zM0 42h6v6h-6zM120 42h6v6h-6zM0 48h6v6h-6zM120 48h6v6h-6zM0 54h126v6h-126z"/><path fill="#a0522d" d="M6 6h18v6h-18zM30 6h18v6h-18zM78 6h18v6h-18zM102 6h18v6h-18zM6 18h18v6h-18zM30 18h18v6h-18zM78 18h18v6h-18zM102 18h18v6h-18zM6 30h18v6h-18zM30 30h66v6h-66zM102 30h18v6h-18zM6 42h18v6h-18zM30 42h66v6h-66zM102 42h18v6h-18z"/><path fill="#c4703f" d="M6 12h18v6h-18zM30 12h18v6h-18zM78 12h18v6h-18zM102 12h18v6h-18z"/><path fill="#6e3514" d="M6 24h18v6h-18zM30 24h18v6h-18zM78 24h18v6h-18zM102 24h18v6h-18zM6 48h18v6h-18zM30 48h66v6h-66zM102 48h18v6h-18z"/><path fill="#f2c14e" d="M24 6h6v6h-6zM96 6h6v6h-6zM24 12h6v6h-6zM96 12h6v6h-6zM24 18h6v6h-6zM96 18h6v6h-6zM24 24h6v6h-6zM96 24h6v6h-6zM24 30h6v6h-6zM96 30h6v6h-6zM6 36h114v6h-114zM24 42h6v6h-6zM96 42h6v6h-6zM24 48h6v6h-6zM96 48h6v6h-6z"/><path fill="#f2c14e" d="M54 0h18v6h-18zM54 6h6v6h-6zM66 6h6v6h-6zM54 12h6v6h-6zM66 12h6v6h-6zM54 18h18v6h-18z"/><path fill="#fff1c2" d="M60 6h6v6h-6z"/><path fill="#2a1405" d="M60 12h6v6h-6z"/></g></svg>
   </div>
@@ -3785,7 +3785,7 @@ function makeXRPTokenEl(x, delay, duration) {
   d.style.left  = x + 'px';
   d.style.animationDuration  = duration + 's';
   d.style.animationDelay     = delay + 's';
-  // 20x20 pixel XRP logo — matches reference: circle + two chevrons
+  // 20x20 pixel XRP logo - matches reference: circle + two chevrons
   d.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
     <!-- circle bg -->
     <rect x="3"  y="1"  width="14" height="2"  fill="#00aae4"/>
@@ -3808,13 +3808,13 @@ function makeXRPTokenEl(x, delay, duration) {
     <rect x="17" y="2"  width="1"  height="1"  fill="#00aae4"/>
     <rect x="2"  y="17" width="1"  height="1"  fill="#00aae4"/>
     <rect x="17" y="17" width="1"  height="1"  fill="#00aae4"/>
-    <!-- upper chevron (inverted V pointing down) — white pixels -->
+    <!-- upper chevron (inverted V pointing down) - white pixels -->
     <rect x="4"  y="4"  width="2"  height="2"  fill="white"/>
     <rect x="14" y="4"  width="2"  height="2"  fill="white"/>
     <rect x="6"  y="6"  width="2"  height="2"  fill="white"/>
     <rect x="12" y="6"  width="2"  height="2"  fill="white"/>
     <rect x="8"  y="8"  width="4"  height="1"  fill="white"/>
-    <!-- lower chevron (V pointing up) — white pixels -->
+    <!-- lower chevron (V pointing up) - white pixels -->
     <rect x="4"  y="14" width="2"  height="2"  fill="white"/>
     <rect x="14" y="14" width="2"  height="2"  fill="white"/>
     <rect x="6"  y="12" width="2"  height="2"  fill="white"/>
@@ -3850,7 +3850,7 @@ function buildXRPRain(container) {
   tokens.forEach(t => container.appendChild(makeXRPTokenEl(t.x, t.delay, t.dur)));
 }
 
-// xrp-cloud-scene removed from intro — only built in s1
+// xrp-cloud-scene removed from intro - only built in s1
 
 // Non-blocking XRP rain init
 var _rIC = 'requestIdleCallback' in window ? requestIdleCallback : function(fn){setTimeout(fn,200)};
@@ -3866,7 +3866,7 @@ _rIC(function(){
   const dive = document.getElementById('dive');
   if (!bar) return;
 
-  // Smooth scroll helper — works inside scroll-snap containers on iOS
+  // Smooth scroll helper - works inside scroll-snap containers on iOS
   function scrollToSection(id) {
     const el = document.getElementById(id);
     if (!el) return;
@@ -3981,7 +3981,7 @@ function mobInitDrawer(name) {
     spIframe.setAttribute('height', '340');
     spIframe.setAttribute('frameborder', '0');
     spIframe.setAttribute('allow', 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; storage-access');
-    // DO NOT use loading="lazy" — drawer starts as visibility:hidden + transformed off-screen.
+    // DO NOT use loading="lazy" - drawer starts as visibility:hidden + transformed off-screen.
     // Browsers treat hidden elements as outside the viewport and never trigger lazy loading.
     // The iframe is already lazily created (only on first open), so eager load is correct here.
     spIframe.setAttribute('loading', 'eager');
@@ -4067,7 +4067,7 @@ document.getElementById('dive') && document.getElementById('dive').addEventListe
 </div>
 <script>
 /* ─── HTTPS PROTOCOL CHECK ───
-   Twitter/X (OSINT) embeds require HTTPS — the widgets.js script validates
+   Twitter/X (OSINT) embeds require HTTPS - the widgets.js script validates
    the embedding domain and fails silently on file://.
    Spotify works on file:// (no origin validation in its embed player),
    so we only show the notice for the OSINT widget. ─── */
@@ -4077,12 +4077,12 @@ document.getElementById('dive') && document.getElementById('dive').addEventListe
     style.textContent = '.embed-https-notice{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;font-family:var(--px);font-size:7px;text-align:center;line-height:1.8;letter-spacing:.5px;background:rgba(0,0,0,.6);border-top:2px solid rgba(79,195,247,.3)}';
     document.head.appendChild(style);
     var notice = '<div class="embed-https-notice"><div style="font-size:14px">⚠️</div><div style="color:#4fc3f7">HTTPS REQUIRED</div><div style="color:rgba(255,255,255,.6)">Twitter/X feed needs a server.<br>Deploy to GitHub Pages or Netlify to activate.</div></div>';
-    // OSINT only — insert notice near feed
+    // OSINT only - insert notice near feed
     var osintFeed = document.getElementById('osint-feed');
     if (osintFeed) osintFeed.insertAdjacentHTML('afterend', notice);
     var mobOsint = document.getElementById('mob-osint-content');
     if (mobOsint) mobOsint.innerHTML = notice;
-    // Spotify intentionally NOT blocked — works fine on file:// origins
+    // Spotify intentionally NOT blocked - works fine on file:// origins
   }
 })();
 
@@ -4266,7 +4266,7 @@ window.addEventListener('message', function(e) {
   try {
     if (!e.origin.includes('youtube.com')) return;
     var data = typeof e.data === 'string' ? JSON.parse(e.data) : e.data;
-    /* YouTube API sends info events — error codes 150/153/101 = embed blocked */
+    /* YouTube API sends info events - error codes 150/153/101 = embed blocked */
     if (data && data.event === 'infoDelivery' && data.info && data.info.playerState !== undefined) return;
     if (data && (data.error === 150 || data.error === 153 || data.error === 101)) {
       newsStreamError();
@@ -4303,7 +4303,7 @@ function toggleOsint() {
 }
 
 /* ═══════════════════════════════════
-   📈 MARKET WIDGET — toggle
+   📈 MARKET WIDGET - toggle
 ═══════════════════════════════════ */
 var marketOpen = false;
 
@@ -4328,7 +4328,7 @@ function toggleMarket() {
 }
 
 /* ═══════════════════════════════════
-   ⚠ THREAT WIDGET — toggle
+   ⚠ THREAT WIDGET - toggle
 ═══════════════════════════════════ */
 var threatOpen = false;
 
@@ -4560,7 +4560,7 @@ function toggleThreat() {
 
   /* Format a number for display: thousands separators, sensible decimals */
   function fmtNum(n) {
-    if (n == null || isNaN(n)) return '—';
+    if (n == null || isNaN(n)) return '--';
     if (n >= 1000)  return n.toLocaleString('en-US', {maximumFractionDigits: 2});
     if (n >= 1)     return n.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
     return n.toLocaleString('en-US', {maximumFractionDigits: 6});
@@ -4568,7 +4568,7 @@ function toggleThreat() {
 
   /* Signed percent with up/down class */
   function pctHTML(p) {
-    if (p == null || isNaN(p)) return '<span style="color:rgba(255,202,40,.4)">—</span>';
+    if (p == null || isNaN(p)) return '<span style="color:rgba(255,202,40,.4)">--</span>';
     var cls = p >= 0 ? 'market-up' : 'market-down';
     var arrow = p >= 0 ? '▲' : '▼';
     return '<span class="' + cls + '">' + arrow + ' ' + (p >= 0 ? '+' : '') + p.toFixed(2) + '%</span>';
@@ -4782,11 +4782,11 @@ function toggleThreat() {
 
 
 /* ════════════════════════════════════════════════════════════════════
-   ⚠  WAR-PROBABILITY ENGINE — mohd-faizy/War-Probability-OSINT
+   ⚠  WAR-PROBABILITY ENGINE - mohd-faizy/War-Probability-OSINT
    Ports the Python ML pipeline (feature_engineering.py + model_inference.py)
    to vanilla JS using:
-     · GDELT-2 API  — real-time news article count + title sentiment (LIVE)
-     · Seeded simulation — military/financial signals (conflict-aware baseline)
+     · GDELT-2 API  - real-time news article count + title sentiment (LIVE)
+     · Seeded simulation - military/financial signals (conflict-aware baseline)
    No API keys. No backend. Runs entirely in the browser.
 ════════════════════════════════════════════════════════════════════ */
 (function(){
@@ -5036,7 +5036,7 @@ function toggleThreat() {
   var lastFeatures = null;
 
   window.threatMaybeLoad = function() {
-    if (invoked) { return; }   /* already running or done — DOM has the result */
+    if (invoked) { return; }   /* already running or done - DOM has the result */
     invoked = true;
     runEngine();
   };
@@ -5086,7 +5086,7 @@ function toggleThreat() {
         }
       }
     });
-  }, { threshold: 0.1 });   /* lowered from 0.4 — fires as soon as s1 enters viewport */
+  }, { threshold: 0.1 });   /* lowered from 0.4 - fires as soon as s1 enters viewport */
   io.observe(s1);
 })();
 
