@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover"/>
-  <title>Deep Snehal Patel · Dive In 🌊</title>
+  <title>Deep Snehal Patel | Digital Content Analyst / Business Analyst</title>
 
   <!-- Primary Meta -->
-  <meta name="description" content="Deep Snehal Patel, Digital Content Analyst at Colgate-Palmolive. Product content systems (PIM and DAM), workflow design, SQL and integrations. Rutgers University alum."/>
+  <meta name="description" content="Deep Snehal Patel, Digital Content Analyst and Business Analyst at Colgate-Palmolive. Product content systems (PIM and DAM), workflow design, SQL and integrations. Rutgers University alum."/>
   <meta name="author" content="Deep Patel"/>
   <meta name="color-scheme" content="dark"/>
   <meta name="theme-color" content="#020510"/>
@@ -15,24 +15,30 @@
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://way2deep.xyz/"/>
-  <meta property="og:title" content="Deep Patel · Portfolio"/>
-  <meta property="og:description" content="Digital Content Analyst at Colgate-Palmolive · PIM · DAM · SQL · APIs · An 8-bit ocean dive portfolio."/>
-  <meta property="og:image" content="https://way2deep.xyz/preview.png"/>
+  <meta property="og:title" content="Deep Snehal Patel | Digital Content Analyst / Business Analyst"/>
+  <meta property="og:site_name" content="way2deep.xyz"/>
+  <meta property="og:description" content="An 8-bit ocean dive from the surface to 120 meters, with live news, markets and music. Product content (PIM, DAM, Stibo), SQL, APIs and AI workflows."/>
+  <meta property="og:image" content="https://way2deep.xyz/og.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="Pixel-art ocean scene with the name plate Deep Snehal Patel, Digital Content Analyst / Business Analyst"/>
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="Deep Patel · Portfolio"/>
-  <meta name="twitter:description" content="Digital Content Analyst at Colgate-Palmolive · PIM · DAM · SQL · APIs · An 8-bit ocean dive portfolio."/>
-  <meta name="twitter:image" content="https://way2deep.xyz/preview.png"/>
+  <meta name="twitter:title" content="Deep Snehal Patel | Digital Content Analyst / Business Analyst"/>
+  <meta name="twitter:description" content="An 8-bit ocean dive from the surface to 120 meters, with live news, markets and music. Product content (PIM, DAM, Stibo), SQL, APIs and AI workflows."/>
+  <meta name="twitter:image" content="https://way2deep.xyz/og.png"/>
 
-  <!-- Favicon (inline SVG — no external file needed) -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>"/>
+  <!-- Favicon: pixel "D" over a wave -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&display=swap" rel="stylesheet"/>
 
-  <!-- Twitter widget script removed — X no longer supports embedded list timelines without login -->
+  <!-- Twitter widget script removed - X no longer supports embedded list timelines without login -->
 <style>
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -46,9 +52,9 @@
   --text-dim:#b3e5fc;
   --void:#020510;
   /* ─── Unified function-bar dock system (NEWS / OSINT / MARKET / WAR PROB / MIX) ─── */
-  --fbar-w:216px;        /* collapsed bar width — identical for all 5 */
+  --fbar-w:216px;        /* collapsed bar width - identical for all 5 */
   --fbar-w-open:344px;   /* expanded panel width: original full size (one open at a time) */
-  --fbar-h:38px;         /* collapsed header min-height — identical for all 5 */
+  --fbar-h:38px;         /* collapsed header min-height - identical for all 5 */
   --fbar-gap:16px;       /* spacing between adjacent docked bars */
   --fbar-edge:20px;      /* distance from viewport edge */
   --fbar-bottom:20px;    /* distance from viewport bottom (shared baseline) */
@@ -109,11 +115,11 @@ body::after{
 @keyframes stat-fill{from{width:0%}to{width:var(--w)}}
 @keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(2.2);opacity:0}}
 @keyframes float-item{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-10px) rotate(3deg)}}
-/* sharks — fixed at ocean floor level */
+/* sharks - fixed at ocean floor level */
 @keyframes shark-swim-r{from{transform:translateX(-220px)}to{transform:translateX(110vw)}}
 @keyframes shark-swim-l{from{transform:translateX(calc(110vw + 220px)) scaleX(-1)}to{transform:translateX(-220px) scaleX(-1)}}
 .shark{position:absolute;bottom:5%;pointer-events:none;z-index:2;image-rendering:pixelated;will-change:transform}
-/* XRP cloud scene — two clouds, opposite directions */
+/* XRP cloud scene - two clouds, opposite directions */
 @keyframes xrp-cloud-ltr{from{transform:translateX(-200px)}to{transform:translateX(105vw)}}
 @keyframes xrp-cloud-rtl{from{transform:translateX(105vw)}to{transform:translateX(-200px)}}
 @keyframes xrp-token-drop{0%{transform:translateY(0);opacity:1}80%{opacity:.9}100%{transform:translateY(260px);opacity:0}}
@@ -575,6 +581,7 @@ body::after{
   -webkit-backface-visibility:hidden;
   backface-visibility:hidden;
 }
+.polaroid img{aspect-ratio:1/1;object-fit:cover}
 .polaroid-label{font-size:5px;color:#444;text-align:center;margin-top:5px;font-family:'Press Start 2P',monospace;line-height:1.8}
 
 #photo-lightbox{
@@ -798,7 +805,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
    📱 MOBILE DRAWERS (widget panels)
 ══════════════════════════════════════════ */
 .mob-drawer{
-  /* Always in DOM — use transform+visibility, NOT display:none.
+  /* Always in DOM - use transform+visibility, NOT display:none.
      display:none breaks CSS transitions entirely. */
   display:flex;
   flex-direction:column;
@@ -884,7 +891,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #mob-news-tabs::-webkit-scrollbar{display:none}
 
 /* ══════════════════════════════════════════
-   MODAL CLOSE BUTTON — always visible
+   MODAL CLOSE BUTTON - always visible
 ══════════════════════════════════════════ */
 .modal-bg .modal-close-x{
   display:none; /* only shown on mobile */
@@ -925,7 +932,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
     /* Allow section to grow taller than viewport when content demands it */
     overflow-x:clip;
     overflow-y:visible;
-    /* Ensure sections render their true intrinsic height — never let the
+    /* Ensure sections render their true intrinsic height - never let the
        browser substitute a placeholder (content-visibility was removed from
        the base .sec rule above for this reason) */
     content-visibility:visible!important;
@@ -1026,7 +1033,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
     padding:10px 14px;
     min-height:40px;
   }
-  /* Boat visible on mobile — repositioned to fit smaller viewport */
+  /* Boat visible on mobile - repositioned to fit smaller viewport */
   .px-boat{
     display:block!important;
     left:50%!important;
@@ -1046,7 +1053,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   [style*="padding:20px 90px"],
   [style*="padding:88px 90px"]{
     /* Override position:absolute;inset:0 from inline styles.
-       Now flows as a block inside .sec — section auto-expands to fit.
+       Now flows as a block inside .sec - section auto-expands to fit.
        #dive is the ONLY scroller; no nested overflow contexts. */
     position:relative!important;
     inset:auto!important;
@@ -1149,7 +1156,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
      SEC 4 · EXPERIENCE
   ════════════════════════════════ */
   .exp-nodes-wrap{
-    /* Remove position:absolute;inset:0 — now a normal flow element.
+    /* Remove position:absolute;inset:0 - now a normal flow element.
        Section expands to contain it; #dive is the only scroller. */
     position:relative!important;
     inset:auto!important;
@@ -1315,7 +1322,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   }
 }
 
-/* jelly glow — static, not animated (cheaper than inline filter) */
+/* jelly glow - static, not animated (cheaper than inline filter) */
 .jelly[data-glow="#ff4da6"]{filter:drop-shadow(0 0 5px #ff4da6)}
 .jelly[data-glow="#00e5ff"]{filter:drop-shadow(0 0 5px #00e5ff)}
 .jelly[data-glow="#c084fc"]{filter:drop-shadow(0 0 5px #c084fc)}
@@ -1375,7 +1382,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #osint-feed iframe{
   border:none!important;
   border-radius:0!important;
-  /* max-height removed — was clipping the Twitter embed render */
+  /* max-height removed - was clipping the Twitter embed render */
   display:block;
   width:100%!important;
 }
@@ -1540,7 +1547,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   box-sizing:border-box;
   gap:8px;
 }
-/* Titles never grow the bar or wrap — kills content-based width */
+/* Titles never grow the bar or wrap - kills content-based width */
 .news-title,.osint-title,.spotify-title,.threat-title{
   min-width:0;
   overflow:hidden;
@@ -1550,7 +1557,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .news-minimize,.osint-minimize,.spotify-minimize,.threat-minimize{
   flex-shrink:0;
 }
-/* Secondary OSINT badge is noise in the collapsed bar — hide it there only */
+/* Secondary OSINT badge is noise in the collapsed bar - hide it there only */
 #osint-widget.minimized #osint-count-badge{display:none}
 /* Smooth, GPU-friendly width transition shared by all 4 */
 #news-widget,#osint-widget,#market-widget,#spotify-widget,#threat-widget{
@@ -1965,6 +1972,18 @@ body{timeline-scope:--dive}
   #s1 .do-sky img{width:330px}
 }
 
+/* Dolphins: swim left to right off screen, leaping out of and diving back into the water */
+@keyframes do-swim-r{from{transform:translateX(-200px)}to{transform:translateX(calc(100vw + 200px))}}
+@keyframes do-leap-arc{
+  0%{transform:translateY(64px) rotate(28deg)}
+  30%{transform:translateY(-34px) rotate(-18deg)}
+  50%{transform:translateY(-44px) rotate(0deg)}
+  72%{transform:translateY(-6px) rotate(22deg)}
+  86%,100%{transform:translateY(64px) rotate(30deg)}
+}
+#s1 .do-dolph-a img,#s1 .do-dolph-b img{animation:do-leap-arc 2.6s ease-in-out infinite;transform-origin:50% 60%}
+#s1 .do-dolph-b img{animation-delay:-.45s}
+
 @media(prefers-reduced-motion:reduce){
   .sec *,.sec *::before,.sec *::after{animation:none!important;transition:none!important}
 }
@@ -1973,7 +1992,7 @@ body{timeline-scope:--dive}
 <body>
 
 <!-- ═══════════════════════════════════════════════
-     ██ INTRO — FULL 8-BIT PIXEL ART SCREEN
+     ██ INTRO - FULL 8-BIT PIXEL ART SCREEN
 ═══════════════════════════════════════════════ -->
 <div id="intro">
   <!-- CRT frame -->
@@ -2005,7 +2024,7 @@ body{timeline-scope:--dive}
   <!-- Title text -->
   <div style="position:relative;z-index:5;text-align:center;margin-bottom:24px">
     <div class="intro-title-line">DEEP SNEHAL PATEL</div>
-    <div class="intro-sub-title">DIGITAL CONTENT ANALYST</div>
+    <div class="intro-sub-title">DIGITAL CONTENT ANALYST / BUSINESS ANALYST</div>
   </div>
 
   <!-- Bouncing pixel submarine -->
@@ -2369,7 +2388,7 @@ body{timeline-scope:--dive}
 ───────────────────────────────── -->
 <section class="sec" id="s1">
 
-  <!-- XRP cloud rain — Cloud A goes left→right, Cloud B goes right→left -->
+  <!-- XRP cloud rain - Cloud A goes left→right, Cloud B goes right→left -->
   <div class="xrp-scene" id="xrp-s1-a" style="top:5%;z-index:8;opacity:0;transition:opacity 1.2s ease .4s"><div class="xrp-scene-inner ltr" id="xrp-cloud-scene-s1"></div></div>
   <div class="xrp-scene" id="xrp-s1-b" style="top:16%;z-index:8;opacity:0;transition:opacity 1.2s ease .9s"><div class="xrp-scene-inner rtl" id="xrp-cloud-scene-s1b"></div></div>
   <div class="xrp-scene" id="xrp-s1-c" style="top:27%;z-index:8;opacity:0;transition:opacity 1.2s ease 1.4s"><div class="xrp-scene-inner ltr" id="xrp-cloud-scene-s1c" style="animation-duration:44s;animation-delay:-20s"></div></div>
@@ -2417,9 +2436,9 @@ body{timeline-scope:--dive}
   <div style="position:absolute;z-index:8;pointer-events:none;animation:fish-l 47s linear infinite;animation-delay:-33s;top:24%"><span class="do-2f"><img src="img/scene/gull-a.webp" width="46" alt="" decoding="async" draggable="false"><img src="img/scene/gull-b.webp" width="46" alt="" decoding="async" draggable="false"></span></div>
   
   <!-- pixel dolphin jumping -->
-  <div class="do-art do-dolph-a" style="position:absolute;bottom:calc(var(--hz) - 30px);left:calc(50% - 110px);z-index:5;pointer-events:none;animation:do-dolph 3.4s ease-in-out infinite"><img src="img/scene/dolphin-a.webp" width="74" alt="" decoding="async" draggable="false"></div>
+  <div class="do-art do-dolph-a" style="position:absolute;bottom:calc(var(--hz) - 30px);left:0;z-index:5;pointer-events:none;animation:do-swim-r 26s linear infinite;animation-delay:-9s"><img src="img/scene/dolphin-a.webp" width="74" alt="" decoding="async" draggable="false"></div>
   <!-- second leaping dolphin -->
-  <div class="do-art do-dolph-b" style="position:absolute;bottom:calc(var(--hz) - 30px);left:calc(50% - 30px);z-index:5;pointer-events:none;animation:do-dolph 3.4s ease-in-out infinite;animation-delay:-1.7s"><img src="img/scene/dolphin-b.webp" width="84" alt="" decoding="async" draggable="false"></div>
+  <div class="do-art do-dolph-b" style="position:absolute;bottom:calc(var(--hz) - 30px);left:0;z-index:5;pointer-events:none;animation:do-swim-r 26s linear infinite;animation-delay:-7.6s"><img src="img/scene/dolphin-b.webp" width="84" alt="" decoding="async" draggable="false"></div>
   <!-- pixel fish jumping from water right side -->
   <div style="position:absolute;bottom:var(--hz);left:63%;z-index:5;animation:do-hop 5.2s ease-in-out infinite;animation-delay:-2s;pointer-events:none">
     <svg xmlns="http://www.w3.org/2000/svg" width="36" height="12" viewBox="0 0 12 4" shape-rendering="crispEdges"><path fill="#0b2340" d="M6 0h3v1h-3zM0 1h2v1h-2zM4 1h2v1h-2zM9 1h1v1h-1zM0 2h1v1h-1zM2 2h2v1h-2zM11 2h1v1h-1zM0 3h2v1h-2zM4 3h2v1h-2zM9 3h1v1h-1z"/><path fill="#3f7fc4" d="M1 2h1v1h-1zM4 2h6v1h-6zM6 3h3v1h-3z"/><path fill="#e6f6ff" fill-opacity="0.85" d="M6 1h3v1h-3z"/><path fill="#0a0a0a" d="M10 2h1v1h-1z"/></svg>
@@ -2443,8 +2462,8 @@ body{timeline-scope:--dive}
   <div class="hero">
     <div class="hero-plate">
       <div class="hero-name">DEEP SNEHAL PATEL</div>
-      <div class="hero-role">DIGITAL CONTENT ANALYST</div>
-      <div class="hero-role" style="color:rgba(79,195,247,.65)">PIM · DAM · SQL · APIS · WORKFLOWS</div>
+      <div class="hero-role">DIGITAL CONTENT ANALYST / BUSINESS ANALYST</div>
+      <div class="hero-role" style="color:rgba(79,195,247,.65)">PIM · DAM · STIBO · SQL · APIS · AI WORKFLOWS</div>
       <div class="hero-shimmer">COLGATE-PALMOLIVE · GLOBAL DIGITAL APPLICATIONS</div>
     </div>
     <div style="text-align:center">
@@ -2537,7 +2556,7 @@ body{timeline-scope:--dive}
 
         <div>
           <div class="do-p do-lead" style="margin-bottom:14px">
-            Hi, I'm <span style="color:var(--gold)">Deep Snehal Patel</span>. I'm a Digital Content Analyst at <span style="color:var(--green)">Colgate-Palmolive</span>, where I make sure the product content behind our brands is accurate, complete and ready wherever people shop.
+            Hi, I'm <span style="color:var(--gold)">Deep Snehal Patel</span>. I'm a Digital Content Analyst and Business Analyst at <span style="color:var(--green)">Colgate-Palmolive</span>, where I make sure the product content behind our brands is accurate, complete and ready wherever people shop.
           </div>
           <div class="do-p" style="margin-bottom:14px">
             I'm on the Global Digital Applications team in Piscataway, NJ. Every product has two sides online: its details (name, size, ingredients, claims) and its media (photos, videos, brand files). Those live in two systems, PIM and DAM. My job is to keep them working together, map how content moves from a new product to the page a shopper sees, and fix whatever slows it down.
@@ -2604,7 +2623,7 @@ body{timeline-scope:--dive}
           <div style="font-size:8px;color:var(--gold)">DEEP SNEHAL PATEL</div>
           <div style="font-size:7px;color:var(--cyan)">SPECIMEN ID: DSP-001</div>
           <div style="font-size:7px;color:var(--text-dim);line-height:2">📍 Morris Plains, NJ · US Citizen<br>💼 Colgate-Palmolive<br>🎓 Rutgers '22 · GPA 3.50</div>
-          <div style="font-size:6px;color:var(--green);border:1px solid var(--green);padding:3px 8px;display:inline-block;background:rgba(105,240,174,.07)">▶ STATUS: ACTIVE · DIGITAL CONTENT</div>
+          <div style="font-size:6px;color:var(--green);border:1px solid var(--green);padding:3px 8px;display:inline-block;background:rgba(105,240,174,.07)">▶ STATUS: ACTIVE · DIGITAL CONTENT · BA</div>
         </div>
       </div>
     </div>
@@ -2802,7 +2821,7 @@ body{timeline-scope:--dive}
   </div>
 
   
-  <!-- 8-BIT PIXEL OCTOPUS — roaming the wreck floor -->
+  <!-- 8-BIT PIXEL OCTOPUS - roaming the wreck floor -->
   <!-- Octopus A: large, drifting right slowly -->
   <div style="position:absolute;bottom:56px;z-index:12;pointer-events:none;animation:shark-swim-r 34s linear infinite;animation-delay:-6s">
     <svg xmlns="http://www.w3.org/2000/svg" width="75" height="65" viewBox="0 0 15 13" shape-rendering="crispEdges"><path fill="#2a0833" d="M5 0h5v1h-5zM3 1h2v1h-2zM10 1h2v1h-2zM2 2h1v1h-1zM12 2h1v1h-1zM1 3h1v1h-1zM13 3h1v1h-1zM1 4h1v1h-1zM13 4h1v1h-1zM1 5h1v1h-1zM13 5h1v1h-1zM1 6h1v1h-1zM13 6h1v1h-1zM2 7h1v1h-1zM12 7h1v1h-1zM1 8h1v1h-1zM3 8h1v1h-1zM5 8h1v1h-1zM7 8h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM13 8h1v1h-1zM0 9h1v1h-1zM2 9h1v1h-1zM5 9h1v1h-1zM8 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM0 10h1v1h-1zM4 10h1v1h-1zM8 10h1v1h-1zM11 10h1v1h-1zM14 10h1v1h-1zM1 11h1v1h-1zM5 11h1v1h-1zM8 11h1v1h-1zM11 11h1v1h-1zM6 12h1v1h-1zM11 12h1v1h-1z"/><path fill="#b04fd0" d="M5 1h3v1h-3zM3 2h6v1h-6zM11 2h1v1h-1zM2 3h11v1h-11zM2 4h2v1h-2zM6 4h3v1h-3zM11 4h2v1h-2zM2 5h2v1h-2zM6 5h3v1h-3zM11 5h2v1h-2zM2 6h11v1h-11zM3 7h9v1h-9zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM1 9h1v1h-1zM4 9h1v1h-1zM7 9h1v1h-1zM11 9h1v1h-1zM13 9h1v1h-1zM1 10h1v1h-1zM5 10h1v1h-1zM7 10h1v1h-1zM10 10h1v1h-1zM6 11h1v1h-1zM10 11h1v1h-1z"/><path fill="#e3a3f5" d="M8 1h2v1h-2zM9 2h2v1h-2z"/><path fill="#ffffff" d="M4 4h2v1h-2zM9 4h2v1h-2zM4 5h1v1h-1zM9 5h1v1h-1z"/><path fill="#111111" d="M5 5h1v1h-1zM10 5h1v1h-1z"/></svg>
@@ -2839,11 +2858,11 @@ body{timeline-scope:--dive}
   <div class="exp-nodes-wrap">
   <button class="exp-node" style="top:24%;left:50%;transform:translateX(-50%);animation-delay:.1s" onclick="openModal('mod-colgate')">
     🦷 Colgate-Palmolive
-    <span class="exp-sub">Digital Content Analyst &nbsp;·&nbsp; Sep 2026 – Present</span>
+    <span class="exp-sub">Digital Content Analyst / BA &nbsp;·&nbsp; Sep 2026 – Present</span>
   </button>
   <button class="exp-node" style="top:40%;left:50%;transform:translateX(-50%);animation-delay:.2s" onclick="openModal('mod-bergen')">
     🚢 Bergen Logistics / CloudX
-    <span class="exp-sub">Technical Business Analyst I &nbsp;·&nbsp; Oct 2025 – Sep 2026</span>
+    <span class="exp-sub">Technical Business Analyst I &nbsp;·&nbsp; Oct 2025 – Aug 2026</span>
   </button>
   <button class="exp-node exp-node-gold" style="top:56%;left:14%;animation-delay:.6s" onclick="openModal('mod-sml')">
     📦 SML Group Limited
@@ -2867,7 +2886,7 @@ body{timeline-scope:--dive}
     <div class="modal-scroll"><div class="dlg">
       <div class="dlg-title">🦷 COLGATE-PALMOLIVE</div>
       <div style="margin-top:18px">
-        <div style="color:var(--cyan);font-size:11px;margin-bottom:6px">Digital Content Analyst · Global Digital Applications</div>
+        <div style="color:var(--cyan);font-size:11px;margin-bottom:6px">Digital Content Analyst / Business Analyst · Global Digital Applications</div>
         <div style="color:#90caf9;font-size:8px;margin-bottom:18px">Sep 2026 – Present · Piscataway, NJ · Current Role</div>
         <div class="do-p" style="margin-bottom:18px;padding:12px 14px;border:2px solid var(--lume-soft, rgba(92,225,230,.35));background:rgba(92,225,230,.06)">
           <span style="color:var(--gold)">Why it matters:</span> when someone looks up a toothpaste or a dish soap on a retailer's website, the photos, description and ingredients they see come from the systems I support. When that content is right, shoppers can choose with confidence, and our brands sell better online and in store.
@@ -2876,7 +2895,7 @@ body{timeline-scope:--dive}
           <li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span><b>Keep product content systems working together.</b> I look after how our product information system (PIM) and our digital asset library (DAM) connect, so every item's details and its photos, videos and brand files stay matched and up to date.</li><li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span><b>Design better workflows.</b> I map how content moves today, from the first details of a new product to the finished page a shopper sees, then design simpler future-state processes with fewer handoffs and less manual work.</li><li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span><b>Find the real cause of problems.</b> When content shows up wrong or late, I trace it back through the data, the integrations between systems and the front-end code, then work with IT and engineering on the fix.</li><li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span><b>Audit content quality with data.</b> I use SQL and API data to check content across the product catalog, spot missing or inconsistent information, and flag it before it reaches retailers.</li><li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span><b>Turn team needs into system changes.</b> I partner with brand, eCommerce, marketing and global IT teams to turn what they need into clear requirements, test the changes, and help people adopt them.</li>
         </ul>
         <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:8px">
-          <span class="skp">PIM</span><span class="skp">DAM</span><span class="skp">SQL</span><span class="skp">APIs</span><span class="skp">HTML / CSS / JS</span><span class="skp">Process Mapping</span><span class="skp">Jira</span>
+          <span class="skp">Stibo STEP (PIM)</span><span class="skp">DAM</span><span class="skp">Syndigo</span><span class="skp">Salesforce</span><span class="skp">Google Gemini</span><span class="skp">LLM Prompting</span><span class="skp">Workflow Automation</span><span class="skp">SQL</span><span class="skp">APIs</span><span class="skp">Process Mapping</span><span class="skp">Jira</span>
         </div>
       </div>
       <button class="pbtn pbtn-c" style="margin-top:22px" onclick="closeModal('mod-colgate')">✕ Close</button>
@@ -2890,7 +2909,7 @@ body{timeline-scope:--dive}
       <div class="dlg-title">🚢 BERGEN LOGISTICS / CLOUD X SYSTEMS</div>
       <div style="margin-top:18px">
         <div style="color:var(--cyan);font-size:11px;margin-bottom:6px">Technical Business Analyst I · WMS/EDI</div>
-        <div style="color:#90caf9;font-size:8px;margin-bottom:22px">Oct 2025 – Sep 2026 · North Bergen, NJ</div>
+        <div style="color:#90caf9;font-size:8px;margin-bottom:22px">Oct 2025 – Aug 2026 · North Bergen, NJ</div>
         <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:12px">
           <li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span>Led requirement gathering for high-impact WMS features across inbound, outbound, retail replenishment &amp; store management, translating Ops/Support/Product needs into user stories, process flows, and tech specs for CloudX dev team.</li>
           <li style="color:#e0f7fa;font-size:8px;line-height:2.2;padding-left:18px;position:relative"><span style="position:absolute;left:0;color:var(--cyan)">▸</span>Drove Agile delivery through backlog grooming, sprint planning, QA test case validation, end-to-end UAT cycles, demos &amp; successful production deployments to key U.S. warehouse sites.</li>
@@ -3047,12 +3066,12 @@ body{timeline-scope:--dive}
     <div class="polaroid-label">UPSIDE DOWN</div>
   </div>
   <div class="polaroid" onclick="openPhoto(this)" style="left:8%;top:28%;transform:rotate(2deg);width:162px">
-    <img src="img/photos/holiday-nights.jpg" loading="lazy" decoding="async" alt="HOLIDAY NIGHTS" />
-    <div class="polaroid-label">HOLIDAY NIGHTS</div>
+    <img src="img/photos/date-night.jpg" loading="lazy" decoding="async" alt="DATE NIGHT" />
+    <div class="polaroid-label">DATE NIGHT</div>
   </div>
   <div class="polaroid" onclick="openPhoto(this)" style="left:75%;top:5%;transform:rotate(5deg);width:175px">
-    <img src="img/photos/cabo-san-lucas.jpg" loading="lazy" decoding="async" alt="CABO SAN LUCAS" />
-    <div class="polaroid-label">CABO SAN LUCAS</div>
+    <img src="img/photos/beach-days.jpg" loading="lazy" decoding="async" alt="BEACH DAYS" />
+    <div class="polaroid-label">BEACH DAYS</div>
   </div>
   <div class="polaroid" onclick="openPhoto(this)" style="left:74%;top:40%;transform:rotate(-4deg);width:168px">
     <img src="img/photos/late-night-walks.jpg" loading="lazy" decoding="async" alt="LATE NIGHT WALKS" />
@@ -3063,12 +3082,16 @@ body{timeline-scope:--dive}
     <div class="polaroid-label">MEXICO 2024</div>
   </div>
   <div class="polaroid" onclick="openPhoto(this)" style="left:72%;top:24%;transform:rotate(-2deg);width:162px">
-    <img src="img/photos/ocean-view.jpg" loading="lazy" decoding="async" alt="OCEAN VIEW" />
-    <div class="polaroid-label">OCEAN VIEW</div>
+    <img src="img/photos/holiday-nights.jpg" loading="lazy" decoding="async" alt="HOLIDAY NIGHTS" />
+    <div class="polaroid-label">HOLIDAY NIGHTS</div>
+  </div>
+  <div class="polaroid" onclick="openPhoto(this)" style="left:14%;top:56%;transform:rotate(-5deg);width:158px">
+    <img src="img/photos/sleeping-in.jpg" loading="lazy" decoding="async" alt="SLEEPING IN" />
+    <div class="polaroid-label">SLEEPING IN</div>
   </div>
 
 
-  <!-- RED PIXEL CRABS in the sand — moved from Experience Wreck -->
+  <!-- RED PIXEL CRABS in the sand - moved from Experience Wreck -->
   <!-- Crab A: walks right across section -->
   <div style="position:absolute;bottom:52px;z-index:12;pointer-events:none;animation:shark-swim-r 20s linear infinite;animation-delay:-3s">
     <svg xmlns="http://www.w3.org/2000/svg" width="39" height="24" viewBox="0 0 13 8" shape-rendering="crispEdges"><path fill="#3a0606" d="M0 0h2v1h-2zM11 0h2v1h-2zM0 1h1v1h-1zM2 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM0 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM12 2h1v1h-1zM1 3h1v1h-1zM3 3h2v1h-2zM6 3h1v1h-1zM8 3h2v1h-2zM11 3h1v1h-1zM2 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM2 7h1v1h-1zM4 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1z"/><path fill="#e0392b" d="M1 1h1v1h-1zM11 1h1v1h-1zM1 2h2v1h-2zM10 2h2v1h-2zM2 3h1v1h-1zM10 3h1v1h-1zM3 4h7v1h-7zM2 5h2v1h-2zM5 5h3v1h-3zM9 5h2v1h-2zM3 6h1v1h-1zM5 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1z"/><path fill="#ff7a6b" d="M4 5h1v1h-1zM8 5h1v1h-1z"/><path fill="#ffffff" d="M5 3h1v1h-1zM7 3h1v1h-1z"/></svg>
@@ -3082,12 +3105,12 @@ body{timeline-scope:--dive}
     <svg xmlns="http://www.w3.org/2000/svg" width="26" height="16" viewBox="0 0 13 8" shape-rendering="crispEdges"><path fill="#3a0606" d="M0 0h2v1h-2zM11 0h2v1h-2zM0 1h1v1h-1zM2 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM0 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM12 2h1v1h-1zM1 3h1v1h-1zM3 3h2v1h-2zM6 3h1v1h-1zM8 3h2v1h-2zM11 3h1v1h-1zM2 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM2 7h1v1h-1zM4 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1z"/><path fill="#e0392b" d="M1 1h1v1h-1zM11 1h1v1h-1zM1 2h2v1h-2zM10 2h2v1h-2zM2 3h1v1h-1zM10 3h1v1h-1zM3 4h7v1h-7zM2 5h2v1h-2zM5 5h3v1h-3zM9 5h2v1h-2zM3 6h1v1h-1zM5 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1z"/><path fill="#ff7a6b" d="M4 5h1v1h-1zM8 5h1v1h-1z"/><path fill="#ffffff" d="M5 3h1v1h-1zM7 3h1v1h-1z"/></svg>
   </div>
 
-  <!-- DECORATIVE TREASURE CHEST — large, centered below hobby panel -->
+  <!-- DECORATIVE TREASURE CHEST - large, centered below hobby panel -->
   <!-- Gold shimmer glow under chest -->
   <div style="position:absolute;bottom:52px;left:50%;transform:translateX(-50%);z-index:10;pointer-events:none;
     width:160px;height:14px;background:radial-gradient(ellipse,rgba(255,215,0,.35) 0%,transparent 75%);
     filter:blur(4px)"></div>
-  <!-- Chest wrapper — centered, bobbing gently -->
+  <!-- Chest wrapper - centered, bobbing gently -->
   <div style="position:absolute;bottom:54px;left:50%;transform:translateX(-50%);z-index:11;pointer-events:none;animation:bob-sm 3s ease-in-out infinite">
     <svg width="126" height="102" viewBox="0 0 126 102" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges"><path fill="#2a1405" d="M18 0h90v6h-90zM12 6h6v6h-6zM108 6h6v6h-6zM6 12h6v6h-6zM114 12h6v6h-6zM6 18h6v6h-6zM114 18h6v6h-6zM0 24h6v6h-6zM120 24h6v6h-6zM0 30h6v6h-6zM120 30h6v6h-6zM0 36h6v6h-6zM120 36h6v6h-6z"/><path fill="#a0522d" d="M18 6h90v6h-90zM12 12h12v6h-12zM30 12h66v6h-66zM102 12h12v6h-12zM6 24h18v6h-18zM30 24h66v6h-66zM102 24h18v6h-18z"/><path fill="#c4703f" d="M12 18h12v6h-12zM30 18h66v6h-66zM102 18h12v6h-12z"/><path fill="#6e3514" d="M6 30h18v6h-18zM30 30h66v6h-66zM102 30h18v6h-18z"/><path fill="#f2c14e" d="M24 12h6v6h-6zM96 12h6v6h-6zM24 18h6v6h-6zM96 18h6v6h-6zM24 24h6v6h-6zM96 24h6v6h-6zM24 30h6v6h-6zM96 30h6v6h-6zM6 36h114v6h-114z"/><g transform="translate(0,42)"><path fill="#2a1405" d="M0 0h54v6h-54zM72 0h54v6h-54zM0 6h6v6h-6zM48 6h6v6h-6zM72 6h6v6h-6zM120 6h6v6h-6zM0 12h6v6h-6zM48 12h6v6h-6zM72 12h6v6h-6zM120 12h6v6h-6zM0 18h6v6h-6zM48 18h6v6h-6zM72 18h6v6h-6zM120 18h6v6h-6zM0 24h6v6h-6zM48 24h30v6h-30zM120 24h6v6h-6zM0 30h6v6h-6zM120 30h6v6h-6zM0 36h6v6h-6zM120 36h6v6h-6zM0 42h6v6h-6zM120 42h6v6h-6zM0 48h6v6h-6zM120 48h6v6h-6zM0 54h126v6h-126z"/><path fill="#a0522d" d="M6 6h18v6h-18zM30 6h18v6h-18zM78 6h18v6h-18zM102 6h18v6h-18zM6 18h18v6h-18zM30 18h18v6h-18zM78 18h18v6h-18zM102 18h18v6h-18zM6 30h18v6h-18zM30 30h66v6h-66zM102 30h18v6h-18zM6 42h18v6h-18zM30 42h66v6h-66zM102 42h18v6h-18z"/><path fill="#c4703f" d="M6 12h18v6h-18zM30 12h18v6h-18zM78 12h18v6h-18zM102 12h18v6h-18z"/><path fill="#6e3514" d="M6 24h18v6h-18zM30 24h18v6h-18zM78 24h18v6h-18zM102 24h18v6h-18zM6 48h18v6h-18zM30 48h66v6h-66zM102 48h18v6h-18z"/><path fill="#f2c14e" d="M24 6h6v6h-6zM96 6h6v6h-6zM24 12h6v6h-6zM96 12h6v6h-6zM24 18h6v6h-6zM96 18h6v6h-6zM24 24h6v6h-6zM96 24h6v6h-6zM24 30h6v6h-6zM96 30h6v6h-6zM6 36h114v6h-114zM24 42h6v6h-6zM96 42h6v6h-6zM24 48h6v6h-6zM96 48h6v6h-6z"/><path fill="#f2c14e" d="M54 0h18v6h-18zM54 6h6v6h-6zM66 6h6v6h-6zM54 12h6v6h-6zM66 12h6v6h-6zM54 18h18v6h-18z"/><path fill="#fff1c2" d="M60 6h6v6h-6z"/><path fill="#2a1405" d="M60 12h6v6h-6z"/></g></svg>
   </div>
@@ -3320,7 +3343,7 @@ body{timeline-scope:--dive}
         Bridging business &amp; technology.<br>
         Delivering real-world results."
       </div>
-      <div style="font-size:8px;color:rgba(144,202,249,.5);margin-top:16px">Deep Snehal Patel · Digital Content Analyst at Colgate-Palmolive</div>
+      <div style="font-size:8px;color:rgba(144,202,249,.5);margin-top:16px">Deep Snehal Patel · Digital Content Analyst / Business Analyst at Colgate-Palmolive</div>
     </div>
 
     <!-- Contact box -->
@@ -3571,7 +3594,7 @@ SECS.forEach(id => { const el = document.getElementById(id); if (el) obs.observe
 /* ─── TREASURE CHEST ─── */
 let chestOpened = false;
 const SKILLS = {
-  sk6: ['PIM (Product Information)', 'DAM (Digital Assets)', 'Metadata &amp; Taxonomy'.replace('&amp;','&'), 'Content Syndication', 'Content Quality Audits', 'Workflow Design', 'Process Mapping', 'Root Cause Analysis', 'API Troubleshooting', 'Usage Rights Tracking'],
+  sk6: ['Stibo STEP (PIM)', 'Syndigo (Syndication)', 'Salesforce', 'Google Gemini', 'LLM Prompting', 'AI Workflow Automation', 'PIM (Product Information)', 'DAM (Digital Assets)', 'Metadata &amp; Taxonomy'.replace('&amp;','&'), 'Content Syndication', 'Content Quality Audits', 'Workflow Design', 'Process Mapping', 'Root Cause Analysis', 'API Troubleshooting', 'Usage Rights Tracking'],
   sk1: ['SQL (Proficient)', 'Python', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Azure (Beginner)'],
   sk2: ['Power BI', 'Tableau', 'Excel (Advanced)', 'EDI Standards', 'Prompt Engineering', 'MySQL'],
   sk3: ['Jira', 'Confluence', 'Salesforce', 'SAP BPM', 'FTP/SFTP/API', 'ERP Systems', 'Figma', 'Git/GitHub', 'Adobe Suite', 'E-Platform'],
@@ -3762,7 +3785,7 @@ function makeXRPTokenEl(x, delay, duration) {
   d.style.left  = x + 'px';
   d.style.animationDuration  = duration + 's';
   d.style.animationDelay     = delay + 's';
-  // 20x20 pixel XRP logo — matches reference: circle + two chevrons
+  // 20x20 pixel XRP logo - matches reference: circle + two chevrons
   d.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
     <!-- circle bg -->
     <rect x="3"  y="1"  width="14" height="2"  fill="#00aae4"/>
@@ -3785,13 +3808,13 @@ function makeXRPTokenEl(x, delay, duration) {
     <rect x="17" y="2"  width="1"  height="1"  fill="#00aae4"/>
     <rect x="2"  y="17" width="1"  height="1"  fill="#00aae4"/>
     <rect x="17" y="17" width="1"  height="1"  fill="#00aae4"/>
-    <!-- upper chevron (inverted V pointing down) — white pixels -->
+    <!-- upper chevron (inverted V pointing down) - white pixels -->
     <rect x="4"  y="4"  width="2"  height="2"  fill="white"/>
     <rect x="14" y="4"  width="2"  height="2"  fill="white"/>
     <rect x="6"  y="6"  width="2"  height="2"  fill="white"/>
     <rect x="12" y="6"  width="2"  height="2"  fill="white"/>
     <rect x="8"  y="8"  width="4"  height="1"  fill="white"/>
-    <!-- lower chevron (V pointing up) — white pixels -->
+    <!-- lower chevron (V pointing up) - white pixels -->
     <rect x="4"  y="14" width="2"  height="2"  fill="white"/>
     <rect x="14" y="14" width="2"  height="2"  fill="white"/>
     <rect x="6"  y="12" width="2"  height="2"  fill="white"/>
@@ -3827,7 +3850,7 @@ function buildXRPRain(container) {
   tokens.forEach(t => container.appendChild(makeXRPTokenEl(t.x, t.delay, t.dur)));
 }
 
-// xrp-cloud-scene removed from intro — only built in s1
+// xrp-cloud-scene removed from intro - only built in s1
 
 // Non-blocking XRP rain init
 var _rIC = 'requestIdleCallback' in window ? requestIdleCallback : function(fn){setTimeout(fn,200)};
@@ -3843,7 +3866,7 @@ _rIC(function(){
   const dive = document.getElementById('dive');
   if (!bar) return;
 
-  // Smooth scroll helper — works inside scroll-snap containers on iOS
+  // Smooth scroll helper - works inside scroll-snap containers on iOS
   function scrollToSection(id) {
     const el = document.getElementById(id);
     if (!el) return;
@@ -3958,7 +3981,7 @@ function mobInitDrawer(name) {
     spIframe.setAttribute('height', '340');
     spIframe.setAttribute('frameborder', '0');
     spIframe.setAttribute('allow', 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; storage-access');
-    // DO NOT use loading="lazy" — drawer starts as visibility:hidden + transformed off-screen.
+    // DO NOT use loading="lazy" - drawer starts as visibility:hidden + transformed off-screen.
     // Browsers treat hidden elements as outside the viewport and never trigger lazy loading.
     // The iframe is already lazily created (only on first open), so eager load is correct here.
     spIframe.setAttribute('loading', 'eager');
@@ -4044,7 +4067,7 @@ document.getElementById('dive') && document.getElementById('dive').addEventListe
 </div>
 <script>
 /* ─── HTTPS PROTOCOL CHECK ───
-   Twitter/X (OSINT) embeds require HTTPS — the widgets.js script validates
+   Twitter/X (OSINT) embeds require HTTPS - the widgets.js script validates
    the embedding domain and fails silently on file://.
    Spotify works on file:// (no origin validation in its embed player),
    so we only show the notice for the OSINT widget. ─── */
@@ -4054,12 +4077,12 @@ document.getElementById('dive') && document.getElementById('dive').addEventListe
     style.textContent = '.embed-https-notice{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;font-family:var(--px);font-size:7px;text-align:center;line-height:1.8;letter-spacing:.5px;background:rgba(0,0,0,.6);border-top:2px solid rgba(79,195,247,.3)}';
     document.head.appendChild(style);
     var notice = '<div class="embed-https-notice"><div style="font-size:14px">⚠️</div><div style="color:#4fc3f7">HTTPS REQUIRED</div><div style="color:rgba(255,255,255,.6)">Twitter/X feed needs a server.<br>Deploy to GitHub Pages or Netlify to activate.</div></div>';
-    // OSINT only — insert notice near feed
+    // OSINT only - insert notice near feed
     var osintFeed = document.getElementById('osint-feed');
     if (osintFeed) osintFeed.insertAdjacentHTML('afterend', notice);
     var mobOsint = document.getElementById('mob-osint-content');
     if (mobOsint) mobOsint.innerHTML = notice;
-    // Spotify intentionally NOT blocked — works fine on file:// origins
+    // Spotify intentionally NOT blocked - works fine on file:// origins
   }
 })();
 
@@ -4243,7 +4266,7 @@ window.addEventListener('message', function(e) {
   try {
     if (!e.origin.includes('youtube.com')) return;
     var data = typeof e.data === 'string' ? JSON.parse(e.data) : e.data;
-    /* YouTube API sends info events — error codes 150/153/101 = embed blocked */
+    /* YouTube API sends info events - error codes 150/153/101 = embed blocked */
     if (data && data.event === 'infoDelivery' && data.info && data.info.playerState !== undefined) return;
     if (data && (data.error === 150 || data.error === 153 || data.error === 101)) {
       newsStreamError();
@@ -4280,7 +4303,7 @@ function toggleOsint() {
 }
 
 /* ═══════════════════════════════════
-   📈 MARKET WIDGET — toggle
+   📈 MARKET WIDGET - toggle
 ═══════════════════════════════════ */
 var marketOpen = false;
 
@@ -4305,7 +4328,7 @@ function toggleMarket() {
 }
 
 /* ═══════════════════════════════════
-   ⚠ THREAT WIDGET — toggle
+   ⚠ THREAT WIDGET - toggle
 ═══════════════════════════════════ */
 var threatOpen = false;
 
@@ -4537,7 +4560,7 @@ function toggleThreat() {
 
   /* Format a number for display: thousands separators, sensible decimals */
   function fmtNum(n) {
-    if (n == null || isNaN(n)) return '—';
+    if (n == null || isNaN(n)) return '--';
     if (n >= 1000)  return n.toLocaleString('en-US', {maximumFractionDigits: 2});
     if (n >= 1)     return n.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
     return n.toLocaleString('en-US', {maximumFractionDigits: 6});
@@ -4545,7 +4568,7 @@ function toggleThreat() {
 
   /* Signed percent with up/down class */
   function pctHTML(p) {
-    if (p == null || isNaN(p)) return '<span style="color:rgba(255,202,40,.4)">—</span>';
+    if (p == null || isNaN(p)) return '<span style="color:rgba(255,202,40,.4)">--</span>';
     var cls = p >= 0 ? 'market-up' : 'market-down';
     var arrow = p >= 0 ? '▲' : '▼';
     return '<span class="' + cls + '">' + arrow + ' ' + (p >= 0 ? '+' : '') + p.toFixed(2) + '%</span>';
@@ -4759,11 +4782,11 @@ function toggleThreat() {
 
 
 /* ════════════════════════════════════════════════════════════════════
-   ⚠  WAR-PROBABILITY ENGINE — mohd-faizy/War-Probability-OSINT
+   ⚠  WAR-PROBABILITY ENGINE - mohd-faizy/War-Probability-OSINT
    Ports the Python ML pipeline (feature_engineering.py + model_inference.py)
    to vanilla JS using:
-     · GDELT-2 API  — real-time news article count + title sentiment (LIVE)
-     · Seeded simulation — military/financial signals (conflict-aware baseline)
+     · GDELT-2 API  - real-time news article count + title sentiment (LIVE)
+     · Seeded simulation - military/financial signals (conflict-aware baseline)
    No API keys. No backend. Runs entirely in the browser.
 ════════════════════════════════════════════════════════════════════ */
 (function(){
@@ -5013,7 +5036,7 @@ function toggleThreat() {
   var lastFeatures = null;
 
   window.threatMaybeLoad = function() {
-    if (invoked) { return; }   /* already running or done — DOM has the result */
+    if (invoked) { return; }   /* already running or done - DOM has the result */
     invoked = true;
     runEngine();
   };
@@ -5063,7 +5086,7 @@ function toggleThreat() {
         }
       }
     });
-  }, { threshold: 0.1 });   /* lowered from 0.4 — fires as soon as s1 enters viewport */
+  }, { threshold: 0.1 });   /* lowered from 0.4 - fires as soon as s1 enters viewport */
   io.observe(s1);
 })();
 
