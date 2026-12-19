@@ -2069,6 +2069,87 @@ html.night #night-sky{display:block}
 @keyframes ns-north{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.8;transform:scale(.86)}}
 @media(max-width:768px){#night-sky .ns-north{top:15%;left:10%;width:40px;height:40px}}
 @media(max-width:768px){#night-sky .ns-moon{width:56px;height:56px;right:20px;top:18px}}
+/* ══ MOBILE PAGES: one full screen per section, swipe decks for long content ══ */
+#about-pager{display:contents}
+.m-dots,.m-more{display:none}
+@media(max-width:768px){
+  #dive{scroll-snap-type:y mandatory!important;padding-bottom:0!important}
+  .sec{height:100svh!important;min-height:0!important;max-height:100svh;overflow:hidden!important;
+       scroll-snap-align:start!important;scroll-snap-stop:always!important}
+  .m-about,.m-skills,.m-projects,.m-contact{
+    position:absolute!important;inset:0!important;height:100%!important;min-height:0!important;
+    padding:44px 12px calc(68px + env(safe-area-inset-bottom,0px))!important;
+    justify-content:center!important;align-items:stretch!important;gap:10px!important;overflow:hidden!important}
+  .sec-title{font-size:clamp(10px,3.5vw,13px)!important;white-space:nowrap;letter-spacing:0!important}
+  .sec-title + div{margin-top:5px!important}
+  /* swipe decks */
+  #about-pager,#proj-pager{display:flex!important;grid-template-columns:none!important;gap:12px!important;
+    overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;
+    width:auto!important;max-width:none!important;margin:0 -12px!important;padding:20px 12px 6px!important;
+    scrollbar-width:none;align-items:flex-start;flex:0 1 auto;min-height:0}
+  #about-pager::-webkit-scrollbar,#proj-pager::-webkit-scrollbar{display:none}
+  #about-pager>.m-card,#proj-pager>.proj-card{flex:0 0 100%;max-width:none!important;margin:0!important;
+    scroll-snap-align:center;scroll-snap-stop:always;box-sizing:border-box}
+  .m-dots{display:flex;justify-content:center;gap:8px;padding-top:2px}
+  .m-dots button{width:8px;height:8px;padding:0;border:0;background:#2c3f5c;cursor:pointer}
+  .m-dots button.on{background:var(--cyan);box-shadow:0 0 6px var(--cyan)}
+  .m-dots::after{content:'\25C4  SWIPE  \25BA';font-family:var(--px);font-size:7px;color:rgba(144,202,249,.55);margin-left:8px;line-height:8px}
+  /* About: lead + education visible, the rest behind READ MORE */
+  .about-more{display:none}
+  .m-card > div[style*="grid-template-columns:84px"]{display:block!important;margin-top:6px!important}
+  .m-card > div[style*="grid-template-columns:84px"] > div:first-child{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+  .m-card > div[style*="grid-template-columns:84px"] > div:first-child > svg{width:56px;height:56px;flex:0 0 56px}
+  .m-card > div[style*="grid-template-columns:84px"] > div:first-child > div:nth-child(2){display:none}
+  .m-card > div[style*="grid-template-columns:84px"] > div:first-child > div:last-child{margin-top:0!important;flex:1}
+  .m-card.open .about-more{display:block}
+  .m-card.open{max-height:calc(100svh - 200px);overflow-y:auto!important;overscroll-behavior:contain}
+  .m-more{display:block;margin:2px 0 12px;font-family:var(--px);font-size:8px;color:var(--gold);background:none;
+    border:2px solid var(--gold);padding:7px 10px;cursor:pointer}
+  .m-about .do-p{font-size:11px!important;line-height:1.65!important}
+  .m-about .do-lead{font-size:12px!important}
+  /* Skills: centred chest, compact panels */
+  .chest-wrap{width:60px!important;height:48px!important;margin:0 auto}
+  .chest-wrap > svg{width:60px!important;height:auto!important}
+  .chest-dlg{display:none!important}
+  .chest-wrap{margin-bottom:44px!important}
+  .m-skills [style*="gap:58px"]{gap:34px!important}
+  .m-skills > div[style*="flex-wrap:wrap"]:not(.skill-cloud){gap:14px!important;flex-direction:column;align-items:center!important}
+  .power-dlg{width:100%!important;max-width:420px;padding:16px 14px 10px!important}
+  .power-dlg > div[style*="gap:12px"]{gap:7px!important;margin-top:6px!important}
+  .skill-cloud{gap:5px!important;max-width:100%!important}
+  .skill-cloud .skp{font-size:8px!important;padding:4px 7px!important;min-height:0!important}
+  /* Projects */
+  .m-projects .proj-card{padding:14px!important}
+  /* Experience + Hobbies headers clear the top buttons */
+  #s4 > div[style*="top:22px"][style*="translateX(-50%)"]{top:44px!important;width:100%;white-space:nowrap}
+  #s4 .exp-nodes-wrap{padding-top:112px!important}
+  #shob > div[style*="position:absolute"][style*="top:18px"]{padding:44px 0 8px!important}
+  /* Contact */
+  .m-contact .vision-txt{font-size:clamp(10px,3vw,13px)!important;line-height:1.7!important}
+  .m-contact .quote-txt{font-size:9px!important;line-height:1.6!important}
+  .m-contact .pbtn{padding:10px 12px!important;font-size:9px!important}
+}
+
+@media(max-width:768px) and (max-height:740px){
+  .m-skills{gap:6px!important}
+  .m-skills .chest-wrap{margin-bottom:36px!important;transform:scale(.85)}
+  .power-dlg{padding:12px 12px 6px!important}
+  .power-dlg > div[style*="gap:12px"]{gap:4px!important}
+  .power-dlg .stat-bar-track{height:7px!important}
+  .skill-cloud{gap:4px!important}
+  .skill-cloud .skp{font-size:7px!important;padding:3px 6px!important}
+  .m-contact{gap:6px!important}
+  .m-contact .quote-txt{font-size:8px!important}
+  .m-about .do-p{font-size:10px!important}
+  .m-skills .chest-wrap{margin-top:12px!important}
+  .m-contact .vision-by{display:none}
+  .m-contact .vision-txt{font-size:9px!important;line-height:1.6!important}
+  .m-contact .pbtn{padding:8px 10px!important}
+  .m-contact .contact-dlg{margin-top:8px!important}
+  #shob .hobby-grid{gap:6px!important}
+  #shob .hobby-chip{padding:6px 9px!important;font-size:8px!important}
+  #shob > div[style*="position:absolute"][style*="top:18px"]{padding:42px 0 4px!important}
+}
 @media(prefers-reduced-motion:reduce){
   .sec *,.sec *::before,.sec *::after{animation:none!important;transition:none!important}
 }
@@ -2601,16 +2682,17 @@ html.night #night-sky{display:block}
   <svg class="coral" style="right:4%;animation-duration:2.7s;animation-delay:.8s" width="32" height="76" viewBox="0 0 32 76"><rect x="13" y="45" width="5" height="31" fill="#ff5722"/><rect x="5" y="25" width="4" height="23" fill="#ff5722"/><rect x="22" y="28" width="4" height="19" fill="#ff5722"/><rect x="1" y="13" width="9" height="14" fill="#ff5722" opacity=".8"/><rect x="21" y="15" width="9" height="13" fill="#ff5722" opacity=".8"/><rect x="11" y="5" width="9" height="11" fill="#ff5722"/></svg>
   <svg class="coral" style="right:11%;animation-duration:3.2s;animation-delay:.3s" width="24" height="56" viewBox="0 0 24 56"><rect x="9" y="32" width="4" height="24" fill="#26a69a"/><rect x="3" y="18" width="4" height="18" fill="#26a69a"/><rect x="16" y="20" width="4" height="14" fill="#26a69a"/><rect x="7" y="4" width="8" height="11" fill="#26a69a"/></svg>
 
-  <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 90px;z-index:10;gap:20px">
+  <div class="m-about" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 90px;z-index:10;gap:20px">
 
     <!-- SECTION HEADER -->
     <div style="text-align:center;margin-bottom:4px">
-      <div style="font-size:13px;color:var(--cyan);animation:glow-c 2.5s ease-in-out infinite">🐠 ABOUT THE DIVER</div>
+      <div class="sec-title" style="font-size:13px;color:var(--cyan);animation:glow-c 2.5s ease-in-out infinite">🐠 ABOUT THE DIVER</div>
       <div style="font-size:8px;color:var(--text-dim);margin-top:8px;letter-spacing:1px">DEPTH: 10m</div>
     </div>
 
+    <div class="m-pager" id="about-pager">
     <!-- About dialog -->
-    <div class="dlg" style="max-width:700px;width:100%">
+    <div class="dlg m-card" style="max-width:700px;width:100%">
       <div class="dlg-title">[ ABOUT ME ] · DEPTH: 10m</div>
       <div style="display:grid;grid-template-columns:84px 1fr;gap:24px;align-items:start;margin-top:12px">
         <!-- pixel avatar -->
@@ -2646,10 +2728,11 @@ html.night #night-sky{display:block}
           <div class="do-p do-lead" style="margin-bottom:14px">
             Hi, I'm <span style="color:var(--gold)">Deep Snehal Patel</span>. I'm a Digital Content Analyst and Business Analyst at <span style="color:var(--green)">Colgate-Palmolive</span>, where I make sure the product content behind our brands is accurate, complete and ready wherever people shop.
           </div>
-          <div class="do-p" style="margin-bottom:14px">
+          <button type="button" class="m-more" aria-expanded="false" onclick="this.closest('.m-card').classList.toggle('open');this.setAttribute('aria-expanded',this.closest('.m-card').classList.contains('open'));this.textContent=this.closest('.m-card').classList.contains('open')?'▴ SHOW LESS':'▾ READ MY FULL STORY'">▾ READ MY FULL STORY</button>
+          <div class="do-p about-more" style="margin-bottom:14px">
             I'm on the Global Digital Applications team in Piscataway, NJ. Every product has two sides online: its details (name, size, ingredients, claims) and its media (photos, videos, brand files). Those live in two systems, PIM and DAM. My job is to keep them working together, map how content moves from a new product to the page a shopper sees, and fix whatever slows it down.
           </div>
-          <div class="do-p" style="margin-bottom:14px">
+          <div class="do-p about-more" style="margin-bottom:14px">
             Before Colgate, I spent four years as a business analyst in supply chain technology. At <span style="color:var(--cyan)">Bergen Logistics / Cloud X Systems</span> I wrote build-ready requirements for warehouse management, CRM and AI ticketing features, and helped rewrite a legacy WMS into a modern cloud platform. At <span style="color:var(--cyan)">SML Group</span> I handled EDI, RFID and SQL work for retailers like Walmart, Tory Burch, American Eagle and Telfar.
 </div>
           <div class="do-p" style="margin-bottom:18px">
@@ -2667,7 +2750,7 @@ html.night #night-sky{display:block}
     </div>
 
     <!-- STATS ROW -->
-    <div class="dlg" style="max-width:700px;width:100%;padding:20px 28px">
+    <div class="dlg m-card" style="max-width:700px;width:100%;padding:20px 28px">
       <div class="dlg-title" style="font-size:7px">[ STATS ]</div>
       <div class="stats-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:8px;text-align:center">
         <div>
@@ -2691,7 +2774,7 @@ html.night #night-sky{display:block}
 
 
     <!-- REAL PHOTO BOX -->
-    <div class="dlg" style="max-width:700px;width:100%;padding:18px 28px">
+    <div class="dlg m-card" style="max-width:700px;width:100%;padding:18px 28px">
       <div class="dlg-title" style="color:var(--pink);border-color:var(--pink)">[ IDENTIFIED SPECIMEN ]</div>
       <div style="display:flex;gap:20px;align-items:center;margin-top:10px">
         <div style="position:relative;flex-shrink:0">
@@ -2715,6 +2798,8 @@ html.night #night-sky{display:block}
         </div>
       </div>
     </div>
+    </div>
+    <div class="m-dots" data-pager="about-pager" aria-hidden="true"></div>
 
   </div>
   <div style="position:absolute;bottom:12px;left:20px;font-size:7px;color:rgba(255,255,255,.3);font-family:var(--px)">DEPTH: 10m</div>
@@ -2756,10 +2841,10 @@ html.night #night-sky{display:block}
   <svg class="coral" style="right:2%;animation-duration:2.7s;animation-delay:.4s" width="30" height="72" viewBox="0 0 30 72"><rect x="12" y="43" width="5" height="29" fill="#26a69a"/><rect x="4" y="25" width="4" height="22" fill="#26a69a"/><rect x="20" y="28" width="4" height="19" fill="#26a69a"/><rect x="0" y="13" width="9" height="14" fill="#26a69a" opacity=".8"/><rect x="20" y="15" width="9" height="13" fill="#26a69a" opacity=".8"/><rect x="10" y="5" width="9" height="11" fill="#26a69a"/></svg>
   <svg class="coral" style="right:9%;animation-duration:3s;animation-delay:.9s" width="24" height="58" viewBox="0 0 24 58"><rect x="9" y="36" width="5" height="22" fill="#ff7043"/><rect x="3" y="22" width="4" height="18" fill="#ff7043"/><rect x="16" y="26" width="4" height="14" fill="#ff7043"/><rect x="7" y="8" width="8" height="11" fill="#ff7043"/></svg>
 
-  <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 90px;gap:24px;z-index:10">
+  <div class="m-skills" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 90px;gap:24px;z-index:10">
 
     <div style="text-align:center">
-      <div style="font-size:13px;color:var(--gold);animation:glow-g 2s ease-in-out infinite">💎 SKILLS REEF</div>
+      <div class="sec-title" style="font-size:13px;color:var(--gold);animation:glow-g 2s ease-in-out infinite">💎 SKILLS REEF</div>
       <div style="font-size:8px;color:var(--cyan);margin-top:8px">DEPTH: 25m</div>
     </div>
 
@@ -2772,7 +2857,7 @@ html.night #night-sky{display:block}
           <div class="chest-click-label">&#9658; CLICK TO OPEN</div>
         </div>
 
-        <div class="dlg" style="width:240px">
+        <div class="dlg chest-dlg" style="width:240px">
           <div class="dlg-title dlg-title-gold">TREASURE CHEST</div>
           <div class="do-p" style="margin-top:8px">
             4+ years of skills<br>locked inside...<br>
@@ -2782,7 +2867,7 @@ html.night #night-sky{display:block}
       </div>
 
       <!-- Skill level bars -->
-      <div class="dlg" style="width:300px">
+      <div class="dlg power-dlg" style="width:300px">
         <div class="dlg-title">POWER LEVELS</div>
         <div style="margin-top:12px;display:flex;flex-direction:column;gap:12px">
           <div class="stat-bar-wrap">
@@ -2815,7 +2900,7 @@ html.night #night-sky{display:block}
     </div>
 
     <!-- quick skill tag cloud -->
-    <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:680px">
+    <div class="skill-cloud" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:680px">
       <span class="skp" style="animation-delay:0ms;cursor:pointer" onclick="openChest()">Stibo STEP (PIM)</span>
       <span class="skp" style="animation-delay:30ms;cursor:pointer" onclick="openChest()">DAM</span>
       <span class="skp" style="animation-delay:60ms;cursor:pointer" onclick="openChest()">Syndigo</span>
@@ -2971,7 +3056,7 @@ html.night #night-sky{display:block}
   </div>
 
   <div style="position:absolute;top:22px;left:50%;transform:translateX(-50%);text-align:center;z-index:20">
-    <div style="font-size:13px;color:var(--cyan);animation:glow-c 2.5s ease-in-out infinite">🛳️ EXPERIENCE WRECK</div>
+    <div class="sec-title" style="font-size:13px;color:var(--cyan);animation:glow-c 2.5s ease-in-out infinite">🛳️ EXPERIENCE WRECK</div>
     <div style="font-size:8px;color:var(--text-dim);margin-top:8px">DEPTH: 50m</div>
     <div style="font-size:7px;color:rgba(255,255,255,.35);margin-top:5px">CLICK THE RELICS TO DISCOVER</div>
   </div>
@@ -3142,7 +3227,7 @@ html.night #night-sky{display:block}
 
   <!-- SECTION HEADER -->
   <div style="position:absolute;top:18px;left:50%;transform:translateX(-50%);text-align:center;z-index:20">
-    <div style="font-size:12px;color:var(--cyan);animation:glow-c 2.5s ease-in-out infinite">🏄 HOBBIES &amp; VOYAGES</div>
+    <div class="sec-title" style="font-size:12px;color:var(--cyan);animation:glow-c 2.5s ease-in-out infinite">🏄 HOBBIES &amp; VOYAGES</div>
     <div style="font-size:8px;color:var(--text-dim);margin-top:6px">DEPTH: 65m</div>
     <div style="font-size:7px;color:rgba(255,255,255,.3);margin-top:4px">LIFE BEYOND THE SCREEN</div>
   </div>
@@ -3279,13 +3364,13 @@ html.night #night-sky{display:block}
     animation:shark-swim-l 72s linear infinite;animation-delay:-50s;opacity:.6">
     <svg xmlns="http://www.w3.org/2000/svg" width="128" height="64" viewBox="0 0 32 16" shape-rendering="crispEdges"><path fill="#06142a" d="M0 0h2v1h-2zM0 1h1v1h-1zM2 1h1v1h-1zM0 2h1v1h-1zM3 2h1v1h-1zM15 2h2v1h-2zM1 3h1v1h-1zM4 3h1v1h-1zM9 3h6v1h-6zM17 3h8v1h-8zM2 4h1v1h-1zM5 4h4v1h-4zM25 4h4v1h-4zM3 5h1v1h-1zM29 5h2v1h-2zM3 6h1v1h-1zM31 6h1v1h-1zM2 7h1v1h-1zM31 7h1v1h-1zM1 8h1v1h-1zM4 8h1v1h-1zM31 8h1v1h-1zM0 9h1v1h-1zM3 9h1v1h-1zM5 9h1v1h-1zM31 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM30 10h1v1h-1zM0 11h2v1h-2zM7 11h2v1h-2zM20 11h1v1h-1zM28 11h2v1h-2zM9 12h10v1h-10zM21 12h7v1h-7zM18 13h1v1h-1zM22 13h1v1h-1zM19 14h1v1h-1zM23 14h1v1h-1zM20 15h3v1h-3z"/><path fill="#2f5f96" d="M1 1h1v1h-1zM1 2h2v1h-2zM2 3h2v1h-2zM15 3h2v1h-2zM3 4h2v1h-2zM9 4h16v1h-16zM4 5h25v1h-25zM4 6h27v1h-27zM3 7h24v1h-24zM28 7h3v1h-3zM2 8h2v1h-2zM5 8h26v1h-26zM1 9h2v1h-2zM1 10h1v1h-1z"/><path fill="#9dbedb" d="M6 9h25v1h-25zM7 10h1v1h-1zM9 10h1v1h-1zM11 10h1v1h-1zM13 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM25 10h1v1h-1zM27 10h1v1h-1zM29 10h1v1h-1zM9 11h11v1h-11zM21 11h7v1h-7z"/><path fill="#5d86b3" d="M8 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1z"/><path fill="#020610" d="M27 7h1v1h-1z"/><path fill="#cfe0ee" d="M19 12h2v1h-2zM19 13h3v1h-3zM20 14h3v1h-3z"/></svg>
   </div>
-  <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:88px 90px 24px 90px;z-index:10;gap:22px">
+  <div class="m-projects" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:88px 90px 24px 90px;z-index:10;gap:22px">
     <div style="text-align:center">
-      <div style="font-size:13px;color:var(--green);animation:glow-gr 2.5s ease-in-out infinite">🪄 PROJECTS &amp; VENTURES</div>
+      <div class="sec-title" style="font-size:13px;color:var(--green);animation:glow-gr 2.5s ease-in-out infinite">🪄 PROJECTS &amp; VENTURES</div>
       <div style="font-size:8px;color:var(--text-dim);margin-top:8px">DEPTH: 80m</div>
     </div>
 
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;max-width:740px;width:100%">
+    <div class="m-pager m-proj-grid" id="proj-pager" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;max-width:740px;width:100%">
       <div class="proj-card">
         <div style="font-size:22px;margin-bottom:9px">📊</div>
         <div style="font-size:9px;color:var(--cyan);margin-bottom:5px">Retail Rush</div>
@@ -3388,6 +3473,7 @@ html.night #night-sky{display:block}
       </div>
 
     </div>
+    <div class="m-dots" data-pager="proj-pager" aria-hidden="true"></div>
   </div>
   <div style="position:absolute;bottom:12px;left:20px;font-size:7px;color:rgba(255,255,255,.3);font-family:var(--px)">DEPTH: 80m</div>
 </section>
@@ -3439,17 +3525,17 @@ html.night #night-sky{display:block}
   <div class="intro-dot" style="left:33%;top:70%;animation-duration:2.1s;animation-delay:1.2s;background:var(--pink);box-shadow:0 0 14px 5px rgba(244,143,177,.5);width:4px;height:4px"></div>
   <div class="intro-dot" style="left:76%;top:56%;animation-duration:2.7s;animation-delay:.4s;background:#ffcc80;box-shadow:0 0 14px 5px rgba(255,204,128,.5);width:5px;height:5px"></div>
 
-  <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 90px;z-index:10;gap:26px">
+  <div class="m-contact" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 90px;z-index:10;gap:26px">
 
     <div style="text-align:center">
-      <div style="font-size:13px;color:var(--cyan);animation:glow-c 2.5s ease-in-out infinite;margin-bottom:10px">🌊 VISION &amp; CONTACT</div>
+      <div class="sec-title" style="font-size:13px;color:var(--cyan);animation:glow-c 2.5s ease-in-out infinite;margin-bottom:10px">🌊 VISION &amp; CONTACT</div>
       <div style="font-size:8px;color:rgba(79,195,247,.5);margin-bottom:14px;letter-spacing:2px">DEPTH: 120m · THE ABYSS</div>
       <div class="vision-txt">
         "Building systems that scale.<br>
         Bridging business &amp; technology.<br>
         Delivering real-world results."
       </div>
-      <div style="font-size:8px;color:rgba(144,202,249,.5);margin-top:16px">Deep Snehal Patel · Digital Content Analyst / Business Analyst at Colgate-Palmolive</div>
+      <div class="vision-by" style="font-size:8px;color:rgba(144,202,249,.5);margin-top:16px">Deep Snehal Patel · Digital Content Analyst / Business Analyst at Colgate-Palmolive</div>
     </div>
 
     <!-- Contact box -->
@@ -3502,16 +3588,9 @@ html.night #night-sky{display:block}
         height: -webkit-fill-available;
         scroll-behavior: smooth;
         -webkit-overflow-scrolling: touch;
-        scroll-snap-type: none !important;
       }
       html.ios .sec {
-        min-height: 100dvh;
-        min-height: -webkit-fill-available;
         contain: none;
-        scroll-snap-align: none !important;
-        scroll-snap-stop: unset !important;
-        overflow-x: clip;
-        overflow-y: visible;
       }
       html.ios .exp-nodes-wrap,
       html.ios [style*="padding:20px 90px"],
@@ -3738,6 +3817,17 @@ function resetChest() {
 /* ─── MODALS ─── */
 function openModal(id) { const m = document.getElementById(id); if (m) m.classList.add('open'); }
 function closeModal(id) { const m = document.getElementById(id); if (m) m.classList.remove('open'); }
+
+/* ─── MOBILE SWIPE DECKS: dots + active card ─── */
+document.querySelectorAll('.m-dots').forEach(function(dots){
+  var pager=document.getElementById(dots.getAttribute('data-pager')); if(!pager) return;
+  var cards=[].slice.call(pager.children).filter(function(c){ return c.nodeType===1 && !/^(SCRIPT|STYLE)$/.test(c.tagName); });
+  dots.removeAttribute('aria-hidden');
+  cards.forEach(function(c,i){ var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Card '+(i+1)+' of '+cards.length);
+    b.addEventListener('click',function(){ pager.scrollTo({left:c.offsetLeft-pager.offsetLeft-12,behavior:'smooth'}); }); dots.appendChild(b); });
+  function upd(){ var i=Math.round(pager.scrollLeft/Math.max(1,pager.clientWidth)); [].forEach.call(dots.children,function(b,k){ b.classList.toggle('on',k===i); }); }
+  pager.addEventListener('scroll',function(){ requestAnimationFrame(upd); },{passive:true}); upd();
+});
 
 /* ─── SETTINGS: SFX (Web Audio synth) / CRT overlay / Night dive ─── */
 (function(){
