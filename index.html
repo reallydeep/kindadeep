@@ -2034,6 +2034,16 @@ html.night #s4{background:linear-gradient(180deg,#08223e 0%,#061a32 100%)}
 html.night #shob{background:linear-gradient(180deg,#061a32 0%,#041326 100%)}
 html.night #s5{background:linear-gradient(180deg,#041326 0%,#030d1c 100%)}
 html.night #s6{background:linear-gradient(180deg,#030d1c 0%,#010409 100%)}
+html:not(.night) #s1 .do-nyc-night,html:not(.night) #s1 .do-reflect{display:none}
+html.night #s1 .do-nyc:not(.do-nyc-night){display:none}
+html.night #s1 .do-sky img{filter:none}
+html.night #s1 .do-sky{opacity:1}
+.do-reflect{position:absolute;right:72px;top:calc(100% - var(--hz) + 16px);z-index:7;pointer-events:none;opacity:.8;animation:refl-shimmer 3.2s ease-in-out infinite}
+.do-reflect img{display:block;width:500px;height:auto}
+@keyframes refl-shimmer{0%,100%{opacity:.8}50%{opacity:.55}}
+@media(max-width:1100px) and (min-width:1025px){.do-reflect img{width:380px}}
+@media(min-width:769px) and (max-width:1024px){.do-reflect img{width:330px}}
+@media(max-width:768px){.do-reflect{right:0;top:calc(100% - var(--hz) + 12px)}.do-reflect img{width:228px}}
 html.night #s1 .px-sun{display:none}
 html.night #s1 .scroll-arrow{color:#cfe8ff}
 html.night #s1 .do-sea{filter:brightness(.6) saturate(.85)}
@@ -2513,7 +2523,8 @@ html.night #night-sky{display:block}
   <div class="do-art do-whale" style="position:absolute;bottom:calc(var(--hz) - 30px);left:24%;z-index:5;animation:bob-sm 4s ease-in-out infinite;pointer-events:none"><span class="do-spout"><img src="img/scene/spout.webp" width="40" alt="" decoding="async" draggable="false"></span><img src="img/scene/whale.webp" width="130" alt="" decoding="async" draggable="false"></div>
 
   <!-- pixel NYC skyline (right side, sitting on water) -->
-  <div class="do-art do-sky" style="position:absolute;bottom:calc(var(--hz) - 18px);right:72px;z-index:5;pointer-events:none"><img src="img/scene/skyline.webp" width="600" alt="" decoding="async" draggable="false" class="do-nyc"></div>
+  <div class="do-art do-sky" style="position:absolute;bottom:calc(var(--hz) - 18px);right:72px;z-index:5;pointer-events:none"><img src="img/scene/skyline.webp" width="600" alt="" decoding="async" draggable="false" class="do-nyc"><img src="img/scene/skyline-night.webp" width="600" alt="" decoding="async" loading="lazy" draggable="false" class="do-nyc do-nyc-night"></div>
+  <div class="do-reflect" aria-hidden="true"><img src="img/scene/skyline-reflect.webp" width="600" alt="" decoding="async" loading="lazy" draggable="false"></div>
 
   <!-- Pixel sun -->
   <div id="night-sky" aria-hidden="true"><span class="ns-stars"></span><svg class="ns-moon" viewBox="0 0 12 12" shape-rendering="crispEdges"><path fill="#f4efd2" d="M4 0h4v1h-4zM2 1h7v1h-7zM1 2h7v1h-7zM1 3h6v1h-6zM0 4h6v1h-6zM0 5h6v1h-6zM0 6h6v1h-6zM0 7h6v1h-6zM1 8h7v1h-7zM1 9h8v1h-8zM2 10h8v1h-8zM4 11h4v1h-4z"/><path fill="#c9c29e" d="M2 3h1v1h-1zM3 6h2v1h-2zM2 8h1v1h-1zM4 10h1v1h-1z"/></svg></div>
