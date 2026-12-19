@@ -1,7 +1,97 @@
 {
- "generated_utc": "2026-12-19T17:17:49Z",
- "count": 48,
+ "generated_utc": "2026-12-19T20:17:36Z",
+ "count": 52,
  "items": [
+  {
+   "id": "b1f3e189a3330708fcc9fd7c3fa6d4e0",
+   "url": "https://t.me/OSINTWarfare/8862",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇦\n🇷🇸\n⚡️\n— Ukraine has signed a contract for four new Czech-made Aero Vodochody L-39NG Skyfox aircraft in a dedicated “Drone Hunter” configuration designed for counter-drone operations.\nAero Vodochody has developed and publicly demonstrated a specialized counter-UAS configuration in cooperation with Thales Belgium. Its typical equipment includes:\n• Electro-optical/infrared targeting pod: Commonly the SiNAB Phoenix, enabling drone detection, tracking and laser designation.\n• Laser-guided 70 mm rockets: Primarily Thales FZ275 rockets carried in multi-round launchers, such as FZ800 or LAU-type pods. Demonstrated configurations include 14 rockets, with up to 28 discussed depending on hardpoint allocation.\n• Additional armament: Optional 12.7 mm or 20 mm gun pods for closer-range engagements and potentially lightweight infrared-guided air-to-air missiles.\nThe configuration is designed to engage relatively slow aerial targets travelling at approximately 150–600 km/h and operating at altitudes of up to 8,000 metres, making it particularly suitable for intercepting one-way attack drones.",
+   "timestamp": "2026-12-19T20:03:50+00:00",
+   "has_media": true
+  },
+  {
+   "id": "f0b44c063cb8ce081e6f825239dd7dcd",
+   "url": "https://t.me/MenchOsint/1313",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇸🇦\n🚫\n🇾🇪\n🇾🇪\n⚡️\nThe Saudi military spokesperson claims to have intercepted a drone and a cruise missile fired towards Riyadh.\nUS Air Force fighter jets are active south of the capital to try intercept drones.\n@MenchOsint",
+   "timestamp": "2026-12-19T19:57:27+00:00",
+   "has_media": true
+  },
+  {
+   "id": "6b97d3781cf224c5889bd015d58effeb",
+   "url": "https://t.me/warmonitors/47090",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nSaudi: Air defenses intercepted and destroyed a cruise missile launched by the terrorist Houthi militia towards the Riyadh region.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-19T19:47:14+00:00",
+   "has_media": false
+  },
+  {
+   "id": "66af9c7403d3ff0686c978694cc22205",
+   "url": "https://t.me/MenchOsint/1309",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇾🇪\n🇾🇪\n🚫\n🇸🇦\n⚡️\nYemeni Armed Forces spokesperson, Colonel Yahya Sarea:\nThe Armed Forces declare that the port of Jeddah and all Saudi enemy ports along the Red Sea coast will be targets for our forces, in response to attacks by the Saudi-led enemy camp against the port of Ras Issa. We warn employees, workers, and anyone else in the vicinity of these ports to evacuate immediately and move to a safe distance. We also call upon all shipping companies to remove their vessels from these ports without delay.\n@MenchOsint",
+   "timestamp": "2026-12-19T18:57:26+00:00",
+   "has_media": true
+  },
+  {
+   "id": "e1a62a60fbe4794f2ede2b1e797dc141",
+   "url": "https://t.me/warmonitors/47089",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡️\nIsraeli strikes on Gaza continue\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-19T18:42:12+00:00",
+   "has_media": true
+  },
+  {
+   "id": "40a0b74f5d73f3bb662ef64b4feed032",
+   "url": "https://t.me/warmonitors/47088",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\n#BREAKING\n. Iranian media: Four oil tankers catch fire following explosions in the Strait of Hormuz\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-19T18:32:11+00:00",
+   "has_media": false
+  },
+  {
+   "id": "bdc81b4e10142d5352f3d50491c4cfdd",
+   "url": "https://t.me/MenchOsint/1304",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🇷🇸\n🚫\n🇷🇺\n⚡️\nThe U.S. intelligence community has assessed that Russia’s military spy service, known as the G.R.U., was responsible for massive blasts at an explosives factory in Serbia which killed 14 people and injured 1,700 others last Friday. - NYT",
+   "timestamp": "2026-12-19T18:00:07+00:00",
+   "has_media": false
+  },
+  {
+   "id": "2cfb90501a80362cd0b39972cf74fdaf",
+   "url": "https://t.me/MenchOsint/1303",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🇷🇸\n🚫\n🇷🇺\n⚡️\nThe U.S. intelligence community has assessed that Russia’s military spy service, known as the G.R.U., was responsible for massive blasts at an explosives factory in Serbia which killed 14 people and injured 1,700 others last Friday. - NYT",
+   "timestamp": "2026-12-19T17:46:47+00:00",
+   "has_media": false
+  },
+  {
+   "id": "87329ed7925dfe13e2b4a923ffa39bc8",
+   "url": "https://t.me/warmonitors/47087",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\n#BREAKING\nThe New York Times: US intelligence officials blamed Russian spies for the explosion at an explosives factory in Serbia.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-19T17:37:09+00:00",
+   "has_media": false
+  },
+  {
+   "id": "bfdf19157d23e4faa553a534e85bb4e5",
+   "url": "https://t.me/MenchOsint/1302",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🇨🇺\n⚡️\nthe movement of U.S. military assets toward the U.S. base at Guantanamo, Cuba.\n@MenchOsint",
+   "timestamp": "2026-12-19T17:25:03+00:00",
+   "has_media": false
+  },
   {
    "id": "50465541eb434b960d5cbed0d589395c",
    "url": "https://t.me/warmonitors/47085",
@@ -39,33 +129,6 @@
    "has_media": true
   },
   {
-   "id": "057ffa61529be9da2fd139473f46818d",
-   "url": "https://t.me/MenchOsint/1286",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇾🇪\n🇾🇪\n🚫\n🇾🇪\n🇸🇦\n⚡️\nYemeni military source:\nBy the grace of God and His victory, the Al-Aqroud front, southeast of the city of Taizz, has been completely secured. We have seized equipment and weapons, and captured dozens of militiamen belonging to the Saudi enemy.\n@MenchOsint",
-   "timestamp": "2026-12-19T16:30:35+00:00",
-   "has_media": true
-  },
-  {
-   "id": "126cb75d6dee92c51011ac408af4e668",
-   "url": "https://t.me/MenchOsint/1285",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🇮🇷\n⚡️\nIRGC announces two additional oil tanker were struck today, while involved in a Ship-to-ship transfer.  Total today: 4.  @MenchOsint",
-   "timestamp": "2026-12-19T16:23:49+00:00",
-   "has_media": false
-  },
-  {
-   "id": "6efb3f433979f6bf1f95211dd873ef8e",
-   "url": "https://t.me/MenchOsint/1284",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🇮🇷\n⚡️\nThe Islamic Revolutionary Guard Corps (IRGC):  Two oil tankers exploded early this morning after striking naval mines in the Strait of Hormuz, and both caught fire.  @MenchOsint",
-   "timestamp": "2026-12-19T16:21:04+00:00",
-   "has_media": true
-  },
-  {
    "id": "c7929c609137c59575464697000c83d0",
    "url": "https://t.me/OSINTWarfare/8861",
    "source": "telegram",
@@ -73,24 +136,6 @@
    "text": "🇮🇷\n⚡️\n— Iran’s IRGC Navy claims two more oil tankers exploded and caught fire while conducting ship-to-ship crude oil transfers in the eastern Strait of Hormuz, bringing the reported number of vessels hit in the waterway since this morning to four.\nThe IRGC says it maintains intelligence surveillance across the entire maritime area it claims under Iranian sovereignty, warning that vessels accused of violating its regulations will face action regardless of their location, flag or military escort.",
    "timestamp": "2026-12-19T16:02:32+00:00",
    "has_media": true
-  },
-  {
-   "id": "c54a0e45ac52e85d427ae1da3fd2e984",
-   "url": "https://t.me/MenchOsint/1283",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇦🇪\n🇮🇷\n| Former UAE Air Force commander Khalid Al Mazrouei CLAIMS the UAE carried out attacks against Iranian territory after giving Iran a 3-day deadline.  He claims they carried out between 20 and 25 sorties daily against Iran throughout the war. He claimed…",
-   "timestamp": "2026-12-19T14:25:47+00:00",
-   "has_media": false
-  },
-  {
-   "id": "d8f1f9cdbda6354013dcf0d170113c7d",
-   "url": "https://t.me/MenchOsint/1282",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇦🇪\n🇮🇷\n| Former UAE Air Force commander Khalid Al Mazrouei CLAIMS the UAE carried out attacks against Iranian territory after giving Iran a 3-day deadline.\nHe claims they carried out between 20 and 25 sorties daily against Iran throughout the war. He claimed that these strikes extended as far as Tehran.\nAl Mazrouei also claimed that UAE air defences achieved a 93–95% success rate in intercepting Iranian attacks and that the success rate of the UAE’s destruction operations reached 98%.\nHe then claims that following Iran’s MoU agreement, the UAE declared that the agreement did not apply to Abu Dhabi and continued its strikes until they had a seperate agreement.\nMy input: His claims are very inaccurate. The fact that he claims 95% interception rate shows his claims are bias. The UAE definitely carried out attacks against Iran but not to the extent he claims. Regardless, the UAE needs a serious ear grabbing in the next war. Don’t throw a stone when you’re sitting inside a glass dome.\n@FotrosResistancee",
-   "timestamp": "2026-12-19T14:25:36+00:00",
-   "has_media": false
   },
   {
    "id": "a321838462402edf358048206895437e",
@@ -216,15 +261,6 @@
    "channel": "WarMonitors",
    "text": "These wars are SOOO boring.\nJust wrap it, up nothing is gonna get done.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-18T17:16:15+00:00",
-   "has_media": false
-  },
-  {
-   "id": "4ddd845e570e7d162b12e7b37e7c9b55",
-   "url": "https://t.me/warmonitors/47070",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡️\n🇮🇷\nA mosque shooting occured in Eastern Iran.\nA man opened fire near a mosque after Friday prayers, killing two people and wounding 10 others, according to the governor of the county, who said the attacker suffered from mental illness.\n@medmannews",
-   "timestamp": "2026-12-18T15:57:31+00:00",
    "has_media": false
   },
   {
