@@ -528,7 +528,9 @@ body::after{
 /* chest */
 .chest-wrap{cursor:pointer;width:84px;height:68px;position:relative;animation:bob 3s ease-in-out infinite}
 .chest-wrap:hover{filter:brightness(1.25)}
-.chest-click-label{position:absolute;bottom:-24px;left:50%;transform:translateX(-50%);font-size:7px;color:var(--gold);white-space:nowrap;animation:scroll-hint 1.5s ease-in-out infinite}
+.chest-click-label{position:absolute;bottom:-34px;left:50%;transform:translateX(-50%);font-size:10px;line-height:1;color:var(--gold);background:#020510;border:2px solid var(--gold);padding:5px 9px;white-space:nowrap;box-shadow:3px 3px 0 rgba(0,0,0,.5);animation:chest-cta 1.6s ease-in-out infinite}
+@media(max-width:768px){.chest-click-label{bottom:-42px}}
+@keyframes chest-cta{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(3px)}}
 
 #s4{background:linear-gradient(180deg,#006064 0%,#01579b 15%,#0d2a6b 100%)}
 .sand{position:absolute;bottom:0;left:0;right:0;height:55px;background:#c9a84c;clip-path:polygon(0 32%,3% 14%,8% 28%,14% 8%,22% 26%,30% 4%,40% 18%,50% 5%,60% 20%,70% 3%,78% 16%,86% 6%,94% 18%,100% 9%,100% 100%,0 100%)}
@@ -2692,10 +2694,10 @@ body{timeline-scope:--dive}
     <div style="display:flex;gap:36px;align-items:flex-start;flex-wrap:wrap;justify-content:center">
 
       <!-- Treasure chest -->
-      <div style="display:flex;flex-direction:column;align-items:center;gap:24px">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:58px">
         <div class="chest-wrap" id="chest" onclick="openChest()" role="button" tabindex="0" aria-label="Open treasure chest">
           <svg width="84" height="68" viewBox="0 0 84 68" shape-rendering="crispEdges" style="overflow:visible"><g transform="translate(0,28)"><path fill="#2a1405" d="M0 0h36v4h-36zM48 0h36v4h-36zM0 4h4v4h-4zM32 4h4v4h-4zM48 4h4v4h-4zM80 4h4v4h-4zM0 8h4v4h-4zM32 8h4v4h-4zM48 8h4v4h-4zM80 8h4v4h-4zM0 12h4v4h-4zM32 12h4v4h-4zM48 12h4v4h-4zM80 12h4v4h-4zM0 16h4v4h-4zM32 16h20v4h-20zM80 16h4v4h-4zM0 20h4v4h-4zM80 20h4v4h-4zM0 24h4v4h-4zM80 24h4v4h-4zM0 28h4v4h-4zM80 28h4v4h-4zM0 32h4v4h-4zM80 32h4v4h-4zM0 36h84v4h-84z"/><path fill="#a0522d" d="M4 4h12v4h-12zM20 4h12v4h-12zM52 4h12v4h-12zM68 4h12v4h-12zM4 12h12v4h-12zM20 12h12v4h-12zM52 12h12v4h-12zM68 12h12v4h-12zM4 20h12v4h-12zM20 20h44v4h-44zM68 20h12v4h-12zM4 28h12v4h-12zM20 28h44v4h-44zM68 28h12v4h-12z"/><path fill="#c4703f" d="M4 8h12v4h-12zM20 8h12v4h-12zM52 8h12v4h-12zM68 8h12v4h-12z"/><path fill="#6e3514" d="M4 16h12v4h-12zM20 16h12v4h-12zM52 16h12v4h-12zM68 16h12v4h-12zM4 32h12v4h-12zM20 32h44v4h-44zM68 32h12v4h-12z"/><path fill="#f2c14e" d="M16 4h4v4h-4zM64 4h4v4h-4zM16 8h4v4h-4zM64 8h4v4h-4zM16 12h4v4h-4zM64 12h4v4h-4zM16 16h4v4h-4zM64 16h4v4h-4zM16 20h4v4h-4zM64 20h4v4h-4zM4 24h76v4h-76zM16 28h4v4h-4zM64 28h4v4h-4zM16 32h4v4h-4zM64 32h4v4h-4z"/><path fill="#f2c14e" d="M36 0h12v4h-12zM36 4h4v4h-4zM44 4h4v4h-4zM36 8h4v4h-4zM44 8h4v4h-4zM36 12h12v4h-12z"/><path fill="#fff1c2" d="M40 4h4v4h-4z"/><path fill="#2a1405" d="M40 8h4v4h-4z"/></g><g id="chest-lid" style="transform-origin:42px 28px"><path fill="#2a1405" d="M12 0h60v4h-60zM8 4h4v4h-4zM72 4h4v4h-4zM4 8h4v4h-4zM76 8h4v4h-4zM4 12h4v4h-4zM76 12h4v4h-4zM0 16h4v4h-4zM80 16h4v4h-4zM0 20h4v4h-4zM80 20h4v4h-4zM0 24h4v4h-4zM80 24h4v4h-4z"/><path fill="#a0522d" d="M12 4h60v4h-60zM8 8h8v4h-8zM20 8h44v4h-44zM68 8h8v4h-8zM4 16h12v4h-12zM20 16h44v4h-44zM68 16h12v4h-12z"/><path fill="#c4703f" d="M8 12h8v4h-8zM20 12h44v4h-44zM68 12h8v4h-8z"/><path fill="#6e3514" d="M4 20h12v4h-12zM20 20h44v4h-44zM68 20h12v4h-12z"/><path fill="#f2c14e" d="M16 8h4v4h-4zM64 8h4v4h-4zM16 12h4v4h-4zM64 12h4v4h-4zM16 16h4v4h-4zM64 16h4v4h-4zM16 20h4v4h-4zM64 20h4v4h-4zM4 24h76v4h-76z"/></g></svg>
-          <div class="chest-click-label">CLICK!</div>
+          <div class="chest-click-label">&#9658; CLICK TO OPEN</div>
         </div>
 
         <div class="dlg" style="width:240px">
@@ -2741,23 +2743,27 @@ body{timeline-scope:--dive}
     </div>
 
     <!-- quick skill tag cloud -->
-    <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:640px">
-      <span class="skp" style="animation-delay:0ms;cursor:pointer" onclick="openChest()">PIM</span>
-      <span class="skp" style="animation-delay:0ms;cursor:pointer" onclick="openChest()">DAM</span>
-      <span class="skp" style="animation-delay:0ms;cursor:pointer" onclick="openChest()">SQL</span>
-      <span class="skp" style="animation-delay:40ms;cursor:pointer" onclick="openChest()">EDI</span>
-      <span class="skp" style="animation-delay:80ms;cursor:pointer" onclick="openChest()">WMS</span>
-      <span class="skp" style="animation-delay:120ms;cursor:pointer" onclick="openChest()">Power BI</span>
-      <span class="skp" style="animation-delay:160ms;cursor:pointer" onclick="openChest()">HTML5</span>
-      <span class="skp" style="animation-delay:200ms;cursor:pointer" onclick="openChest()">CSS3</span>
-      <span class="skp" style="animation-delay:240ms;cursor:pointer" onclick="openChest()">JavaScript</span>
-      <span class="skp" style="animation-delay:280ms;cursor:pointer" onclick="openChest()">Jira</span>
-      <span class="skp" style="animation-delay:320ms;cursor:pointer" onclick="openChest()">Git/GitHub</span>
-      <span class="skp" style="animation-delay:360ms;cursor:pointer" onclick="openChest()">SAP BPM</span>
-      <span class="skp" style="animation-delay:400ms;cursor:pointer" onclick="openChest()">RFID</span>
-      <span class="skp" style="animation-delay:440ms;cursor:pointer" onclick="openChest()">Agile</span>
-      <span class="skp" style="animation-delay:480ms;cursor:pointer" onclick="openChest()">UI/UX</span>
-      <span class="skp" style="animation-delay:520ms;cursor:pointer" onclick="openChest()">Salesforce</span>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:680px">
+      <span class="skp" style="animation-delay:0ms;cursor:pointer" onclick="openChest()">Stibo STEP (PIM)</span>
+      <span class="skp" style="animation-delay:30ms;cursor:pointer" onclick="openChest()">DAM</span>
+      <span class="skp" style="animation-delay:60ms;cursor:pointer" onclick="openChest()">Syndigo</span>
+      <span class="skp" style="animation-delay:90ms;cursor:pointer" onclick="openChest()">Salesforce</span>
+      <span class="skp" style="animation-delay:120ms;cursor:pointer" onclick="openChest()">Metadata &amp; Taxonomy</span>
+      <span class="skp" style="animation-delay:150ms;cursor:pointer" onclick="openChest()">Content Syndication</span>
+      <span class="skp" style="animation-delay:180ms;cursor:pointer" onclick="openChest()">WMS (CloudX)</span>
+      <span class="skp" style="animation-delay:210ms;cursor:pointer" onclick="openChest()">EDI</span>
+      <span class="skp" style="animation-delay:240ms;cursor:pointer" onclick="openChest()">REST APIs</span>
+      <span class="skp" style="animation-delay:270ms;cursor:pointer" onclick="openChest()">SQL</span>
+      <span class="skp" style="animation-delay:300ms;cursor:pointer" onclick="openChest()">CRUD Requirements</span>
+      <span class="skp" style="animation-delay:330ms;cursor:pointer" onclick="openChest()">CRM Systems</span>
+      <span class="skp" style="animation-delay:360ms;cursor:pointer" onclick="openChest()">Gemini / LLMs</span>
+      <span class="skp" style="animation-delay:390ms;cursor:pointer" onclick="openChest()">AI Workflows</span>
+      <span class="skp" style="animation-delay:420ms;cursor:pointer" onclick="openChest()">Power BI</span>
+      <span class="skp" style="animation-delay:450ms;cursor:pointer" onclick="openChest()">Azure DevOps</span>
+      <span class="skp" style="animation-delay:480ms;cursor:pointer" onclick="openChest()">Jira</span>
+      <span class="skp" style="animation-delay:510ms;cursor:pointer" onclick="openChest()">UAT</span>
+      <span class="skp" style="animation-delay:540ms;cursor:pointer" onclick="openChest()">Agile / Scrum</span>
+      <span class="skp" style="animation-delay:570ms;cursor:pointer" onclick="openChest()">Process Mapping</span>
     </div>
 
   </div>
@@ -3625,8 +3631,8 @@ const SKILLS = {
   sk6: ['Stibo STEP (PIM)', 'Syndigo (Syndication)', 'Salesforce', 'Google Gemini', 'LLM Prompting', 'AI Workflow Automation', 'PIM (Product Information)', 'DAM (Digital Assets)', 'Metadata &amp; Taxonomy'.replace('&amp;','&'), 'Content Syndication', 'Content Quality Audits', 'Workflow Design', 'Process Mapping', 'Root Cause Analysis', 'API Troubleshooting', 'Usage Rights Tracking'],
   sk1: ['SQL (Proficient)', 'Python', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Azure (Beginner)'],
   sk2: ['Power BI', 'Tableau', 'Excel (Advanced)', 'EDI Standards', 'Prompt Engineering', 'MySQL'],
-  sk3: ['Jira', 'Confluence', 'Salesforce', 'SAP BPM', 'FTP/SFTP/API', 'ERP Systems', 'Figma', 'Git/GitHub', 'Adobe Suite', 'E-Platform'],
-  sk4: ['Agile/Scrum', 'SDLC', 'UAT Management', 'BRD Writing', 'RFID Integration', 'Stakeholder Mgmt', 'Sprint Planning', 'UI/UX Design', 'Responsive Design', 'Performance Optimization'],
+  sk3: ['Jira', 'Azure DevOps', 'Confluence', 'Salesforce', 'SAP BPM', 'FTP/SFTP/API', 'ERP Systems', 'Figma', 'Git/GitHub', 'Adobe Suite', 'E-Platform'],
+  sk4: ['Agile/Scrum', 'CRUD Requirements', 'Legacy Modernization', 'CRM &amp; AI Ticketing'.replace('&amp;','&'), 'SDLC', 'UAT Management', 'BRD Writing', 'RFID Integration', 'Stakeholder Mgmt', 'Sprint Planning', 'UI/UX Design', 'Responsive Design', 'Performance Optimization'],
   sk5: ['HTML5 / CSS3', 'Vanilla JavaScript', 'SVG Animation', 'GPU-Composited CSS', 'Scroll-Snap UX', 'Responsive Design', 'Git / GitHub', 'Zero-Framework Architecture', 'Web Performance Optimization', 'Accessibility (ARIA/WCAG)'],
 };
 
