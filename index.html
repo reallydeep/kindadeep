@@ -2044,7 +2044,13 @@ html.night #s1 .do-sky{opacity:1}
 @keyframes refl-shimmer{0%,100%{opacity:.8}50%{opacity:.55}}
 @media(max-width:1100px) and (min-width:1025px){.do-reflect img{width:380px}}
 @media(min-width:769px) and (max-width:1024px){.do-reflect img{width:330px}}
-@media(max-width:768px){.do-reflect{right:0;top:calc(100% - var(--hz) + 12px)}.do-reflect img{width:264px}#s1 .do-sky img{width:264px}}
+@media(max-width:768px){
+  .do-reflect{right:0;top:calc(100% - var(--hz) + 8px)}.do-reflect img{width:min(264px,calc(100vw - 132px))}
+  #s1 .do-sky img{width:min(264px,calc(100vw - 132px))}
+  #s1 .do-sky{bottom:calc(var(--hz) - 10px)!important}
+  #s1 .px-boat{bottom:calc(var(--hz) - 12px)!important;left:2%!important}
+  #s6 .contact-dlg{margin-top:14px}
+}
 html.night #s1 .px-sun{display:none}
 html.night #s1 .scroll-arrow{color:#cfe8ff}
 html.night #s1 .do-sea{filter:brightness(.6) saturate(.85)}
@@ -3447,7 +3453,7 @@ html.night #night-sky{display:block}
     </div>
 
     <!-- Contact box -->
-    <div class="dlg" style="max-width:520px;width:100%">
+    <div class="dlg contact-dlg" style="max-width:520px;width:100%">
       <div class="dlg-title">🌊 MAKE CONTACT</div>
       <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:12px">
         <a href="mailto:deeppatell20005@yahoo.com" style="text-decoration:none"><button class="pbtn pbtn-c">📧 EMAIL</button></a>
