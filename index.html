@@ -2150,6 +2150,30 @@ html.night #night-sky{display:block}
   #shob .hobby-chip{padding:6px 9px!important;font-size:8px!important}
   #shob > div[style*="position:absolute"][style*="top:18px"]{padding:42px 0 4px!important}
 }
+/* ══ Details windows: one spacing scale (8 / 12 / 20 / 28) ══ */
+.modal-scroll .dlg{padding:42px 32px 28px!important}
+.modal-scroll .dlg-title + div{margin-top:0!important}
+.modal-scroll .dlg > div > div[style*="font-size:11px"]{font-size:12px!important;line-height:1.6!important;margin-bottom:8px!important}
+.modal-scroll .dlg > div > div[style*="font-size:8px"]{line-height:1.8!important}
+.modal-scroll .dlg > div > div[style*="font-size:8px"]:not(:last-of-type){margin-bottom:20px!important}
+.modal-scroll .dlg > div > div[style*="font-size:8px"] + div[style*="font-size:8px"]{margin-top:-14px}
+.modal-scroll .dlg .do-p{margin-bottom:24px!important;max-width:none}
+.modal-scroll .dlg ul{gap:14px!important}
+.modal-scroll .dlg ul + div{margin-top:24px!important}
+.modal-scroll .dlg > .pbtn{margin-top:28px!important}
+.modal-scroll .dlg > div[style*="border-left:3px"]{margin:24px 0 28px!important}
+.modal-scroll .dlg > div[style*="border-left:3px"] > div:first-child{margin-bottom:8px!important}
+.modal-scroll .dlg > div[style*="border-left:3px"] > div[style*="font-size:7px"]{margin-bottom:14px!important;line-height:1.8}
+@media(max-width:768px){
+  .modal-scroll .dlg{padding:48px 16px 20px!important}
+  .modal-bg{padding-top:40px!important}
+  body:has(.modal-bg.open) #fx-ctrl{visibility:hidden}
+  .modal-scroll .dlg > div[style*="text-align:center"][style*="font-size:7px"]{line-height:1.9;margin-top:0!important}
+  .modal-scroll .dlg-title{white-space:normal;right:14px;line-height:1.5}
+  .modal-scroll .dlg > div > div[style*="font-size:11px"]{font-size:11px!important}
+  .modal-scroll .dlg .do-p{margin-bottom:20px!important}
+  .modal-scroll .dlg > .pbtn{margin-top:24px!important;width:100%}
+}
 @media(prefers-reduced-motion:reduce){
   .sec *,.sec *::before,.sec *::after{animation:none!important;transition:none!important}
 }
