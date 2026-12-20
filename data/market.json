@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T19:34:36Z",
+ "generated_utc": "2026-12-20T22:45:44Z",
  "countries": [
   {
    "code": "US",
@@ -38,7 +38,7 @@
      "symbol": "^nkx",
      "name": "Nikkei 225",
      "price": 60482.35,
-     "change_pct": 1.2,
+     "change_pct": 0.0,
      "currency": "JPY"
     }
    ]
@@ -73,7 +73,7 @@
      "symbol": "^hsi",
      "name": "Hang Seng",
      "price": 22006.64,
-     "change_pct": 0.61,
+     "change_pct": 0.0,
      "currency": "HKD"
     }
    ]
