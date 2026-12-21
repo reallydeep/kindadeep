@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T22:45:44Z",
+ "generated_utc": "2026-12-21T01:35:43Z",
  "countries": [
   {
    "code": "US",
@@ -37,8 +37,8 @@
     {
      "symbol": "^nkx",
      "name": "Nikkei 225",
-     "price": 60482.35,
-     "change_pct": 0.0,
+     "price": 60967.48,
+     "change_pct": 0.8,
      "currency": "JPY"
     }
    ]
@@ -52,7 +52,7 @@
      "symbol": "^nsei",
      "name": "NIFTY 50",
      "price": 25728.55,
-     "change_pct": 0.27,
+     "change_pct": 0.0,
      "currency": "INR"
     }
    ]
@@ -65,15 +65,15 @@
     {
      "symbol": "^shc",
      "name": "Shanghai",
-     "price": 3619.74,
-     "change_pct": 0.1,
+     "price": 3619.72,
+     "change_pct": -0.0,
      "currency": "CNY"
     },
     {
      "symbol": "^hsi",
      "name": "Hang Seng",
-     "price": 22006.64,
-     "change_pct": 0.0,
+     "price": 22037.53,
+     "change_pct": 0.14,
      "currency": "HKD"
     }
    ]
