@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T04:19:36Z",
+ "generated_utc": "2026-12-22T11:49:11Z",
  "countries": [
   {
    "code": "US",
@@ -10,21 +10,21 @@
      "symbol": "^spx",
      "name": "S&P 500",
      "price": 7349.16,
-     "change_pct": 0.66,
+     "change_pct": 0.0,
      "currency": "USD"
     },
     {
      "symbol": "^dji",
      "name": "Dow Jones",
      "price": 49799.83,
-     "change_pct": 0.45,
+     "change_pct": 0.0,
      "currency": "USD"
     },
     {
      "symbol": "^ndq",
      "name": "Nasdaq",
      "price": 25017.28,
-     "change_pct": 0.52,
+     "change_pct": 0.0,
      "currency": "USD"
     }
    ]
@@ -37,8 +37,8 @@
     {
      "symbol": "^nkx",
      "name": "Nikkei 225",
-     "price": 61167.16,
-     "change_pct": -0.44,
+     "price": 61013.6,
+     "change_pct": -0.69,
      "currency": "JPY"
     }
    ]
@@ -51,8 +51,8 @@
     {
      "symbol": "^nsei",
      "name": "NIFTY 50",
-     "price": 25444.25,
-     "change_pct": -0.46,
+     "price": 25465.2,
+     "change_pct": -0.38,
      "currency": "INR"
     }
    ]
@@ -65,15 +65,15 @@
     {
      "symbol": "^shc",
      "name": "Shanghai",
-     "price": 3607.21,
-     "change_pct": -0.47,
+     "price": 3603.06,
+     "change_pct": -0.59,
      "currency": "CNY"
     },
     {
      "symbol": "^hsi",
      "name": "Hang Seng",
-     "price": 22262.57,
-     "change_pct": 0.22,
+     "price": 22230.68,
+     "change_pct": 0.07,
      "currency": "HKD"
     }
    ]
@@ -86,15 +86,15 @@
     {
      "symbol": "^ukx",
      "name": "FTSE 100",
-     "price": 10753.45,
-     "change_pct": 0.64,
+     "price": 10779.27,
+     "change_pct": 0.24,
      "currency": "GBP"
     },
     {
      "symbol": "^ftm",
      "name": "FTSE 250",
-     "price": 24568.18,
-     "change_pct": 0.78,
+     "price": 24574.5,
+     "change_pct": 0.03,
      "currency": "GBP"
     }
    ]
