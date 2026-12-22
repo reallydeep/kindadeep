@@ -1,7 +1,178 @@
 {
- "generated_utc": "2026-12-21T19:35:06Z",
- "count": 47,
+ "generated_utc": "2026-12-22T01:48:35Z",
+ "count": 54,
  "items": [
+  {
+   "id": "32798f8c82795515e9e9354be30f9959",
+   "url": "https://t.me/OSINTWarfare/8925",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n⚡️\n— Russia's Rostec has announced the development of a tethered aerostat system designed to carry communications, surveillance and electronic warfare (EW) equipment.\nThe company says a prototype is already undergoing testing.\nThe system consists of an aerostat and a semi-trailer-mounted ground station that controls its ascent and descent and supplies it with power.\nAccording to Rostec, the aerostat's streamlined design reduces wind loads, allowing it to remain airborne continuously for several days or even weeks.\nThe ground station is compatible with aerostats of various sizes, while the platform can accommodate different types of equipment and be deployed without dedicated infrastructure.",
+   "timestamp": "2026-12-21T23:54:32+00:00",
+   "has_media": true
+  },
+  {
+   "id": "b45948b3885b2fef609f05c79678567f",
+   "url": "https://t.me/MenchOsint/1424",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇱\n🇺🇸\n⚡️\nIsraeli PM Eisenkot is en route to the US to meet Trump.  @MenchOsint",
+   "timestamp": "2026-12-21T23:40:52+00:00",
+   "has_media": true
+  },
+  {
+   "id": "4629c83d56a47a1882f6748d0656931d",
+   "url": "https://t.me/OSINTWarfare/8924",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇮🇷\n🇺🇸\n⚡️\n— The Islamic Republic of Iran Army Ground Forces (NEZAJA) has released footage showing the interception of a U.S. Army MQ-1C Gray Eagle unmanned combat aerial vehicle (UCAV) over the eastern Strait of Hormuz.",
+   "timestamp": "2026-12-21T23:36:52+00:00",
+   "has_media": true
+  },
+  {
+   "id": "6d6c8dbc3da85425e63a1affa5b651c9",
+   "url": "https://t.me/MenchOsint/1423",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🚫\n🇮🇷\n🇮🇶\n⚡️\nJoe Kent, former counterterrorism director in the Trump administration:\nToday’s attack in Iraq marks a significant escalation with Iran and places unnecessary pressure on the Iraqi government at a critical moment.\n@MenchOsint",
+   "timestamp": "2026-12-21T23:36:23+00:00",
+   "has_media": false
+  },
+  {
+   "id": "8c971460b7132d65c8cc5da3e032e55b",
+   "url": "https://t.me/MenchOsint/1422",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇱\n🇺🇸\n⚡️\nIsraeli PM Eisenkot is en route to the US to meet Trump.\n@MenchOsint",
+   "timestamp": "2026-12-21T23:30:14+00:00",
+   "has_media": true
+  },
+  {
+   "id": "f6e44477e946af42d84b53ea6b0636df",
+   "url": "https://t.me/MenchOsint/1420",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🇮🇷\n🚫\n🇺🇸\n🇰🇼\n⚡️\nIRGC Aerospace Force missile response to the U.S. military’s aggression in Jask; the Patriot system at Kuwait’s Ali Al Salem Air Base was targeted.  @MenchOsint",
+   "timestamp": "2026-12-21T23:27:02+00:00",
+   "has_media": false
+  },
+  {
+   "id": "453d47739cee31401c955b3f212c8921",
+   "url": "https://t.me/OSINTWarfare/8923",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇮🇷\n🇰🇼\n⚡️\n— Roughly 30 minutes ago, Iran launched a barrage of missiles and UAVs toward Kuwait.",
+   "timestamp": "2026-12-21T23:13:41+00:00",
+   "has_media": false
+  },
+  {
+   "id": "54ab89a4270805fc166b62f1ef30543c",
+   "url": "https://t.me/MenchOsint/1419",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "This assassination is akin to a deterrent test, intended to gauge Tehran’s threshold of tolerance.  @MenchOsint",
+   "timestamp": "2026-12-21T23:12:18+00:00",
+   "has_media": true
+  },
+  {
+   "id": "5107cb694c85cab25d2fbd4549eece15",
+   "url": "https://t.me/MenchOsint/1417",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🚫\n🇮🇷\n🇮🇶\n🔥\n⚡️\nWashington Post: U.S. forces have carried out a drone strike against Iranian-backed militias in Iraq.\n@MenchOsint",
+   "timestamp": "2026-12-21T22:51:42+00:00",
+   "has_media": false
+  },
+  {
+   "id": "95cec1fbbe5d277565f159926be5f7a9",
+   "url": "https://t.me/MenchOsint/1414",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🇮🇶\n🔥\n⚡️\nthe martyrs of the Islamic Republic of Iran.\n@MenchOsint",
+   "timestamp": "2026-12-21T22:38:52+00:00",
+   "has_media": true
+  },
+  {
+   "id": "e931dfe56685057adb5f42f6cc2bbc54",
+   "url": "https://t.me/MenchOsint/1409",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇶\n🔥\nIraqi sources report: Abu Mojtaba, Mojtaba Za'imi, Yousef Parse, and Mostafa Saraj al-Assiri have been killed.  @MenchOsint",
+   "timestamp": "2026-12-21T22:29:18+00:00",
+   "has_media": false
+  },
+  {
+   "id": "64022bc9db614ac0948363726edfd359",
+   "url": "https://t.me/MenchOsint/1408",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇶\n🔥\nAnnouncement of the martyrdom of one of the prominent commanders of Kata'ib Hezbollah.  @MenchOsint",
+   "timestamp": "2026-12-21T22:25:29+00:00",
+   "has_media": false
+  },
+  {
+   "id": "aa6d6424558d80f300ee9f9e598d590a",
+   "url": "https://t.me/warmonitors/47113",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡️\nMissiles over Kuwait\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-21T22:24:11+00:00",
+   "has_media": true
+  },
+  {
+   "id": "1e4e8bfa4326e1cb436cdd9b88302e5d",
+   "url": "https://t.me/warmonitors/47112",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nKuwaiti Army: Our air defenses intercepted missile attacks and hostile drones early Tuesday morning.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-21T22:24:10+00:00",
+   "has_media": false
+  },
+  {
+   "id": "0bcdb4bd2d377e691cf57ade2453a72a",
+   "url": "https://t.me/MenchOsint/1407",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇶\n🔥\nAnnouncement of the martyrdom of one of the prominent commanders of Kata'ib Hezbollah.\n@MenchOsint",
+   "timestamp": "2026-12-21T22:21:00+00:00",
+   "has_media": false
+  },
+  {
+   "id": "3b034f50e9badd2bb9c7d2819a564e2a",
+   "url": "https://t.me/OSINTWarfare/8922",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇮🇷\n🇰🇼\n⚡️\n— Roughly 30 minutes ago, Iran launched a barrage of missiles and UAVs toward Kuwait.",
+   "timestamp": "2026-12-21T22:18:07+00:00",
+   "has_media": true
+  },
+  {
+   "id": "12d813f7aea1f77bdd0314b16b6a32cc",
+   "url": "https://t.me/MenchOsint/1406",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🚫\n🇺🇸\n🇰🇼\n⚡️\nExplosions in Koweït.  @MenchOsint",
+   "timestamp": "2026-12-21T22:17:56+00:00",
+   "has_media": false
+  },
+  {
+   "id": "4127795461a7448e01e609adc8fcc5aa",
+   "url": "https://t.me/warmonitors/47110",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nBUFFALO, N.Y. (AP) — Man who killed 10 Black people at New York grocery is convicted of hate crimes and could be sentenced to death.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-21T20:59:06+00:00",
+   "has_media": false
+  },
+  {
+   "id": "902bfa5093425cee42e86948fdf16bc2",
+   "url": "https://t.me/OSINTWarfare/8921",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "⚡️\n🇺🇸\n🇮🇱\nSome very talented anons have organized all of the Epstein Files onto one publicly searchable website.\nAccording to the researchers, this website includes:\n- 1,416,711 documents (2.9 million pages)\n- 945,614 emails in a Gmail-style inbox (Jmail)\n- 32,615 photos\n- 3,462 videos\n- 230 audio recordings\n- 4,315 flights from the flight logs\n- A node map of 381,777 names\n- A searchable index, with every result linked to the government's original file.\n- Geolocation map\n- Full timeline view\n- The Network Web tool\n- Public API, no sign up or login needed\n- Iris, an AI trained to help researchers\nThe Epstein Network website can be accessed here:\nhttps://epsteinnetwork.org/\nThis latest release comes from the same group who created the Archive Genocide website which continues to be a valuable resource for aggregating and organizing evidence of Israeli war crimes. This Epstein files website is currently being suppressed on social media, especially X, so share these links around!\n@MedmanNews",
+   "timestamp": "2026-12-21T20:50:59+00:00",
+   "has_media": false
+  },
   {
    "id": "f91a6b310a99022bdf876d00ada324e4",
    "url": "https://t.me/OSINTWarfare/8920",
@@ -10,42 +181,6 @@
    "text": "🇺🇸\n🇮🇶\n⚡️\n— BREAKING : U.S. forces carried out a targeted drone strike on a vehicle along Iraq's Baghdad–Basra highway near Al-Batha (Dhi Qar province) earlier today, killing four people, according to a senior U.S. official cited by Axios.",
    "timestamp": "2026-12-21T18:52:14+00:00",
    "has_media": true
-  },
-  {
-   "id": "ddc65c7665d980c050736d8f808d36a4",
-   "url": "https://t.me/MenchOsint/1394",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🔴\n🇮🇶\n⚡️\nOfficial Iraqi media confirm the strike killed PMF commander Abu Saleh al-Halfi, his Iraqi bodyguard and 2 Iranian nationals traveling with him.  @MenchOsint",
-   "timestamp": "2026-12-21T18:43:06+00:00",
-   "has_media": false
-  },
-  {
-   "id": "d161e1cc360e233bdfb28cd5eac6ab9f",
-   "url": "https://t.me/MenchOsint/1393",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🔴\n🇮🇶\n⚡️\nOfficial Iraqi media confirm the strike killed PMF commander Abu Saleh al-Halfi, his Iraqi bodyguard and 2 Iranian nationals traveling with him.  @MenchOsint",
-   "timestamp": "2026-12-21T18:40:15+00:00",
-   "has_media": false
-  },
-  {
-   "id": "2097a296f4ddeeb64137bfb1f3b89bed",
-   "url": "https://t.me/MenchOsint/1391",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🔴\n🇮🇶\n⚡️\nOfficial Iraqi media confirm the strike killed PMF commander Abu Saleh al-Halfi, his Iraqi bodyguard and 2 Iranian nationals traveling with him.  @MenchOsint",
-   "timestamp": "2026-12-21T18:39:20+00:00",
-   "has_media": true
-  },
-  {
-   "id": "bc7568e2dca7878a8c330a2a22abe90b",
-   "url": "https://t.me/MenchOsint/1389",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🔴\n🇮🇶\n⚡️\nOfficial Iraqi media confirm the strike killed PMF commander Abu Saleh al-Halfi, his Iraqi bodyguard and 2 Iranian nationals traveling with him.\n@MenchOsint",
-   "timestamp": "2026-12-21T18:29:49+00:00",
-   "has_media": false
   },
   {
    "id": "136f4e91754a505980dc78f80507d580",
@@ -81,51 +216,6 @@
    "channel": "OSINTWarfare",
    "text": "🇺🇦\n🇷🇺\n⚡️\n— Fire Point has released footage showing preparations for potential strikes against the Crimean Bridge. The company says it independently financed the entire project, which cost €35 million.\nAccording to the company, the work began with obtaining the bridge's original engineering documentation, including technical specifications, drawings and structural calculations. Full-scale replicas of 10 key bridge components were then built using similar materials for testing.\nThe footage also shows, for the first time, an upgraded FP-1 drone equipped with a specialized warhead designed to penetrate and damage structural materials.\nOne of the test sites features a replica bridge arch used to evaluate the new warhead. The footage shows the arch collapsing after repeated drone strikes.",
    "timestamp": "2026-12-21T15:51:49+00:00",
-   "has_media": true
-  },
-  {
-   "id": "99d8e139b645dba56d702b8b863997d9",
-   "url": "https://t.me/MenchOsint/1385",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇦🇪\n🇮🇷\n⚡️\nUAE government jet (A6-RJA) landed in Tehran this morning. (Jizya flight?)\n@MenchOsint",
-   "timestamp": "2026-12-21T13:29:41+00:00",
-   "has_media": true
-  },
-  {
-   "id": "5a4848a9b0f0663a8b44928ecb807899",
-   "url": "https://t.me/MenchOsint/1380",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n|\nCONFIRMED\n: The martyr of the blue Nissan van explosion in Malard, is scientist Reza Shahrabi Farahani\nMedia outlets had mistaken him for Hossein Shahrabi Farahani, an aerospace engineer, director of the Omid satellite projects.\nMartyr Reza Shahrabi Farahani was the CEO of Peyman Pajouh Sina Chemical Industries Company, a researcher specializing in applied chemistry and chemical engineering, with a particular focus on halogenation, acyl halides, catalysts and composite materials.\nHe was not a scientist tied to Iran’s missile or aerospace program.\n@FotrosResistancee",
-   "timestamp": "2026-12-21T13:29:24+00:00",
-   "has_media": true
-  },
-  {
-   "id": "4a028320f099d992181b6aa6d0a35efe",
-   "url": "https://t.me/MenchOsint/1379",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🇮🇷\n🚫\n🇺🇸\n⚡️\nThe Iranian military: An MQM-170-type drone has been shot down west of the Strait of Hormuz.\n@MenchOsint",
-   "timestamp": "2026-12-21T13:28:00+00:00",
-   "has_media": false
-  },
-  {
-   "id": "b1164ffa4a879945cc09c75754c5d957",
-   "url": "https://t.me/MenchOsint/1378",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🇮🇷\n🚫\n🇺🇸\n⚡️\nIRGC Spokesperson: We Will Soon Break the Enemies' Naval Blockade / Iran Has Called U.S. Power into Question in the Recent Conflict\n🔹\nU.S. aircraft carriers are positioned 700 to 3,000 kilometers away from Iran’s maritime borders; the enemies should know that we will soon break this naval blockade.\n🔹\nIt is possible that the U.S. might stage a \"show\" attack to manufacture a sense of achievement; however, they should be aware that any aggression against the territory of the Islamic Republic of Iran will be met with a crushing response.\n🔹\nOver the past week, 500 missiles have been fired, yet we have no concerns regarding the depletion of our missile stockpiles.\n🔹\nAny nation hosting a U.S. base that takes action against us will, without a doubt, face a harsh response from us.\n🔹\nThe Islamic Republic of Iran has been under sanctions for 47 years, yet today, it stands victorious.\n﻿\n@MenchOsint",
-   "timestamp": "2026-12-21T13:27:26+00:00",
-   "has_media": true
-  },
-  {
-   "id": "8d20d58538e867042f855a15c5a5647d",
-   "url": "https://t.me/MenchOsint/1373",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇱\n🇺🇸\n🇩🇪\n-\nThe Israeli MoD has announced receiving 3,700 tons of Military equipment via 2 cargo ships to Ashdod and Haifa days ago.\nThe shipment includes a \"SH-60F (Sikorsky)\" Helicopter, logistic trucks, \"D9\" Bulldozers, modular armor, and munitions.\nThe MoD adds that since October 7, 2023, Israel has received 340,000+ tons of military equipment delivered via 1,218 cargo planes and 201 ships.\n@GeoPWatch",
-   "timestamp": "2026-12-21T09:50:37+00:00",
    "has_media": true
   },
   {
@@ -190,33 +280,6 @@
    "text": "⚡️\nIsraeli police pushes 8 year old protester\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-20T10:07:47+00:00",
    "has_media": true
-  },
-  {
-   "id": "83a861da90b78fcd68fe579e739f90f6",
-   "url": "https://t.me/warmonitors/47093",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nRubio: The Strait of Hormuz has recovered by 80%, and the only oil that does not pass through it is Iranian oil.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-20T02:32:29+00:00",
-   "has_media": false
-  },
-  {
-   "id": "891d989122d886c93fc7dac2e3ee3195",
-   "url": "https://t.me/warmonitors/47091",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡️\nRight wing protest in Israel\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-19T22:22:20+00:00",
-   "has_media": true
-  },
-  {
-   "id": "6b97d3781cf224c5889bd015d58effeb",
-   "url": "https://t.me/warmonitors/47090",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nSaudi: Air defenses intercepted and destroyed a cruise missile launched by the terrorist Houthi militia towards the Riyadh region.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-19T19:47:14+00:00",
-   "has_media": false
   },
   {
    "id": "14b073ff9c89bc4988f5f29bfa1ce1dd",
