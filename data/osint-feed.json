@@ -1,7 +1,43 @@
 {
- "generated_utc": "2026-12-23T20:13:22Z",
- "count": 58,
+ "generated_utc": "2026-12-24T00:22:09Z",
+ "count": 59,
  "items": [
+  {
+   "id": "d5a1c968db4503335e5b1d7a3cc9deb8",
+   "url": "https://t.me/OSINTWarfare/8979",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n🇺🇦\n⚡️\n— A Russian ballistic missile struck the Podilskyi Bridge in Kyiv while it was open to traffic, with several vehicles on the bridge at the time of the impact.",
+   "timestamp": "2026-12-23T22:32:35+00:00",
+   "has_media": true
+  },
+  {
+   "id": "623e21363c77597134f58acad10820b9",
+   "url": "https://t.me/warmonitors/47135",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nTrump to Israel's Channel 12: Eisenkot is identical to Netanyahu on everything related to Iran\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-23T21:30:23+00:00",
+   "has_media": false
+  },
+  {
+   "id": "2f6b9c1d5cf4550d1a1f2705100dd98d",
+   "url": "https://t.me/OSINTWarfare/8977",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇮🇷\n⚡️\n— CCTV footage shows an Iranian cruise missile narrowly missing the Comoros-flagged oil tanker Al-Sheeba (IMO 9164524) while it was anchored off Umm Qasr, Iraq, in the northern Persian Gulf.",
+   "timestamp": "2026-12-23T21:02:40+00:00",
+   "has_media": false
+  },
+  {
+   "id": "48b867eafd8372c8ae2681560437baa3",
+   "url": "https://t.me/OSINTWarfare/8976",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n🇺🇦\n⚡️\n— Fire Point co-owner Denys Shtilerman stated that Russian strikes hit both the company’s primary production sites for the FP-9 ballistic missile and the reserve facilities it had set up specifically to maintain production continuity. As a result, the company was forced to rebuild four factories from scratch and move production underground.",
+   "timestamp": "2026-12-23T20:12:53+00:00",
+   "has_media": true
+  },
   {
    "id": "76a09ff96767f257d3f230c197091848",
    "url": "https://t.me/MenchOsint/1502",
@@ -136,15 +172,6 @@
    "text": "🇸🇦\n🚫\n🇾🇪\n🇾🇪\n⚡️\nSaba Agency: Casualties (deaths and injuries) reported following Saudi airstrikes on civilian homes in the Al-Harba area, in the Sahar district, west of the city of Saada.\n@MenchOsint",
    "timestamp": "2026-12-23T14:55:54+00:00",
    "has_media": false
-  },
-  {
-   "id": "1d6f52abafe5536fc221da6975faf422",
-   "url": "https://t.me/MenchOsint/1482",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇱\n🇺🇸\n⚡️\nIsraeli Prime Minister Eisenkot, aboard the *Wing of Zion* aircraft: \"Trump is Israel's best friend. We will discuss our shared interests later this week.\"  @MenchOsint",
-   "timestamp": "2026-12-23T14:20:37+00:00",
-   "has_media": true
   },
   {
    "id": "be54f60f6211d66bb8d1363f9af24465",
@@ -282,15 +309,6 @@
    "has_media": false
   },
   {
-   "id": "8f11395b61a8bb075742d435f57ae39d",
-   "url": "https://t.me/OSINTWarfare/8951",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇷🇺\n🇺🇦\n⚡️\n— Russia launched a large-scale, coordinated missile and drone attack across Ukraine, primarily targeting the capital, Kyiv, just hours before a proposed temporary Christmas ceasefire was set to take effect.\nRussian forces fired at least 25 ballistic missiles alongside Zircon hypersonic and Kh-22/32 cruise missiles at Kyiv. The strikes hit critical energy and municipal infrastructure, including wastewater treatment facilities, combined heat and power (CHP) plants, and the Kyiv Hydroelectric Power Plant.\nKyiv Mayor Vitali Klitschko confirmed that the damage to critical infrastructure triggered widespread power, water, and heating outages across the capital, particularly on the eastern bank of the Dnipro River. Falling missile debris also struck residential buildings and a school, resulting in civilian casualties.\nMeanwhile, in southern Ukraine, at least two Oniks-M supersonic cruise missiles struck the strategic Black Sea port of Chornomorsk in the Odesa region. Additional strikes and casualties were also recorded in the Zaporizhzhia and Dnipropetrovsk regions.",
-   "timestamp": "2026-12-23T00:10:08+00:00",
-   "has_media": true
-  },
-  {
    "id": "e9b3aebb0258e6e85cf5f73d4caca242",
    "url": "https://t.me/warmonitors/47117",
    "source": "telegram",
@@ -306,15 +324,6 @@
    "channel": "WarMonitors",
    "text": "⚡️\nTrump holds hands with Israel's new Prime Minister Eisenkot at Mar-a-Lago: \"Looks like a nice man to me.\"\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-22T23:49:27+00:00",
-   "has_media": true
-  },
-  {
-   "id": "e97987671141fd624bc85a1d5836f202",
-   "url": "https://t.me/warmonitors/47115",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡️\nHouthi attack on oil tanker reported\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-22T08:14:32+00:00",
    "has_media": true
   },
   {
