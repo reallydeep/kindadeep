@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T21:29:22Z",
+ "generated_utc": "2026-12-25T01:38:43Z",
  "countries": [
   {
    "code": "US",
@@ -37,8 +37,8 @@
     {
      "symbol": "^nkx",
      "name": "Nikkei 225",
-     "price": 60615.39,
-     "change_pct": 0.0,
+     "price": 60498.67,
+     "change_pct": -0.19,
      "currency": "JPY"
     }
    ]
@@ -65,8 +65,8 @@
     {
      "symbol": "^shc",
      "name": "Shanghai",
-     "price": 3583.72,
-     "change_pct": 0.14,
+     "price": 3583.57,
+     "change_pct": -0.0,
      "currency": "CNY"
     },
     {
