@@ -1,7 +1,79 @@
 {
- "generated_utc": "2026-12-26T19:26:09Z",
- "count": 60,
+ "generated_utc": "2026-12-26T22:54:15Z",
+ "count": 58,
  "items": [
+  {
+   "id": "d3f09c64080deaeacc631a41adb9a876",
+   "url": "https://t.me/warmonitors/47161",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nIsraeli sources: Washington was informed of the strike on Lebanon in advance.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-26T22:08:11+00:00",
+   "has_media": false
+  },
+  {
+   "id": "4f6d4c226ec61752889132691a360d60",
+   "url": "https://t.me/MenchOsint/1589",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇱\n🇱🇧\n| Initial reports of at least 3 martyrs in the ‘israeli’ strike in Dawhet el-Hoss area, outside Beirut.\nIsrael has received greenlight from the US.\n@FotrosResistancee",
+   "timestamp": "2026-12-26T21:04:25+00:00",
+   "has_media": true
+  },
+  {
+   "id": "8efd8b40bdd5bac64cf382cca8f9bd40",
+   "url": "https://t.me/OSINTWarfare/9075",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇹🇷\n⚡️\n— Baykar’s Bayraktar Akıncı UCAV successfully conducted its first live-fire test with the Şahin-SOM-B1 cruise missile on 25 December 2026, scoring a direct hit on the designated target.\nThe Akıncı (prototype PT-5) took off from the Çorlu Flight Training and Test Center in Tekirdağ, flew to the Karapınar Firing Test Range in Konya, launched the missile, and safely returned to Çorlu.\nUnlike the SOM-A, the SOM-B1 features an imaging infrared (IIR) seeker and a two-way data link, allowing it to receive in-flight updates and be retargeted after launch.\nThe missile's guidance system combines an inertial navigation system (INS), anti-jamming GPS and terrain-referenced navigation (TRN), with an IIR seeker providing automatic target acquisition and recognition (ATA) during the terminal phase. Its network-enabled data link also allows for in-flight updates and retargeting.\nThe SOM has a range of approximately 250 km and carries a 230 kg warhead. The SOM-B2 variant is equipped with a tandem penetrator warhead designed to engage hardened targets.\nThe missile initially used a French-made Microturbo TRI-40 engine, but newer versions are being equipped with Turkey’s domestically developed KTJ-3200 turbojet engine.",
+   "timestamp": "2026-12-26T20:56:10+00:00",
+   "has_media": false
+  },
+  {
+   "id": "ba9b423c5dba4e2f28067938e55e7fd1",
+   "url": "https://t.me/warmonitors/47159",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡️\nIsraeli assassination of a Hezbollah official near Beirut\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-26T20:48:08+00:00",
+   "has_media": true
+  },
+  {
+   "id": "2906e671ee8514cb876e0ca18bf0e7c8",
+   "url": "https://t.me/warmonitors/47158",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡️\nIsraeli sources say that the Hezbollah Chief of Staff was the target of the targeted Israeli attack near Beirut. He is Bilal Abu Issa. He replaced the previous Chief of Staff, Haitham Ali Tabatabai, who was killed in an Israeli attack in the Dahieh district of Beirut in November 2025.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-26T20:43:08+00:00",
+   "has_media": false
+  },
+  {
+   "id": "1e324de2a8549f817bbe4bedd25199ce",
+   "url": "https://t.me/OSINTWarfare/9074",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇵🇱\n🇷🇺\nCCTV footage shows the moment a suspected Russian Geran-5 K5-K jet-powered drone crashed in the Lublin Voivodeship, Poland.",
+   "timestamp": "2026-12-26T20:26:29+00:00",
+   "has_media": true
+  },
+  {
+   "id": "3610e6ba0e513c886167f59d8a364af6",
+   "url": "https://t.me/OSINTWarfare/9069",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇱🇧\n🇮🇱\n🇱🇧\n⚡️\n— The Israel Defense Forces (IDF) carried out an airstrike on a building in Dohat el-Hoss, south of Beirut in the Mount Lebanon Governorate, late on December 26.\nThe IDF stated the strike targeted a senior commander in Hezbollah's military wing to remove an immediate threat. Loud explosions were reported across Dohat el-Hoss and neighboring Aramoun.",
+   "timestamp": "2026-12-26T19:39:12+00:00",
+   "has_media": true
+  },
+  {
+   "id": "1583cf8e26813d09c80af8ff1136b368",
+   "url": "https://t.me/MenchOsint/1588",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇱\n🚫\n🇱🇧\n⚡️\nThe Israeli army carried out an attack near Beirut.\n@MenchOsint",
+   "timestamp": "2026-12-26T19:29:01+00:00",
+   "has_media": true
+  },
   {
    "id": "ebb851ab4a754fe794a05e33e1e20fa2",
    "url": "https://t.me/OSINTWarfare/9068",
@@ -9,7 +81,7 @@
    "channel": "OSINTWarfare",
    "text": "🇵🇱\n🇷🇺\n🇺🇦\n⚡️\n— Poland’s Armed Forces Operational Command (DORSZ) confirmed that a Russian unmanned aerial vehicle violated Polish airspace at 19:24 local time on December 26.\nPreliminary military findings indicate the drone was likely diverted into Polish territory by Ukrainian electronic warfare. A Ground Search and Rescue Team from Poland's Territorial Defence Forces (WOT) has been deployed to a suspected impact site approximately 12 km from Hrubieszów, following emergency air-attack SMS alerts across 11 counties in the Lublin Voivodeship.",
    "timestamp": "2026-12-26T19:24:55+00:00",
-   "has_media": false
+   "has_media": true
   },
   {
    "id": "7d12a0dc8073a29b8b1524ab3d82b09e",
@@ -111,15 +183,6 @@
    "has_media": true
   },
   {
-   "id": "5bd5a1763b0ba1a7cda9cc4cfcbd837c",
-   "url": "https://t.me/OSINTWarfare/9054",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇾🇪\n🇸🇦\n🇾🇪\n⚡️\nTwo women were killed and 24 injured in Saudi Arabia's Riyadh region on Saturday after falling shrapnel from an intercepted Houthi cruise missile struck civilian areas, according to Saudi Civil Defence.\nHouthi military spokesperson Yahya Saree separately claimed three retaliatory strikes targeting Riyadh Power Plants No. 5 and 8 and a radar system in Khamis Mushait.",
-   "timestamp": "2026-12-26T15:17:23+00:00",
-   "has_media": true
-  },
-  {
    "id": "50659fcaf42b23b0c2dca1b5ecdd7fd1",
    "url": "https://t.me/MenchOsint/1582",
    "source": "telegram",
@@ -174,15 +237,6 @@
    "has_media": false
   },
   {
-   "id": "e8b712e3483938db35838625c05462ee",
-   "url": "https://t.me/MenchOsint/1570",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇹🇷\n🇵🇰\n🇪🇹\n🚫\n🇸🇩\n⚡️\nFootage of the wreckage of a Turkish-Pakistani  YIHA-III loitering munition found east of Dinder in Sudan’s Sennar State , near the Ethiopian border.\nThe drone was reportedly shot down by the SAF-allied Sudan Shield Forces after being launched from Ethiopia .\nBY\n@AfriMEOSINT\nin x\n@MenchOsint",
-   "timestamp": "2026-12-26T13:37:17+00:00",
-   "has_media": true
-  },
-  {
    "id": "fae5da623fd52434a7772032b9ff2210",
    "url": "https://t.me/warmonitors/47153",
    "source": "telegram",
@@ -190,51 +244,6 @@
    "text": "⚡\nTwo Palestinians were killed in an Israeli airstrike targeting the al-Safatawi neighborhood north of Gaza City.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-26T12:22:48+00:00",
    "has_media": false
-  },
-  {
-   "id": "0d86a7974e7ce8a240967d0aeb970527",
-   "url": "https://t.me/OSINTWarfare/9053",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇷\n⚡️\n— Footage shows the Bermuda-flagged LNG carrier GasLog Greece (IMO 9687019) on fire after being struck by an Iranian projectile on December 22, approximately 7 nautical miles southeast of Khor Fakkan, within the wider Fujairah Anchorage area. The vessel was engaged in ship-to-ship (STS) operations at the time of the incident.",
-   "timestamp": "2026-12-26T01:56:42+00:00",
-   "has_media": true
-  },
-  {
-   "id": "825bf1d9926039abbf140c7585e5660e",
-   "url": "https://t.me/OSINTWarfare/9051",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇷🇺\n🇺🇦\n⚡️\n— UPDATE: Due to initial confusion from monitoring channels, I earlier reported that the Darnytska Thermal Power Plant (TPP / CHP-4) was hit. In fact, the plant was not struck in the recent 3M22 Zircon missile strikes on Kyiv. Instead, the impacts occurred…",
-   "timestamp": "2026-12-26T01:25:25+00:00",
-   "has_media": true
-  },
-  {
-   "id": "78d2376dd9ec9911fa240428e3527202",
-   "url": "https://t.me/OSINTWarfare/9050",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇪🇹\n/\n🇸🇩\n— A drone may have been shot down by the SAF, given that a drone link at a high altitude lost signal abruptly.\n📡\n|\n@sigintt",
-   "timestamp": "2026-12-25T23:50:04+00:00",
-   "has_media": false
-  },
-  {
-   "id": "17eabcea8920b0d0a53e2d70a0eba44d",
-   "url": "https://t.me/OSINTWarfare/9049",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇷🇺\n🇺🇦\n⚡️\n— Four 3M22 Zircon hypersonic cruise missiles were reportedly launched toward Kyiv not long after the first of three scheduled holiday truces ended, striking the Darnytska Thermal Power Plant (TPP). Most of the city's Left Bank is in a total blackout…",
-   "timestamp": "2026-12-25T23:19:59+00:00",
-   "has_media": false
-  },
-  {
-   "id": "cfc23afe54d710f77e0db87efc7ca1af",
-   "url": "https://t.me/OSINTWarfare/9047",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇹\n⚡️\n— Italy has retired its Panavia Tornado ECR fleet after nearly 29 years of service, transferring its suppression of enemy air defences (SEAD/DEAD) mission to F-35A Lightning II fighters.\nOn December 3, the Italian Air Force officially announced the end of Tornado ECR operations. On December 16, the last two aircraft, operated by the 155th Squadron, flew from Ghedi Air Base to Cameri, where they will undergo preparations for decommissioning.\nItaly's Tornado ECRs were developed by converting Tornado IDS airframes and equipping them with specialised systems to detect and locate enemy radar emitters. Their primary armament consisted of AGM-88 HARM anti-radiation missiles, later supplemented by the AGM-88E AARGM.\nThe first Tornado ECRs entered Italian service in 1998 and went on to participate in NATO combat operations in the Balkans and Libya.\nThe SEAD/DEAD mission will now be taken over by F-35A Lightning II. However, until the integration of AGM-88G AARGM-ER missiles is completed, Italian F-35As will have to perform these missions without dedicated anti-radiation weapons.\nThe strike variant, Tornado IDS, will remain in service until 2027, when Italy plans to retire its remaining aircraft of the type.",
-   "timestamp": "2026-12-25T23:13:54+00:00",
-   "has_media": true
   },
   {
    "id": "bf8014eeb6489e8bad88a2d03937f760",
@@ -307,33 +316,6 @@
    "text": "⚡\nIran's Revolutionary Guard: The number of MQ9 drones lost by the United States due to our operations has risen to 61.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-24T18:06:09+00:00",
    "has_media": false
-  },
-  {
-   "id": "e330896843b850cdf1deea7111699aa4",
-   "url": "https://t.me/warmonitors/47141",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nThree people killed in an explosion in the Mezzeh area of ​​Damascus.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-24T15:21:02+00:00",
-   "has_media": false
-  },
-  {
-   "id": "2c2dec65edd9c7385d6131fadde694b7",
-   "url": "https://t.me/warmonitors/47139",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡️\nLebanese PM Nawaf Salam to Hezbollah rioters:\n“Burning Christmas trees, burning olive trees, burning palm trees, this does not liberate an inch of land, nor does it rebuild a school, nor does it rebuild a home.”\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-24T14:36:06+00:00",
-   "has_media": true
-  },
-  {
-   "id": "cb24fdab66448044bbd219497e2d16e6",
-   "url": "https://t.me/warmonitors/47138",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡️\nExplosion in Damascus\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-24T14:36:03+00:00",
-   "has_media": true
   },
   {
    "id": "14b073ff9c89bc4988f5f29bfa1ce1dd",
