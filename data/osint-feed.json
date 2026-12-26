@@ -1,7 +1,61 @@
 {
- "generated_utc": "2026-12-25T22:09:41Z",
- "count": 53,
+ "generated_utc": "2026-12-26T02:16:24Z",
+ "count": 54,
  "items": [
+  {
+   "id": "0d86a7974e7ce8a240967d0aeb970527",
+   "url": "https://t.me/OSINTWarfare/9053",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇮🇷\n⚡️\n— Footage shows the Bermuda-flagged LNG carrier GasLog Greece (IMO 9687019) on fire after being struck by an Iranian projectile on December 22, approximately 7 nautical miles southeast of Khor Fakkan, within the wider Fujairah Anchorage area. The vessel was engaged in ship-to-ship (STS) operations at the time of the incident.",
+   "timestamp": "2026-12-26T01:56:42+00:00",
+   "has_media": true
+  },
+  {
+   "id": "825bf1d9926039abbf140c7585e5660e",
+   "url": "https://t.me/OSINTWarfare/9051",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n🇺🇦\n⚡️\n— UPDATE: Due to initial confusion from monitoring channels, I earlier reported that the Darnytska Thermal Power Plant (TPP / CHP-4) was hit. In fact, the plant was not struck in the recent 3M22 Zircon missile strikes on Kyiv. Instead, the impacts occurred…",
+   "timestamp": "2026-12-26T01:25:25+00:00",
+   "has_media": true
+  },
+  {
+   "id": "78d2376dd9ec9911fa240428e3527202",
+   "url": "https://t.me/OSINTWarfare/9050",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇪🇹\n/\n🇸🇩\n— A drone may have been shot down by the SAF, given that a drone link at a high altitude lost signal abruptly.\n📡\n|\n@sigintt",
+   "timestamp": "2026-12-25T23:50:04+00:00",
+   "has_media": false
+  },
+  {
+   "id": "17eabcea8920b0d0a53e2d70a0eba44d",
+   "url": "https://t.me/OSINTWarfare/9049",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n🇺🇦\n⚡️\n— Four 3M22 Zircon hypersonic cruise missiles were reportedly launched toward Kyiv not long after the first of three scheduled holiday truces ended, striking the Darnytska Thermal Power Plant (TPP). Most of the city's Left Bank is in a total blackout…",
+   "timestamp": "2026-12-25T23:19:59+00:00",
+   "has_media": false
+  },
+  {
+   "id": "cfc23afe54d710f77e0db87efc7ca1af",
+   "url": "https://t.me/OSINTWarfare/9047",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇮🇹\n⚡️\n— Italy has retired its Panavia Tornado ECR fleet after nearly 29 years of service, transferring its suppression of enemy air defences (SEAD/DEAD) mission to F-35A Lightning II fighters.\nOn December 3, the Italian Air Force officially announced the end of Tornado ECR operations. On December 16, the last two aircraft, operated by the 155th Squadron, flew from Ghedi Air Base to Cameri, where they will undergo preparations for decommissioning.\nItaly's Tornado ECRs were developed by converting Tornado IDS airframes and equipping them with specialised systems to detect and locate enemy radar emitters. Their primary armament consisted of AGM-88 HARM anti-radiation missiles, later supplemented by the AGM-88E AARGM.\nThe first Tornado ECRs entered Italian service in 1998 and went on to participate in NATO combat operations in the Balkans and Libya.\nThe SEAD/DEAD mission will now be taken over by F-35A Lightning II. However, until the integration of AGM-88G AARGM-ER missiles is completed, Italian F-35As will have to perform these missions without dedicated anti-radiation weapons.\nThe strike variant, Tornado IDS, will remain in service until 2027, when Italy plans to retire its remaining aircraft of the type.",
+   "timestamp": "2026-12-25T23:13:54+00:00",
+   "has_media": true
+  },
+  {
+   "id": "a95c51bd441110b493274bfb3b84e81b",
+   "url": "https://t.me/OSINTWarfare/9042",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n🇺🇦\n⚡️\n— Four 3M22 Zircon hypersonic cruise missiles were reportedly launched toward Kyiv not long after the first of three scheduled holiday truces ended, striking the Darnytska Thermal Power Plant (TPP). Most of the city's Left Bank is in a total blackout following the missile impacts.",
+   "timestamp": "2026-12-25T22:51:48+00:00",
+   "has_media": true
+  },
   {
    "id": "f18c91dc0e06b77860844a0917308ce0",
    "url": "https://t.me/OSINTWarfare/9040",
@@ -66,15 +120,6 @@
    "has_media": false
   },
   {
-   "id": "af296d13163f2f35f0589800d437bc5e",
-   "url": "https://t.me/OSINTWarfare/9032",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇫🇮\n🇷🇺\n⚡️\n— Finnish President Alexander Stubb said on December 25, 2026, that the unmanned object shot down by the Finnish Air Force on December 23 was “highly likely” a Russian Kh-101 cruise missile carrying explosives, though there is no indication so far that…",
-   "timestamp": "2026-12-25T16:37:12+00:00",
-   "has_media": true
-  },
-  {
    "id": "6537582f1359383392c9cad795860112",
    "url": "https://t.me/MenchOsint/1544",
    "source": "telegram",
@@ -82,42 +127,6 @@
    "text": "🇾🇪\n🇾🇪\n🚫\n🇸🇦\n⚡️\nIt looks like the Yemenis are targeting the port of Jeddah, following this morning Saudi airstrikes targeting the port of Ras Isa.\n@MenchOsint",
    "timestamp": "2026-12-25T15:52:25+00:00",
    "has_media": true
-  },
-  {
-   "id": "f103b42173b94beb2ae3b8a09be25aa7",
-   "url": "https://t.me/OSINTWarfare/9030",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇷\n⚡️\n— Iran's IRGC Navy issued warnings to vessels in the Strait of Hormuz today, threatening to target any ships attempting to breach the blockade.",
-   "timestamp": "2026-12-25T14:51:00+00:00",
-   "has_media": true
-  },
-  {
-   "id": "336afb18d25ac59cf389e71df734b81f",
-   "url": "https://t.me/OSINTWarfare/9024",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇷🇺\n🇺🇦\n⚡️\n— Fragments of a Kh-69 cruise missile shot down on December 23, along with submunitions from its cluster warhead, were found at a cemetery in Kyiv.",
-   "timestamp": "2026-12-25T14:12:33+00:00",
-   "has_media": true
-  },
-  {
-   "id": "c01e032cd923238d0b5c42fa44a18bb2",
-   "url": "https://t.me/OSINTWarfare/9023",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇦\n🇷🇺\n⚡️\n— Lasar’s Group of the National Guard of Ukraine (NGU), alongside supporting units, repelled a large-scale Russian assault in Zaporizhzhia Oblast involving a mechanized column and infantry attempting to break through Ukrainian defensive lines.\nThe assault in the sector held by the 17th Army Corps (17th AC) was reportedly one of the largest Russian attacks along the front line in recent months. Russian forces deployed tanks, armoured fighting vehicles (AFVs) and armoured personnel carriers (APCs) to support the advancing infantry. Some of the vehicles were fitted with anti-drone cages (cope cages) and electronic warfare (EW) systems.\nDuring the engagement, Lasar’s Group reported destroying:\n• 2 tanks;\n• 1 armoured fighting vehicle (AFV);\n• 1 armoured personnel carrier (APC);\n• 1 Groza electronic warfare system;\n• 2 other electronic warfare systems;\n• 3 Russian personnel.\nAdditionally, the following were hit:\n• 7 tanks;\n• 1 electronic warfare system;\n• 4 Russian personnel.",
-   "timestamp": "2026-12-25T14:04:52+00:00",
-   "has_media": false
-  },
-  {
-   "id": "a986251be4a0632eec7e6e668304889e",
-   "url": "https://t.me/OSINTWarfare/9022",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇸🇩\n🇪🇹\n⚡️\n— The Sudanese Armed Forces (SAF) has released additional footage showing airstrikes targeting several vehicles and other equipment belonging to the Rapid Support Forces (RSF) at the Qallabat border crossing along the Sudanese-Ethiopian border.",
-   "timestamp": "2026-12-25T12:59:50+00:00",
-   "has_media": false
   },
   {
    "id": "9a8f87e9c0c7d7cc36b83f060edfdf5b",
