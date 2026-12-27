@@ -1,7 +1,52 @@
 {
- "generated_utc": "2026-12-27T02:02:57Z",
- "count": 61,
+ "generated_utc": "2026-12-27T08:39:45Z",
+ "count": 65,
  "items": [
+  {
+   "id": "9622107b60839eccf2691d41f1b2c06b",
+   "url": "https://t.me/OSINTWarfare/9083",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n🇨🇺\n⚡️\n— The Federal Aviation Administration (FAA) has issued a new military NOTAM for Naval Air Station Key West, keeping the airfield and control tower open until further notice.\nEarlier today, a large number of U.S. Army helicopters, including several MH-60M Black Hawks, were spotted landing at the naval air station in southern Florida.\nThe helicopters belong to the 160th Special Operations Aviation Regiment (Airborne), better known as the Night Stalkers. The unit previously participated in Operation Absolute Resolve against Venezuela and Operation Epic Fury against Iran.",
+   "timestamp": "2026-12-27T03:31:02+00:00",
+   "has_media": true
+  },
+  {
+   "id": "d3bd1670871d29ecc2de71e9eec09e33",
+   "url": "https://t.me/OSINTWarfare/9082",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇲🇩\n🇷🇺\n🇺🇦\nApparently, two Russian Geran-5 jet-powered drones entered Moldovan airspace from Ukraine, possibly due to electronic warfare, before crashing. Nothing has been officially confirmed so far.",
+   "timestamp": "2026-12-27T03:12:48+00:00",
+   "has_media": false
+  },
+  {
+   "id": "39df30eab0676e7b12ac78f16eebd1a3",
+   "url": "https://t.me/warmonitors/47169",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nIsraeli police announce the arrest of 100 pro-Netanyahu protesters following riots in Tel Aviv.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-27T03:03:24+00:00",
+   "has_media": false
+  },
+  {
+   "id": "83af1568250cef8f5ffc6ecf3ef97f1b",
+   "url": "https://t.me/OSINTWarfare/9081",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇦\n🇷🇺\n⚡️\n— Footage shows the launch of a Ukrainian FP-7 tactical ballistic missile targeting JSC Karachevsky Plant Electrodetal in Russia’s Bryansk region.\nThe strike also involved FP-5 Flamingo and Neptune cruise missiles.",
+   "timestamp": "2026-12-27T02:09:45+00:00",
+   "has_media": true
+  },
+  {
+   "id": "5e77fc71bc7c13ce76917fbe472eacea",
+   "url": "https://t.me/warmonitors/47166",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nIsraeli army: We killed a gunman who opened fire on our military position in southern Syria, and our forces are continuing to comb the area.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-27T02:03:21+00:00",
+   "has_media": false
+  },
   {
    "id": "ec83b194fc753c438c9aec71958f2215",
    "url": "https://t.me/warmonitors/47164",
@@ -334,15 +379,6 @@
    "text": "⚡️\nReporter: The NYT found that some Iranian drones had NVIDIA chips in them.\nTrump: Then the chips aren't very good because they're not doing much damage\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-25T10:51:49+00:00",
    "has_media": true
-  },
-  {
-   "id": "260c931ea489297e5c8ee9c2260252c8",
-   "url": "https://t.me/warmonitors/47149",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nIran's Revolutionary Guard: Two oil tankers violating regulations suffered an explosion and fire after colliding with naval mines.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-25T08:36:44+00:00",
-   "has_media": false
   },
   {
    "id": "14b073ff9c89bc4988f5f29bfa1ce1dd",
