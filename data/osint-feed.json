@@ -1,69 +1,267 @@
 {
- "generated_utc": "2026-12-28T11:10:30Z",
- "count": 58,
+ "generated_utc": "2026-12-28T21:30:01Z",
+ "count": 52,
  "items": [
   {
-   "id": "e7cdd26eed449c79918103f29d4404bd",
-   "url": "https://t.me/warmonitors/47195",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nHegseth: The US attack on Cuba targeted attack and naval drones.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-28T11:09:44+00:00",
-   "has_media": false
-  },
-  {
-   "id": "06c558eae29eb569bc00b8cba41b63e5",
-   "url": "https://t.me/warmonitors/47196",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nWhite House: Cuban drones endangered oil and gas refineries on the Gulf Coast\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-28T11:09:44+00:00",
-   "has_media": false
-  },
-  {
-   "id": "c07de1a90838228a4c657258e7b566b8",
-   "url": "https://t.me/MenchOsint/1652",
+   "id": "1d216a190c6da41915122a23fa8c45d4",
+   "url": "https://t.me/MenchOsint/1706",
    "source": "telegram",
    "channel": "MenchOsint",
-   "text": "🇺🇸\n🚫\n🇨🇺\n⚡️\nIt was F-35 fighter jets that carried out the strikes on Cuba today.\n@MenchOsint",
-   "timestamp": "2026-12-28T11:07:51+00:00",
-   "has_media": false
-  },
-  {
-   "id": "9e2fca84285502c345c85faf52bd2bd7",
-   "url": "https://t.me/warmonitors/47193",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nIran's Revolutionary Guard: Explosions on two oil tankers after they struck mines west of the Strait of Hormuz and north of the port of Khasab\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-28T11:04:44+00:00",
-   "has_media": false
-  },
-  {
-   "id": "fbb1e102897663b37eb69687da09cf0b",
-   "url": "https://t.me/MenchOsint/1648",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇺🇸\n🚫\n🇨🇺\n⚡️\nU.S. Air Force activity visible as the U.S. is attacking Cuba.\nAirstrikes were reported in Havana.\n@MenchOsint",
-   "timestamp": "2026-12-28T10:53:27+00:00",
+   "text": "🇨🇺\n🚫\n🇺🇸\n⚡️\nCuba's president deploys himself to the streets of Havana following the U.S. military operation.\n@MenchOsint",
+   "timestamp": "2026-12-28T21:06:50+00:00",
    "has_media": true
   },
   {
-   "id": "e409ccc7af379ee3537bdb820f01d048",
-   "url": "https://t.me/MenchOsint/1645",
+   "id": "1f62a8a47cdc672e6f9d04f5d1698631",
+   "url": "https://t.me/OSINTWarfare/9159",
    "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🇮🇷\n⚡️\nExplosion of two oil tankers involved in illegal activities north of Khuzestan and in the western area of the Strait of Hormuz.\nPress Office of the Navy of the Islamic Revolutionary Guard Corps (IRGC):\n🔹\nToday, December 7th, two oil tankers that were cooperating with the American terrorist army in the transfer and smuggling of oil through ship-to-ship transfer operations (STS) exploded and caught fire. One of these oil tankers exploded in the western area of the Strait of Hormuz. It was 330 meters long and was a supertanker, carrying more than two million barrels of crude oil. The other oil tanker, located north of Khuzestan, exploded and caught fire after being hit by a naval mine.\n@MenchOsint",
-   "timestamp": "2026-12-28T10:29:48+00:00",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n🇲🇱\n❌\n🏳️\n— A Russian Africa Corps Su-24 tactical bomber carried out airstrikes on Talahandak in northern Mali, near the Algerian border, dropping four FAB-series bombs, likely FAB-500s.\nThe aircraft reportedly entered Algerian airspace before returning to Gao.\nLocal sources in northern Mali and several Azawad (Tuareg) accounts reported that the strikes hit a civilian market, causing civilian casualties. However, pro-Malian accounts described the targets as positions held by Azawad Liberation Front (ALF) militants.",
+   "timestamp": "2026-12-28T20:46:03+00:00",
    "has_media": true
   },
   {
-   "id": "9f3c1e3cb2a1a7d3c8444117a466e629",
-   "url": "https://t.me/MenchOsint/1642",
+   "id": "03a0846bb2f3450e3e71bc7efb854e00",
+   "url": "https://t.me/OSINTWarfare/9158",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇷🇺\n⚡️\n— Russian Deputy Prime Minister Denis Manturov stated that production of surface-to-air missiles (SAMs) for air defense systems has increased 2.5-fold.\nHe added that the total value of Russia's state defense procurement order reached 8.2 trillion rubles (approximately $100 billion).",
+   "timestamp": "2026-12-28T20:21:14+00:00",
+   "has_media": true
+  },
+  {
+   "id": "30ceed2940b1dd8fdbdc58fe73035a69",
+   "url": "https://t.me/TerrorAlarm/109",
+   "source": "telegram",
+   "channel": "terroralarm",
+   "text": "Cuba is not Iran. It will be defeated in 36 hours.",
+   "timestamp": "2026-12-28T20:11:37+00:00",
+   "has_media": false
+  },
+  {
+   "id": "ee21667b9abee89a9f19b0b36f7c4776",
+   "url": "https://t.me/MenchOsint/1705",
    "source": "telegram",
    "channel": "MenchOsint",
-   "text": "🇺🇸\n🚫\n🇨🇺\n⚡️\nSeven U.S. military aircraft are conducting support and patrol missions near Cuban airspace.\nSpotted BY\n@Alfaqaar313\n@MenchOsint",
-   "timestamp": "2026-12-28T09:55:38+00:00",
+   "text": "🇺🇸\n🇨🇺\n⚡️\nA War Powers Resolution to bar US military hostilities against Cuba will be brought forward by House Democrats next week, Democratic leader Hakeem Jeffries says - CBS News\n@MenchOsint",
+   "timestamp": "2026-12-28T19:58:39+00:00",
+   "has_media": false
+  },
+  {
+   "id": "205bfd238cf2c7c23191119dd28d8feb",
+   "url": "https://t.me/warmonitors/47215",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nThe President of Finland: I had a telephone conversation with Putin at his initiative, and he acknowledged that a Russian missile entered our airspace due to a technical malfunction.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-28T19:30:06+00:00",
+   "has_media": false
+  },
+  {
+   "id": "bff0582cfde5937c0e0db045a5ee9202",
+   "url": "https://t.me/MenchOsint/1703",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇿🇦\n🇺🇳\n🇺🇸\n🇨🇺\n⚡️\nSouth Africa calls for an emergency UN General Assembly meeting following U.S. military action against Cuba.\n@MenchOsint",
+   "timestamp": "2026-12-28T19:19:52+00:00",
+   "has_media": false
+  },
+  {
+   "id": "afc01ae49895469994dc69cad4650e2d",
+   "url": "https://t.me/warmonitors/47213",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\n#BREAKING\nPutin confirms Russian missile crossed into Finland last week in what he called an ‘unintentional’ incident.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-28T17:20:00+00:00",
+   "has_media": false
+  },
+  {
+   "id": "ac7d75f52d91620038d3284004c85835",
+   "url": "https://t.me/OSINTWarfare/9157",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇦\n🇷🇺\n⚡️\n— The Ukrainian Navy has released footage showing a strike on a Russian Pantsir-S1 air defense system deployed at Cape Khersones in Sevastopol, Crimea.",
+   "timestamp": "2026-12-28T17:08:44+00:00",
    "has_media": true
+  },
+  {
+   "id": "9f2fa82ca56f7af6a042f4753ad08401",
+   "url": "https://t.me/warmonitors/47210",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "Mr “no wars” really seems to have a hard-on for starting wars…\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-28T16:14:59+00:00",
+   "has_media": false
+  },
+  {
+   "id": "2dc1e8c6f47ec781f741f91678b991e1",
+   "url": "https://t.me/MenchOsint/1702",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🚫\n🇨🇺\n⚡️\nAt least seven U.S. military aircraft, including KC-135 aerial refueling tankers, are currently visible on flight tracking over Florida, near the Bahamas and between eastern Cuba and Haiti.  @MenchOsint",
+   "timestamp": "2026-12-28T16:05:00+00:00",
+   "has_media": false
+  },
+  {
+   "id": "2a8893921db02512603b1658061a79a4",
+   "url": "https://t.me/MenchOsint/1701",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🚫\n🇨🇺\n⚡️\nAt least seven U.S. military aircraft, including KC-135 aerial refueling tankers, are currently visible on flight tracking over Florida, near the Bahamas and between eastern Cuba and Haiti.\n@MenchOsint",
+   "timestamp": "2026-12-28T15:55:40+00:00",
+   "has_media": true
+  },
+  {
+   "id": "1f35c6580ff208c540077e49c4a3c2ac",
+   "url": "https://t.me/warmonitors/47208",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nTrump: We eliminated two regimes in Iran, not just one.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-28T15:49:56+00:00",
+   "has_media": false
+  },
+  {
+   "id": "2d8c717d13e04193e8b53ab5eaa09455",
+   "url": "https://t.me/OSINTWarfare/9156",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "A lot of people wear military uniforms = military power",
+   "timestamp": "2026-12-28T15:49:38+00:00",
+   "has_media": true
+  },
+  {
+   "id": "27ee8e944fbcf215ef71f23a2b382728",
+   "url": "https://t.me/MenchOsint/1700",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🚫\n🇨🇺\n⚡️\nTRUMP ON CUBA: THE REST OF THE CONFERENCE  Summary   After describing the torpedoes and drones, Trump calls Cuba's arsenal a direct threat to the U.S. homeland. He justifies the strikes with a strengthened Monroe Doctrine and accuses China, Russia…",
+   "timestamp": "2026-12-28T15:43:41+00:00",
+   "has_media": false
+  },
+  {
+   "id": "60ef03197a8a27977d166f3689121bf8",
+   "url": "https://t.me/MenchOsint/1699",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🚫\n🇨🇺\n⚡️\n\"We were surprised to learn of the existence of torpedoes. They had torpedoes—very sophisticated ones. We will find out where they got them.\"  \"We have seen in Ukraine just how lethal and dangerous drone warfare can be, and it is completely intolerable…",
+   "timestamp": "2026-12-28T15:38:56+00:00",
+   "has_media": false
+  },
+  {
+   "id": "250ed6402369097325277acad4fdd5bd",
+   "url": "https://t.me/MenchOsint/1698",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🚫\n🇨🇺\n⚡️\n\"Cuba was secretly building, developing, and testing an arms program that included aerial drones, threatening missiles, and incredibly sophisticated unmanned underwater attack systems. We were surprised to learn of the existence of torpedoes. They…",
+   "timestamp": "2026-12-28T15:17:08+00:00",
+   "has_media": false
+  },
+  {
+   "id": "42b19d5370c0d5f672e9a66bf8576447",
+   "url": "https://t.me/warmonitors/47207",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nTrump: We are just hanging around in Iran. If they are not smart we will end it very quickly\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-28T15:14:58+00:00",
+   "has_media": false
+  },
+  {
+   "id": "6c6aad5ec60fd128c1b582ea72841cd0",
+   "url": "https://t.me/MenchOsint/1697",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🚫\n🇨🇺\n⚡️\nHis introduction (beginning of the conference, 9:49 AM):  \"We’ve had a very busy evening; thank you for being here. Last night, acting on my orders, the U.S. military and Southern Command carried out precision strikes against the communist regime in…",
+   "timestamp": "2026-12-28T15:14:33+00:00",
+   "has_media": false
+  },
+  {
+   "id": "1a171a052a6f2d82c3f86bf890275ea1",
+   "url": "https://t.me/MenchOsint/1696",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🚫\n🇨🇺\n⚡️\nHis introduction (beginning of the conference, 9:49 AM):\n\"We’ve had a very busy evening; thank you for being here. Last night, acting on my orders, the U.S. military and Southern Command carried out precision strikes against the communist regime in Cuba to eliminate its attack drones—of which there were many—as well as its robust missile program.\"\n@MenchOsint",
+   "timestamp": "2026-12-28T15:12:30+00:00",
+   "has_media": true
+  },
+  {
+   "id": "c2586dd05c271125916d47e55a27db9a",
+   "url": "https://t.me/warmonitors/47206",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nTrump: We will not accept a hostile regime developing deadly drones in our vicinity.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-28T15:09:54+00:00",
+   "has_media": false
+  },
+  {
+   "id": "56105e8f33f2d0e48fe19b5a3f35e458",
+   "url": "https://t.me/MenchOsint/1694",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "For now, Trump is talking about the so-called sophisticated weapons that Cuba supposedly possesses—continuing to use them to pose a threat—and he is also threatening Iran.",
+   "timestamp": "2026-12-28T15:05:03+00:00",
+   "has_media": false
+  },
+  {
+   "id": "59f09bcffbfba6b9b28d013dd0a18b6c",
+   "url": "https://t.me/MenchOsint/1690",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇹\n🤝\n🇨🇺\n⚡️\nItalian PM's office: Rome backs the Cuban people's push for freedom and a genuine democratic transition.\nItaly wants further military action and escalation avoided, warning of greater global instability.\n@MenchOsint",
+   "timestamp": "2026-12-28T14:42:51+00:00",
+   "has_media": false
+  },
+  {
+   "id": "cbecc696d7400a9b17b8d5d206210b2a",
+   "url": "https://t.me/MenchOsint/1689",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇨🇺\n🚫\n🇺🇸\n⚡️\nBREAKING: Cuba’s foreign minister says U.S. diplomats will be ordered out of Havana in response to U.S. airstrike on the island.\n@MenchOsint",
+   "timestamp": "2026-12-28T14:41:43+00:00",
+   "has_media": false
+  },
+  {
+   "id": "bafe5d36f9e4f1e52399edd93628b3b8",
+   "url": "https://t.me/OSINTWarfare/9152",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n🇨🇺\n⚡️\n— Photos show the damage at Havana Naval Shipyard following the U.S. overnight strikes.\nAccording to Cuban President Miguel Díaz-Canel, one person was injured in the attack.",
+   "timestamp": "2026-12-28T14:14:48+00:00",
+   "has_media": true
+  },
+  {
+   "id": "08bfb4daf8e9c4d49c616efe0c7fb4fa",
+   "url": "https://t.me/warmonitors/47203",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nAl-Mayadeen correspondent: A woman was killed by Israeli occupation forces in the Al-Bayouk neighborhood of Khan Younis city, southern Gaza Strip.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-28T13:49:53+00:00",
+   "has_media": false
+  },
+  {
+   "id": "983be0166a26f9e884f0189c1afc5d4e",
+   "url": "https://t.me/warmonitors/47202",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nTrump to Fox News: The strike on Cuba was limited\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-28T13:49:51+00:00",
+   "has_media": false
+  },
+  {
+   "id": "b4b70bca94d223e2c95825cae681bd09",
+   "url": "https://t.me/OSINTWarfare/9145",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "My thoughts on the Cuban paper drone crisis.\nThe American regime has fallen off so badly that it has gone from accusing countries it targets of developing nuclear weapons to justifying military strikes over a handful of commercial drones.\nOf course, Trump, Rubio and Hegseth claimed that the U.S. had carried out “precision strikes” against a naval shipyard in Havana to destroy “offensive weapons” that supposedly threatened American security. In other words, paper drones.\nDumbass Hegseth also said that the U.S. would not tolerate such weapons within reach of its shores or homeland.\nWell, your own citizens have access to drones, Canada has far more advanced capabilities, Mexico has them too, and Brazil is arming itself to the teeth. So where exactly do you draw the line? xD",
+   "timestamp": "2026-12-28T13:21:19+00:00",
+   "has_media": true
+  },
+  {
+   "id": "5d06958b186e704d9567977a56ca9277",
+   "url": "https://t.me/warmonitors/47200",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡\nUS officials: The strike was in response to Cuba's assembly and testing of attack drones.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-28T11:59:46+00:00",
+   "has_media": false
   },
   {
    "id": "9ddbb59fb4a130c67e8170d9c5ba8c2c",
@@ -73,249 +271,6 @@
    "text": "⚡️\n🇺🇸\n🇨🇺\n— President Trump told The New York Times that he never wavered on the decision to strike Cuba, saying in a brief telephone interview that the operation was prompted by what he called a large accumulation of weapons by Havana, according to the New York Times live coverage.\n“No,” Trump replied when asked whether he had hesitated before ordering the attack. “This was going to happen. This was an easy one.” He said Cuba had amassed the targeted weapons over the past few years, and that “we had to take it out,” confirming the operation did not involve ground troops.\nThe strikes on Monday targeted Cuba’s drone and missile programs, with Defense Secretary Pete Hegseth saying F-35 fighter jets hit a military facility and naval shipyard in Havana. Trump warned of a far stronger response if Cuba retaliated.\nAsked about regime change as a possible objective, Trump said: “It’s a very interesting term,” comparing it to Iran, where “I knocked out one regime, and then at another, we knocked down that, then we knocked out half of the current one. At some point, you have to start talking to people, too.” On who could govern Cuba next, he said: “There are some people that we think would do a good job,” but warned the Iraq experience showed the danger of not having people ready to run the country.\nTrump directed the operation from Mar-a-Lago alongside Secretary of State Marco Rubio, who has been the principal architect of the pressure campaign against the island. Cuban President Miguel Díaz-Canel said hours before the strike that Cuba “is not a threat to the U.S. and never will be,” vowing to defend the country’s sovereignty “to the very end.”\n⭐\nFollow\n@MaxOsintIntel",
    "timestamp": "2026-12-28T09:31:44+00:00",
    "has_media": false
-  },
-  {
-   "id": "d4e05a88e084883e8d3285a6cea37cc8",
-   "url": "https://t.me/OSINTWarfare/9141",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇸\n🇨🇺\n⚡️\n— U.S. military  launched precision airstrikes against four warehouses and a naval shipyard in Havana early Monday, targeting what the White House described as an offensive Cuban drone and missile program. Pentagon officials confirmed that F-35 fighter jets fired munitions from outside Cuban airspace around 2:00 a.m. Eastern Time, destroying facilities at the Port of Havana where attack drones were reportedly being assembled and tested.\nPresident Donald Trump called the operation \"completely successful\" and warned Havana against retaliation, though U.S. officials indicated the strikes were limited with no plans for further attacks.",
-   "timestamp": "2026-12-28T08:08:35+00:00",
-   "has_media": true
-  },
-  {
-   "id": "d568ada669d116aec3285ce2a86e042e",
-   "url": "https://t.me/OSINTWarfare/9140",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇸\n🇨🇺\n⚡️\n— Aftermath in Havana, Cuba following U.S. airstrikes.",
-   "timestamp": "2026-12-28T07:43:04+00:00",
-   "has_media": true
-  },
-  {
-   "id": "f7ab1397dbf67b5645c4327682e6266f",
-   "url": "https://t.me/OSINTWarfare/9139",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇸\n🇨🇺\n⚡️\n— U.S. officials tell CBS News that U.S. forces struck four warehouse units in Havana during strikes on Cuba",
-   "timestamp": "2026-12-28T07:35:27+00:00",
-   "has_media": true
-  },
-  {
-   "id": "c727d08ac62b4d5175ad2e9faf271ab6",
-   "url": "https://t.me/OSINTWarfare/9138",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇸\n🇨🇺\n⚡️\n— BREAKING: President Donald Trump announces the U.S. military has launched a \"precision strike\" against a military facility and naval shipyard in the Port of Havana, Cuba, targeting what he describes as an offensive aerial and amphibious drone program.",
-   "timestamp": "2026-12-28T07:27:06+00:00",
-   "has_media": false
-  },
-  {
-   "id": "b499e629622375a4ec2909a2ca662e6b",
-   "url": "https://t.me/OSINTWarfare/9137",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇸\n🇨🇺\n⚡️\n— BREAKING: President Donald Trump announces the U.S. military has launched a \"precision strike\" against a military facility and naval shipyard in the Port of Havana, Cuba, targeting what he describes as an offensive aerial and amphibious drone program.",
-   "timestamp": "2026-12-28T07:21:22+00:00",
-   "has_media": true
-  },
-  {
-   "id": "cd37fd5ec0608aa22949478f4f06f081",
-   "url": "https://t.me/OSINTWarfare/9136",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇸\n🇨🇺\n⚡️\n— BREAKING - US Military strikes on Havana,Cuba",
-   "timestamp": "2026-12-28T07:17:07+00:00",
-   "has_media": false
-  },
-  {
-   "id": "b3a23a463fd548abff6a3cc1be59b543",
-   "url": "https://t.me/OSINTWarfare/9131",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇧🇩\n🇮🇳\n⚡️\n— Ousted Bangladesh Prime Minister Sheikh Hasina arrived in Kolkata on Monday morning, December 28, 2026, and is heading toward the Petrapole–Benapole land port on the India–Bangladesh border in an announced bid to return home on foot. Hasina, 79, who fled to India during the August 2024 student-led uprising that ended her 15-year rule, faces a death sentence in absentia handed down by Bangladesh’s International Crimes Tribunal in November 2025 for crimes against humanity. While West Bengal Police established a green corridor to escort her convoy and hundreds of Awami League supporters from Kolkata to the international frontier, authorities in Dhaka—led by Prime Minister Tarique Rahman—have revoked her travel documents and reiterated that formal extradition remains the only legal avenue for her return.\nTo prevent any unauthorized entry, Bangladeshi authorities have placed the border region under a strict security lockdown and warned of Hasina’s immediate arrest if she crosses into the country. A 12-member delegation from the International Crimes Tribunal briefed police, customs, and immigration officials at Benapole on Sunday regarding tribunal arrest procedures, while the Bangladesh Army, Border Guard Bangladesh (BGB), and police deployed armored vehicles, sandbag bunkers, checkpoints, and drone surveillance across the Jashore frontier. Import-export operations at the Benapole land port have been suspended for two days, and local transit services have been disrupted.\nMeanwhile, the planned crossing has triggered heightened political unrest, an explosion near Benapole, and deadly clashes across Bangladesh. Following mobilization calls from Hasina urging party loyalists to march toward the border, violence in several districts on Sunday left a police detective and two Bangladesh Nationalist Party (BNP) leaders dead and dozens injured. While the activities-banned Awami League alleged on social media that border guards opened fire on its supporters marching in Narail and Jashore, thousands of BNP, Jamaat-e-Islami, and student-led activists have staged demonstrations and checkpoints along the route vowing to block her entry.\nNote: This footages are sourced from a Facebook Live broadcast recorded approximately two hours ago (around 7:12 AM BST on December 28, 2026).",
-   "timestamp": "2026-12-28T03:24:30+00:00",
-   "has_media": true
-  },
-  {
-   "id": "7612c0cb3c31a46877a3b2e573bbfd7f",
-   "url": "https://t.me/OSINTWarfare/9125",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇨🇳\n⚡️\n— China successfully launched six Yaogan-56 remote-sensing satellites (04–09) aboard a Long March-4B carrier rocket from the Jiuquan Satellite Launch Center on December 26, 2026.\nThe satellites were placed into their planned low Earth orbits. According to Chinese state media, they will support scientific experiments, land and resource surveys, crop yield estimation, and disaster prevention and mitigation.\nThe launch expanded China's Yaogan-56 satellite constellation and marked the 690th flight of the Long March rocket family, the 62nd flight of the Long March-4B, and China's 98th orbital launch of 2026.",
-   "timestamp": "2026-12-28T02:46:51+00:00",
-   "has_media": true
-  },
-  {
-   "id": "309e2c2d950e27613d786898064a6042",
-   "url": "https://t.me/warmonitors/47192",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\n#BREAKING\nA Hezbollah MP told AFP: The explosions in the southern suburbs were caused by a chemical reaction at a shoe factory.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-28T01:39:21+00:00",
-   "has_media": false
-  },
-  {
-   "id": "1d295a4815d43c23fe574b5296586703",
-   "url": "https://t.me/OSINTWarfare/9124",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "Israel’s public broadcaster has reiterated for the second time tonight that Israel did not carry out any airstrikes in the Beirut area.  The cause of the explosions remains unclear, and the possibility of a gas-related incident has not been ruled out.",
-   "timestamp": "2026-12-28T01:29:02+00:00",
-   "has_media": true
-  },
-  {
-   "id": "018deb62305e85baaf3fb2303d654608",
-   "url": "https://t.me/OSINTWarfare/9123",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "Israel’s public broadcaster has reiterated for the second time tonight that Israel did not carry out any airstrikes in the Beirut area.\nThe cause of the explosions remains unclear, and the possibility of a gas-related incident has not been ruled out.",
-   "timestamp": "2026-12-28T00:48:55+00:00",
-   "has_media": false
-  },
-  {
-   "id": "67b266c6c93e20c7a31e28036ccc1f03",
-   "url": "https://t.me/warmonitors/47191",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nChannel 12, citing an Israeli military source: We did not carry out strikes on Beirut last night.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-28T00:39:19+00:00",
-   "has_media": false
-  },
-  {
-   "id": "269f0d36a985bb4d96845a16822c4077",
-   "url": "https://t.me/warmonitors/47187",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡️\nFrom the strikes on Dahye, Beirut\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-28T00:24:19+00:00",
-   "has_media": true
-  },
-  {
-   "id": "a9a00a0728eaafcb1d0313313da6c1d6",
-   "url": "https://t.me/warmonitors/47185",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nExplosions in the Madi neighborhood in Beirut's southern suburbs\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-28T00:24:18+00:00",
-   "has_media": false
-  },
-  {
-   "id": "3c0a6c252d733a4db82688600f302695",
-   "url": "https://t.me/warmonitors/47186",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nThree explosions rocked the southern suburbs of Beirut\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-28T00:24:18+00:00",
-   "has_media": false
-  },
-  {
-   "id": "c6c0d7e120cede7293b69ad4fc3c8a00",
-   "url": "https://t.me/warmonitors/47183",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nIsraeli airstrikes on Beirut's southern suburbs\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-28T00:19:17+00:00",
-   "has_media": false
-  },
-  {
-   "id": "f78b081c643bc48a27755f52a6a57644",
-   "url": "https://t.me/warmonitors/47184",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nBarak Ravid: Israeli military official tells me the IDF didn't conduct an air strike in Beirut\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-28T00:19:17+00:00",
-   "has_media": false
-  },
-  {
-   "id": "8febcd081503c9b0570692f09e0a1412",
-   "url": "https://t.me/OSINTWarfare/9122",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "Sounds strange, honestly. Lebanese monitoring channels reported military aircraft activity over Beirut shortly before the incident. It was either Israel or the U.S.",
-   "timestamp": "2026-12-28T00:10:12+00:00",
-   "has_media": false
-  },
-  {
-   "id": "5e913a739cad3028f8c1ac9da5a93994",
-   "url": "https://t.me/MenchOsint/1636",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇱🇧\n🚫\n🇮🇱\n⚡️\nEyewitnesses report hearing sounds of movement in the air, followed by a noise resembling that of a missile, just before hearing the explosions.\n@MenchOsint",
-   "timestamp": "2026-12-28T00:03:09+00:00",
-   "has_media": false
-  },
-  {
-   "id": "365a27a7ff9e191ece6d521610457359",
-   "url": "https://t.me/MenchOsint/1633",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "What has been confirmed is that there were three separate explosions.",
-   "timestamp": "2026-12-27T23:59:28+00:00",
-   "has_media": false
-  },
-  {
-   "id": "b158cb4747ebc14ea6e197b25d757336",
-   "url": "https://t.me/MenchOsint/1632",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇱\n🚫\n🇱🇧\n⚡️\nAccording to Israeli Channel 12, citing a military source: The Israeli army has not carried out any airstrikes on Beirut this evening.\n@MenchOsint",
-   "timestamp": "2026-12-27T23:56:47+00:00",
-   "has_media": false
-  },
-  {
-   "id": "bf160dd7f2724dd6abeb29ab7d67861e",
-   "url": "https://t.me/MenchOsint/1631",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "Sounds strange, honestly. Lebanese monitoring channels reported military aircraft activity over Beirut shortly before the incident. It was either Israel or the U.S.",
-   "timestamp": "2026-12-27T23:55:56+00:00",
-   "has_media": false
-  },
-  {
-   "id": "f4513c2052727a95fe102b352c9f9af6",
-   "url": "https://t.me/OSINTWarfare/9121",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "Sounds strange, honestly. Lebanese monitoring channels reported military aircraft activity over Beirut shortly before the incident. It was either Israel or the U.S.",
-   "timestamp": "2026-12-27T23:54:38+00:00",
-   "has_media": false
-  },
-  {
-   "id": "87baf53ad54650163dea560abffdae67",
-   "url": "https://t.me/OSINTWarfare/9120",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇱\n❌\n🇱🇧\n🇱🇧\n— Israeli sources have denied any Israeli involvement in the reported incidents in Beirut.\n@IntelSlava",
-   "timestamp": "2026-12-27T23:53:00+00:00",
-   "has_media": false
-  },
-  {
-   "id": "63965429c013afa644b4ef8ca9ab7614",
-   "url": "https://t.me/MenchOsint/1628",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇱\n🚫\n🇱🇧\n⚡️\nMoment of strikes.\n@MenchOsint",
-   "timestamp": "2026-12-27T23:49:50+00:00",
-   "has_media": true
-  },
-  {
-   "id": "760612284206337b68814b1beba9bfa4",
-   "url": "https://t.me/OSINTWarfare/9116",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇱\n❌\n🇱🇧\n🇱🇧\n— The Israeli Air Force (IAF) carried out three airstrikes targeting the ground floor of a multi-storey residential building in Beirut’s southern suburbs, Lebanon.",
-   "timestamp": "2026-12-27T23:44:25+00:00",
-   "has_media": true
-  },
-  {
-   "id": "03b8f7dab6411a17faa8b79e994bb2d3",
-   "url": "https://t.me/warmonitors/47180",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡️\nTrump on Cuba:\nCuba has drones and missiles, and they are building more drones and missiles.\nI'm not happy about it.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-27T21:49:11+00:00",
-   "has_media": true
   },
   {
    "id": "05b1d4c4eda224a50406b656ecd2fa52",
@@ -432,15 +387,6 @@
    "channel": "terroralarm",
    "text": "Standing with Israel is a Biblical mandate\n🇮🇱",
    "timestamp": "2026-11-13T20:04:01+00:00",
-   "has_media": false
-  },
-  {
-   "id": "2bf9325ab708fc8757f5e3fec01e1c58",
-   "url": "https://t.me/TerrorAlarm/84",
-   "source": "telegram",
-   "channel": "terroralarm",
-   "text": "If this plan isn’t called off, it’s going to cause a level of damage we haven't seen in decades—not since World War II.",
-   "timestamp": "2026-11-12T21:14:45+00:00",
    "has_media": false
   },
   {
