@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T10:26:58Z",
+ "generated_utc": "2026-12-28T20:59:19Z",
  "countries": [
   {
    "code": "US",
@@ -9,22 +9,22 @@
     {
      "symbol": "^spx",
      "name": "S&P 500",
-     "price": 7430.93,
-     "change_pct": 0.0,
+     "price": 7419.27,
+     "change_pct": -0.16,
      "currency": "USD"
     },
     {
      "symbol": "^dji",
      "name": "Dow Jones",
-     "price": 50539.15,
-     "change_pct": 0.0,
+     "price": 50481.42,
+     "change_pct": -0.11,
      "currency": "USD"
     },
     {
      "symbol": "^ndq",
      "name": "Nasdaq",
-     "price": 25187.15,
-     "change_pct": 0.0,
+     "price": 25094.72,
+     "change_pct": -0.37,
      "currency": "USD"
     }
    ]
