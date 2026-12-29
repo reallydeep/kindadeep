@@ -1,7 +1,79 @@
 {
- "generated_utc": "2026-12-28T21:30:01Z",
- "count": 52,
+ "generated_utc": "2026-12-29T03:54:21Z",
+ "count": 56,
  "items": [
+  {
+   "id": "cbfb3216b4f9002477c77d799b99790f",
+   "url": "https://t.me/OSINTWarfare/9172",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇸🇦\n🇾🇪\n🇾🇪\n⚡️\n— Sentinel-2 satellite imagery captured on December 25 shows the scorched, abandoned hull of the Panama-flagged crude oil tanker MT Anaya smoldering in shallow water along the Ras Isa coastline in western Yemen, six days after it was struck by four missiles.\nA thin plume of dark smoke rises from the bow of the 228-meter tanker, which was hit across its bridge, manifold, and decks by four missiles launched by Saudi-led coalition forces on the night of December 19 while berthed at the Houthi-controlled Ras Isa oil terminal, forcing all 26 crew and security personnel aboard to abandon ship.\n📍\n15°14'19.06\"N 42°37'43.10\"E",
+   "timestamp": "2026-12-29T03:13:20+00:00",
+   "has_media": true
+  },
+  {
+   "id": "07124b0eb95974d6ed81d0e541b0a8b8",
+   "url": "https://t.me/OSINTWarfare/9171",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n🇮🇷\n⚡️\n— U.S. Central Command (CENTCOM) has released footage showing a U.S. military aircraft destroying an Iranian unmanned surface vessel (USV) on December 28. According to CENTCOM, the vessel was being used to lay naval mines in the Strait of Hormuz.",
+   "timestamp": "2026-12-29T00:14:19+00:00",
+   "has_media": true
+  },
+  {
+   "id": "12baa28b8c10034311b5a3ee48dbba61",
+   "url": "https://t.me/OSINTWarfare/9170",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n🇨🇺\n⚡️\n— U.S. intelligence sources have dismissed the Trump administration’s claim that Cuba’s drone program poses a direct threat to the United States, describing the island’s domestically produced drones as rudimentary, hobbyist-level systems.\nFour sources expressed skepticism, with two calling the administration’s assessment “bullshit” and a third describing the strikes as “so f**king stupid.”",
+   "timestamp": "2026-12-28T23:33:46+00:00",
+   "has_media": false
+  },
+  {
+   "id": "99d830648343c0f02ecb07edf79ae801",
+   "url": "https://t.me/OSINTWarfare/9168",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n🇨🇺\n⚡️\n— Satellite imagery released by Planet shows the aftermath of U.S. Air Force (USAF) F-35A strikes on the Havana Naval Shipyard in Cuba.",
+   "timestamp": "2026-12-28T23:03:04+00:00",
+   "has_media": true
+  },
+  {
+   "id": "c2fb9412fa7d785b9b4640c0ebeb2fcb",
+   "url": "https://t.me/MenchOsint/1711",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇵🇸\n🚫\n🇮🇱\n⚡️\n75,000 dead in Gaza (excluding natural mortality and excess mortality).\n17 are babies who died on the day they were born.\n616 are babies who were born and died during the war.\n1,128 are babies under the age of one.\n22,050 are children under the age of 18.\n13,365 are women over the age of 18.\n3,606 are women and men over the age of 65.\n1,849 have died since the ceasefire.\nAt least 97 have died since the formation of the new government.\n(The figures are based on an incomplete list; in reality, the numbers are slightly higher).\nIn the photo: the names of the children up to age 3. >>\nBy\n@nirhasson\non x.\n@MenchOsint",
+   "timestamp": "2026-12-28T22:52:19+00:00",
+   "has_media": true
+  },
+  {
+   "id": "720c1a4f4c818e99f4db23427eee5d63",
+   "url": "https://t.me/MenchOsint/1710",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n⚡️\nSecurity Alert at Miami Airport\nThe U.S. Federal Aviation Administration (FAA) has announced a temporary suspension of arriving flights at Miami International Airport (MIA) due to a security incident on Runway 27.\nAt the same time, an official Notice to Air Missions (NOTAM) confirms drone (UAS) activity 2.9 miles southeast of the airport.\nFlight operations are temporarily restricted, and authorities have not yet released further details.\n@MenchOsint",
+   "timestamp": "2026-12-28T22:40:36+00:00",
+   "has_media": true
+  },
+  {
+   "id": "89d53e4e4699896b12d6a98f84dd188c",
+   "url": "https://t.me/warmonitors/47218",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡️\nThe President of Cuba went down to the streets of Havana, amidst a crowd of angry citizens protesting against America's aggression towards his country.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-28T22:06:09+00:00",
+   "has_media": true
+  },
+  {
+   "id": "30d9892b215a0d73a9689e4809e98c19",
+   "url": "https://t.me/warmonitors/47217",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡️\nCuba's president deploys himself to the streets of Havana following the U.S. military operation.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2026-12-28T21:40:18+00:00",
+   "has_media": true
+  },
   {
    "id": "1d216a190c6da41915122a23fa8c45d4",
    "url": "https://t.me/MenchOsint/1706",
@@ -210,15 +282,6 @@
    "has_media": false
   },
   {
-   "id": "cbecc696d7400a9b17b8d5d206210b2a",
-   "url": "https://t.me/MenchOsint/1689",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇨🇺\n🚫\n🇺🇸\n⚡️\nBREAKING: Cuba’s foreign minister says U.S. diplomats will be ordered out of Havana in response to U.S. airstrike on the island.\n@MenchOsint",
-   "timestamp": "2026-12-28T14:41:43+00:00",
-   "has_media": false
-  },
-  {
    "id": "bafe5d36f9e4f1e52399edd93628b3b8",
    "url": "https://t.me/OSINTWarfare/9152",
    "source": "telegram",
@@ -243,33 +306,6 @@
    "channel": "WarMonitors",
    "text": "⚡\nTrump to Fox News: The strike on Cuba was limited\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-28T13:49:51+00:00",
-   "has_media": false
-  },
-  {
-   "id": "b4b70bca94d223e2c95825cae681bd09",
-   "url": "https://t.me/OSINTWarfare/9145",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "My thoughts on the Cuban paper drone crisis.\nThe American regime has fallen off so badly that it has gone from accusing countries it targets of developing nuclear weapons to justifying military strikes over a handful of commercial drones.\nOf course, Trump, Rubio and Hegseth claimed that the U.S. had carried out “precision strikes” against a naval shipyard in Havana to destroy “offensive weapons” that supposedly threatened American security. In other words, paper drones.\nDumbass Hegseth also said that the U.S. would not tolerate such weapons within reach of its shores or homeland.\nWell, your own citizens have access to drones, Canada has far more advanced capabilities, Mexico has them too, and Brazil is arming itself to the teeth. So where exactly do you draw the line? xD",
-   "timestamp": "2026-12-28T13:21:19+00:00",
-   "has_media": true
-  },
-  {
-   "id": "5d06958b186e704d9567977a56ca9277",
-   "url": "https://t.me/warmonitors/47200",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nUS officials: The strike was in response to Cuba's assembly and testing of attack drones.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-28T11:59:46+00:00",
-   "has_media": false
-  },
-  {
-   "id": "9ddbb59fb4a130c67e8170d9c5ba8c2c",
-   "url": "https://t.me/OSINTWarfare/9143",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "⚡️\n🇺🇸\n🇨🇺\n— President Trump told The New York Times that he never wavered on the decision to strike Cuba, saying in a brief telephone interview that the operation was prompted by what he called a large accumulation of weapons by Havana, according to the New York Times live coverage.\n“No,” Trump replied when asked whether he had hesitated before ordering the attack. “This was going to happen. This was an easy one.” He said Cuba had amassed the targeted weapons over the past few years, and that “we had to take it out,” confirming the operation did not involve ground troops.\nThe strikes on Monday targeted Cuba’s drone and missile programs, with Defense Secretary Pete Hegseth saying F-35 fighter jets hit a military facility and naval shipyard in Havana. Trump warned of a far stronger response if Cuba retaliated.\nAsked about regime change as a possible objective, Trump said: “It’s a very interesting term,” comparing it to Iran, where “I knocked out one regime, and then at another, we knocked down that, then we knocked out half of the current one. At some point, you have to start talking to people, too.” On who could govern Cuba next, he said: “There are some people that we think would do a good job,” but warned the Iraq experience showed the danger of not having people ready to run the country.\nTrump directed the operation from Mar-a-Lago alongside Secretary of State Marco Rubio, who has been the principal architect of the pressure campaign against the island. Cuban President Miguel Díaz-Canel said hours before the strike that Cuba “is not a threat to the U.S. and never will be,” vowing to defend the country’s sovereignty “to the very end.”\n⭐\nFollow\n@MaxOsintIntel",
-   "timestamp": "2026-12-28T09:31:44+00:00",
    "has_media": false
   },
   {
