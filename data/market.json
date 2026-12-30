@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-30T14:57:49Z",
+ "generated_utc": "2026-12-30T21:06:00Z",
  "countries": [
   {
    "code": "US",
@@ -9,22 +9,22 @@
     {
      "symbol": "^spx",
      "name": "S&P 500",
-     "price": 7393.65,
-     "change_pct": 0.0,
+     "price": 7331.44,
+     "change_pct": -0.84,
      "currency": "USD"
     },
     {
      "symbol": "^dji",
      "name": "Dow Jones",
-     "price": 50382.15,
-     "change_pct": -0.15,
+     "price": 49962.51,
+     "change_pct": -0.98,
      "currency": "USD"
     },
     {
      "symbol": "^ndq",
      "name": "Nasdaq",
-     "price": 24971.69,
-     "change_pct": 0.14,
+     "price": 24729.82,
+     "change_pct": -0.83,
      "currency": "USD"
     }
    ]
@@ -86,15 +86,15 @@
     {
      "symbol": "^ukx",
      "name": "FTSE 100",
-     "price": 10975.3,
-     "change_pct": 0.27,
+     "price": 10948.63,
+     "change_pct": 0.03,
      "currency": "GBP"
     },
     {
      "symbol": "^ftm",
      "name": "FTSE 250",
-     "price": 24868.72,
-     "change_pct": -0.15,
+     "price": 24778.56,
+     "change_pct": -0.51,
      "currency": "GBP"
     }
    ]
