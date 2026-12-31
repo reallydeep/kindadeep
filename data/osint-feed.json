@@ -1,7 +1,70 @@
 {
- "generated_utc": "2026-12-31T16:42:41Z",
- "count": 58,
+ "generated_utc": "2026-12-31T22:15:31Z",
+ "count": 57,
  "items": [
+  {
+   "id": "44fd4363d02aa43240d44db62e3346ea",
+   "url": "https://t.me/OSINTWarfare/9243",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇵🇸\nThe first martyr has fallen now, as we enter 2027, due to artillery shelling in the Tufah neighborhood, east of Gaza City, near Al-Shawa Square.",
+   "timestamp": "2026-12-31T22:11:59+00:00",
+   "has_media": false
+  },
+  {
+   "id": "f702cef4a68eadf440a522508dff96b8",
+   "url": "https://t.me/OSINTWarfare/9239",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇦\n⚡️\n— A closer look at Ukraine’s FP-7 tactical ballistic missile, developed by Fire Point.",
+   "timestamp": "2026-12-31T21:47:41+00:00",
+   "has_media": true
+  },
+  {
+   "id": "5b321dd29f948ba366d8de807a68d65d",
+   "url": "https://t.me/MenchOsint/1827",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇶🇦\n🇺🇸\n🇮🇷\n⚡️\nQatari Amiri Diwan: The Amir of the State of Qatar stressed the importance of prioritizing dialogue to resolve disputes and sparing the region military escalation.\n@MenchOsint",
+   "timestamp": "2026-12-31T21:46:04+00:00",
+   "has_media": false
+  },
+  {
+   "id": "4032f73beed97fb4e8c7962934f300cd",
+   "url": "https://t.me/MenchOsint/1825",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇸🇦\n🚫\n🇾🇪\n🇾🇪\n⚡️\nThe Saudi announces having been the target of an attack by one (or more) cruise missile(s) and two drones, launched by the Yemeni armed forces in the direction of Riyadh and western Saudi Arabia, as well as an attack by a booby-trapped boat in the southern Red Sea, during the last few hours.\n@MenchOsint",
+   "timestamp": "2026-12-31T20:49:32+00:00",
+   "has_media": false
+  },
+  {
+   "id": "670511a96e806fd1e6542b25dec6a794",
+   "url": "https://t.me/OSINTWarfare/9237",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇮🇷\n⚡️\n— Internet connectivity in Iran is currently experiencing significant disruptions, with access to many foreign servers becoming increasingly difficult.\nConnecting to certain VPN services has also become more challenging, significantly reducing successful connection rates.\nIt's unclear whether this is a technical issue or new restrictions imposed by Iranian authorities ahead of a possible new round of conflict with the U.S. and Israel.",
+   "timestamp": "2026-12-31T19:01:44+00:00",
+   "has_media": false
+  },
+  {
+   "id": "06260cea9ffa57222d4f376534b0293f",
+   "url": "https://t.me/OSINTWarfare/9236",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇶🇦\n🇮🇷\n⚡️\n— Heavy GPS interference is affecting southern Iran and Qatar.",
+   "timestamp": "2026-12-31T18:53:28+00:00",
+   "has_media": false
+  },
+  {
+   "id": "9a04f107fe50bde865801cd9eea26eb3",
+   "url": "https://t.me/TerrorAlarm/112",
+   "source": "telegram",
+   "channel": "terroralarm",
+   "text": "Turkey may eventually secure its coveted F-35s. Yet, much like Pakistan’s nuclear deterrent, possession does not equal unrestrained autonomy. Through sustainment, software, and supply chains, the ultimate operational \"kill switch\" remains firmly in the hands of the Free World\n🇮🇱\n🇺🇸\n.",
+   "timestamp": "2026-12-31T18:36:03+00:00",
+   "has_media": true
+  },
   {
    "id": "28f0d38c280ed38234f26b51bd5d4510",
    "url": "https://t.me/MenchOsint/1821",
@@ -138,24 +201,6 @@
    "has_media": true
   },
   {
-   "id": "e7e3099f252bbfa35f592d2cc62352f8",
-   "url": "https://t.me/OSINTWarfare/9220",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇦\n🇸🇩\n🇸🇩\n⚡️\n— Special operations forces from Ukraine’s military intelligence agency (HUR) played a decisive role in assisting Sudan’s paramilitary Rapid Support Forces (RSF) during the 2025 siege of El Fasher, a battle that culminated in the mass killing of thousands of civilians, according to media reports.\nOver more than a year, roughly 300 HUR operatives deployed to Sudan under the supervision of then-chief Kyrylo Budanov. After Russia pivoted in 2024 to back Sudan’s military government in exchange for Red Sea port access, Kyiv flipped sides and aligned with the RSF—even conducting drone strikes that partially destroyed a Russian naval base under construction in Port Sudan.\nOperating from an earthen berm outside El Fasher in RSF uniforms, Ukrainian teams trained rebel fighters and launched near-constant reconnaissance and attack drone strikes using RSF-supplied coordinates. Troops later expressed unease, noting they saw no Russian presence in the area and that RSF coordinates once directed a Ukrainian drone to a crowded civilian humanitarian aid site.\nUkrainian drone operations helped weaken defenses before the RSF overran El Fasher in October 2025, triggering mass ethnic killings designated as genocide by the UN and U.S.\nAll Ukrainian forces have since withdrawn from Sudan, while both Kyiv and the RSF declined to confirm the cooperation.",
-   "timestamp": "2026-12-31T08:03:18+00:00",
-   "has_media": true
-  },
-  {
-   "id": "2d2ba370b01fe61d2e2b81abd5676286",
-   "url": "https://t.me/OSINTWarfare/9219",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇷\n⚡️\n— The Islamic Republic of Iran Air Force (IRIAF) has reportedly scrambled fighter aircraft over southern and western Iran for reasons that remain unclear.",
-   "timestamp": "2026-12-31T00:51:50+00:00",
-   "has_media": false
-  },
-  {
    "id": "b204c58391c22ada472e6a548706a647",
    "url": "https://t.me/warmonitors/47245",
    "source": "telegram",
@@ -192,33 +237,6 @@
    "has_media": true
   },
   {
-   "id": "f1cfa9204f1897c0a33785bda6fc4507",
-   "url": "https://t.me/OSINTWarfare/9217",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇷\n⚡️\n— Footage shows the Panama-flagged vehicle carrier YT VICTORY on fire after being struck by an Iranian missile approximately 5 nautical miles east of Fujairah in the Gulf of Oman.",
-   "timestamp": "2026-12-30T18:04:36+00:00",
-   "has_media": true
-  },
-  {
-   "id": "ca45465eeca51a03eced615f4ecfe5f7",
-   "url": "https://t.me/OSINTWarfare/9216",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇦\n🇷🇺\n⚡️\n— The first fragment is believed to belong to a Ukrainian Sapsan ballistic missile, although it remains unclear whether the missile was intercepted.  This assessment is based on a comparison of the distinctive holes on the fragment with those visible…",
-   "timestamp": "2026-12-30T17:37:27+00:00",
-   "has_media": true
-  },
-  {
-   "id": "01ac340fada68b9b2cb4d57c284de60c",
-   "url": "https://t.me/OSINTWarfare/9215",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇦\n🇷🇺\n⚡️\n— The Ukrainian Navy announced that it had destroyed a Russian Su-34 fighter-bomber and struck Russian military positions in Sevastopol.",
-   "timestamp": "2026-12-30T17:18:21+00:00",
-   "has_media": true
-  },
-  {
    "id": "d128e74a21deee52ffe2f28a9b54f30a",
    "url": "https://t.me/warmonitors/47239",
    "source": "telegram",
@@ -237,15 +255,6 @@
    "has_media": false
   },
   {
-   "id": "fa1ea97fcc4af5631b57bcb2f233e639",
-   "url": "https://t.me/OSINTWarfare/9214",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇱\n🇱🇧\n⚡️\n— An Israeli UCAV struck a Syrian-plated passenger bus on the Beddawi highway near Tripoli today, December 30, in a rare operation roughly 130 km north of the Israeli border. While the Israel Defense Forces stated the strike targeted a weapons shipment intended for Hezbollah to disrupt the group's rearmament, Lebanese authorities reported that two missiles were fired—with the first missing and allowing the Syrian driver and his assistant to escape before the second ignited the vehicle.\nNo injuries or secondary explosions were observed at the scene following the impact. Lebanese Army Intelligence has since detained both Syrian nationals for questioning amid ongoing investigations into cross-border arms flows from Syria.",
-   "timestamp": "2026-12-30T16:57:23+00:00",
-   "has_media": true
-  },
-  {
    "id": "87c8c7d725ae51ad38bb1db2bee2e472",
    "url": "https://t.me/warmonitors/47237",
    "source": "telegram",
@@ -253,15 +262,6 @@
    "text": "⚡\nIsraeli Military source claim: IDF attacked weapons shipment in northern Lebanon\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-30T15:31:48+00:00",
    "has_media": false
-  },
-  {
-   "id": "39d674893f902402d0500e8f50f7c8ae",
-   "url": "https://t.me/OSINTWarfare/9213",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇦\n🇷🇺\n⚡️\n— Fire Point co-owner Denys Shtilierman has released new footage showing the launch of a Ukrainian FP-7 tactical ballistic missile during a recent strike.",
-   "timestamp": "2026-12-30T13:53:02+00:00",
-   "has_media": true
   },
   {
    "id": "fd9855a0b4edd54aff48ad9313167cce",
@@ -433,15 +433,6 @@
    "text": "Syria\n✅\nIraq\n⏳\nIran\n⏳\nTurkey\n⏳\nLebanon\n⏳\nYemen\n⏳\nRussia\n⏳\nEgypt\n⏳\nSudan\n⏳\nOman\n⏳\nMyanmar\n⏳\nBelarus\n⏳\nTunisia\n⏳\nNorth Korea\n⏳\n2027: The Year of Liberation.",
    "timestamp": "2026-11-20T09:21:49+00:00",
    "has_media": true
-  },
-  {
-   "id": "9516583a225852dfa06073d3615c283c",
-   "url": "https://t.me/TerrorAlarm/86",
-   "source": "telegram",
-   "channel": "terroralarm",
-   "text": "You didn’t hear it from me, but the Iranian regime is behind cyberattacks shutting down freezers, blood banks, Microsoft, causing FAA ground stops, and triggering air raid sirens across Europe and the US.\nThey deserve what is coming in December.",
-   "timestamp": "2026-11-14T18:25:36+00:00",
-   "has_media": false
   },
   {
    "id": "0a4f7194e1c5d8c916bb2bc08b02ae91",
