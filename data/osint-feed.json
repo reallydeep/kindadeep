@@ -1,23 +1,203 @@
 {
- "generated_utc": "2026-12-31T22:15:31Z",
+ "generated_utc": "2027-01-01T02:44:50Z",
  "count": 57,
  "items": [
   {
-   "id": "44fd4363d02aa43240d44db62e3346ea",
-   "url": "https://t.me/OSINTWarfare/9243",
+   "id": "0637dc1be27595cbeda24e8366602243",
+   "url": "https://t.me/warmonitors/47250",
    "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇵🇸\nThe first martyr has fallen now, as we enter 2027, due to artillery shelling in the Tufah neighborhood, east of Gaza City, near Al-Shawa Square.",
-   "timestamp": "2026-12-31T22:11:59+00:00",
+   "channel": "WarMonitors",
+   "text": "⚡\nIranian media: Explosion heard in Isfahan\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2027-01-01T02:08:06+00:00",
    "has_media": false
   },
   {
-   "id": "f702cef4a68eadf440a522508dff96b8",
-   "url": "https://t.me/OSINTWarfare/9239",
+   "id": "58fe73f23cbcdacf94d9e2de984d3fce",
+   "url": "https://t.me/OSINTWarfare/9260",
    "source": "telegram",
    "channel": "OSINTWarfare",
-   "text": "🇺🇦\n⚡️\n— A closer look at Ukraine’s FP-7 tactical ballistic missile, developed by Fire Point.",
-   "timestamp": "2026-12-31T21:47:41+00:00",
+   "text": "🇰🇵\n⚡️\n— North Korean leader Kim Jong Un inspected a major munitions factory producing air defense systems on December 30, 2026.\nKim said the systems successfully intercepted several types of ballistic missiles during a test on December 16, achieving a very high interception rate.\nHe described the achievement as a “pivotal breakthrough,” saying that intercepting ballistic missiles requires advanced technology and expertise. He also stressed that North Korea developed these capabilities on its own, without foreign assistance, and said its adversaries continue to underestimate the country's military capabilities.",
+   "timestamp": "2027-01-01T02:03:24+00:00",
+   "has_media": true
+  },
+  {
+   "id": "2d17ec7583e9695486a62a5dc03e1d98",
+   "url": "https://t.me/MenchOsint/1843",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🇺🇸\n| US official to Al Arabiya denies the US carried out any attack on Iran tonight.\nIran’s IRIB also cited Hormozgan governorate’s office saying there are no reported casualties anywhere in Sirik, Bandar Abbas or Qeshm.\nSo far, the only actual evidence we have are footage of explosion sounds. No visible explosions.\n@FotrosResistancee",
+   "timestamp": "2027-01-01T00:22:49+00:00",
+   "has_media": true
+  },
+  {
+   "id": "3ac04565fbacef5c30bec57c7575eb2d",
+   "url": "https://t.me/OSINTWarfare/9259",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "The Hormozgan Governor’s Office denies any impacts in Bandar Abbas, Sirik, or Qeshm. CENTCOM has also denied carrying out any strikes, according to U.S. media reports.\nWhile Sirik was most likely not targeted, Bandar Abbas and Qeshm were definitely targeted, despite the official denials.",
+   "timestamp": "2027-01-01T00:18:03+00:00",
+   "has_media": false
+  },
+  {
+   "id": "11eb0d73ecef94a5cca5cb16af73784e",
+   "url": "https://t.me/MenchOsint/1842",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🚫\n🇮🇷\n⚡️\nA U.S. military official: We have not launched any strikes against Iran.\n@MenchOsint",
+   "timestamp": "2027-01-01T00:05:38+00:00",
+   "has_media": false
+  },
+  {
+   "id": "1bedf811ad9006dc907f12e8a676ed03",
+   "url": "https://t.me/OSINTWarfare/9257",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n❌\n🇮🇷\n— Unconfirmed reports that two U.S. airstrikes targeted the Islamic Republic of Iran Air Force’s (IRIAF) 9th Tactical Air Base in Bandar Abbas.",
+   "timestamp": "2026-12-31T23:59:08+00:00",
+   "has_media": false
+  },
+  {
+   "id": "851558e511ab904c197a41224fbea33a",
+   "url": "https://t.me/OSINTWarfare/9256",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n❌\n🇮🇷\n— Unconfirmed reports that U.S. airstrikes targeted Bushehr.",
+   "timestamp": "2026-12-31T23:49:38+00:00",
+   "has_media": false
+  },
+  {
+   "id": "9b3f8eea013eaa462866cc58c30ee7a2",
+   "url": "https://t.me/MenchOsint/1841",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "Our colleagues at the Iranian channel Iran Didehban report that F-16 fighter jets were allegedly intercepted near Siri Island, on the sidelines of tonight's U.S. strikes.\nThe key detail: They reportedly match the F-16E/F Block 60 \"Desert Falcon\" variant, exclusive to the United Arab Emirates.\nThe stakes: If confirmed, this would mark direct aerial\ninvolvement by Abu Dhabi against Iran.\n⚠️\nInformation not officially confirmed at this stage.",
+   "timestamp": "2026-12-31T23:45:57+00:00",
+   "has_media": false
+  },
+  {
+   "id": "6b63762d73a2b1d39c0c1d937e30e4e7",
+   "url": "https://t.me/OSINTWarfare/9254",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n❌\n🇮🇷\n— Moment the first U.S. airstrikes were heard in Bandar Abbas, southern Iran.",
+   "timestamp": "2026-12-31T23:45:25+00:00",
+   "has_media": true
+  },
+  {
+   "id": "3ea25cb70e26f2ec8e4e338695d8fb31",
+   "url": "https://t.me/MenchOsint/1840",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "So far, 5 U.S. airstrikes confirmed in Iran over the last 30 minutes: 2 in Bandar Abbas, 2 on Qeshm, and 1 in Sirik.",
+   "timestamp": "2026-12-31T23:44:17+00:00",
+   "has_media": false
+  },
+  {
+   "id": "c8739d334e425f671d008042e3fd6c6a",
+   "url": "https://t.me/OSINTWarfare/9253",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n❌\n🇮🇷\n— Renewed explosions in Bandar Abbas.",
+   "timestamp": "2026-12-31T23:29:15+00:00",
+   "has_media": false
+  },
+  {
+   "id": "aed3ea476895a21f14bdf0917745d123",
+   "url": "https://t.me/OSINTWarfare/9252",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n❌\n🇮🇷\n— Unconfirmed reports that two U.S. airstrikes targeted the Islamic Republic of Iran Air Force’s (IRIAF) 9th Tactical Air Base in Bandar Abbas.",
+   "timestamp": "2026-12-31T23:23:25+00:00",
+   "has_media": false
+  },
+  {
+   "id": "1a8582adee22d3ea3237fa27e0298e72",
+   "url": "https://t.me/MenchOsint/1834",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🚫\n🇮🇷\n⚡️\nThe source of the explosions was the Bandar Abbas airport and air base.  @MenchOsint",
+   "timestamp": "2026-12-31T23:22:50+00:00",
+   "has_media": false
+  },
+  {
+   "id": "5215cce78b8a30c9efbd015547ee43d1",
+   "url": "https://t.me/OSINTWarfare/9251",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n❌\n🇮🇷\n— Sirik was also targeted in U.S. airstrikes.",
+   "timestamp": "2026-12-31T23:22:07+00:00",
+   "has_media": false
+  },
+  {
+   "id": "9340675f0509e9b7c60e16c72485579c",
+   "url": "https://t.me/OSINTWarfare/9250",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n❌\n🇮🇷\n— Also Reports of explosion in Northern Isfahan",
+   "timestamp": "2026-12-31T23:17:28+00:00",
+   "has_media": false
+  },
+  {
+   "id": "54e99ccf6a42b184b5e381a219a726b6",
+   "url": "https://t.me/MenchOsint/1832",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🔴\n🇺🇸\n🚫\n🇮🇷\n⚡️\nExplosion à Ispahan  @MenchOsint",
+   "timestamp": "2026-12-31T23:15:18+00:00",
+   "has_media": false
+  },
+  {
+   "id": "1df1bcb45fc3c7bd01b07166dd32021e",
+   "url": "https://t.me/OSINTWarfare/9249",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n❌\n🇮🇷\n— Unconfirmed reports that two U.S. airstrikes targeted the Islamic Republic of Iran Air Force’s (IRIAF) 9th Tactical Air Base in Bandar Abbas.",
+   "timestamp": "2026-12-31T23:15:00+00:00",
+   "has_media": false
+  },
+  {
+   "id": "8d4311c2a24c2b3d98615271fae39c8d",
+   "url": "https://t.me/OSINTWarfare/9248",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇮🇷\n⚡️\n— Explosions were heard in Bandar Abbas and on Qeshm Island.",
+   "timestamp": "2026-12-31T23:11:36+00:00",
+   "has_media": false
+  },
+  {
+   "id": "d08bed63cb350461959abdb5985cddbc",
+   "url": "https://t.me/MenchOsint/1831",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🔴\n🇺🇸\n🚫\n🇮🇷\n⚡️\nExplosion à Ispahan\n@MenchOsint",
+   "timestamp": "2026-12-31T23:11:04+00:00",
+   "has_media": false
+  },
+  {
+   "id": "f1cb2f32923ccdc59489ba8c50ec8221",
+   "url": "https://t.me/OSINTWarfare/9247",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇺🇸\n❌\n🇮🇷\n— My source tells me that a U.S. airstrike targeted the Nariman air defense position on Qeshm Island.",
+   "timestamp": "2026-12-31T23:07:30+00:00",
+   "has_media": false
+  },
+  {
+   "id": "8f5f731f0aeb001ab5f60e45f4ee0a93",
+   "url": "https://t.me/OSINTWarfare/9246",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇮🇷\n⚡️\n— Explosions were heard in Bandar Abbas and on Qeshm Island.",
+   "timestamp": "2026-12-31T23:03:11+00:00",
+   "has_media": false
+  },
+  {
+   "id": "01bc0f71c4ed4387ebbadca3881bf8a1",
+   "url": "https://t.me/TerrorAlarm/113",
+   "source": "telegram",
+   "channel": "terroralarm",
+   "text": "Just in: Saudi intelligence has reportedly foiled an assassination plot targeting Iraq PM in Mecca.\nAuthorities believe the suspect is linked to the Iran-backed Houthis and the IRGC.\nSaudi officials have been ordered not to release details about the incident.",
+   "timestamp": "2026-12-31T22:22:56+00:00",
    "has_media": true
   },
   {
@@ -39,24 +219,6 @@
    "has_media": false
   },
   {
-   "id": "670511a96e806fd1e6542b25dec6a794",
-   "url": "https://t.me/OSINTWarfare/9237",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇷\n⚡️\n— Internet connectivity in Iran is currently experiencing significant disruptions, with access to many foreign servers becoming increasingly difficult.\nConnecting to certain VPN services has also become more challenging, significantly reducing successful connection rates.\nIt's unclear whether this is a technical issue or new restrictions imposed by Iranian authorities ahead of a possible new round of conflict with the U.S. and Israel.",
-   "timestamp": "2026-12-31T19:01:44+00:00",
-   "has_media": false
-  },
-  {
-   "id": "06260cea9ffa57222d4f376534b0293f",
-   "url": "https://t.me/OSINTWarfare/9236",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇶🇦\n🇮🇷\n⚡️\n— Heavy GPS interference is affecting southern Iran and Qatar.",
-   "timestamp": "2026-12-31T18:53:28+00:00",
-   "has_media": false
-  },
-  {
    "id": "9a04f107fe50bde865801cd9eea26eb3",
    "url": "https://t.me/TerrorAlarm/112",
    "source": "telegram",
@@ -75,84 +237,12 @@
    "has_media": true
   },
   {
-   "id": "5065c9560ce2d99e50fb1d575fda15f0",
-   "url": "https://t.me/MenchOsint/1819",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n⚡️\n15 tankers struck in two days according to the Iranian Navy.\n*footage filmed from the KANAS anchored north of Sohar. (Via\n@MarineTraffic\n)\n@MenchOsint",
-   "timestamp": "2026-12-31T16:03:53+00:00",
-   "has_media": true
-  },
-  {
-   "id": "4e6cb80664cb12e05b5014724d2ec4ef",
-   "url": "https://t.me/OSINTWarfare/9231",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇸\n🇯🇵\n⚡️\n— A U.S. Marine Corps (USMC) F-35B Lightning II armed with an AGM-158C Long Range Anti-Ship Missile (LRASM) during a weapons loading exercise at Marine Corps Air Station Iwakuni, Japan, on December 30, 2026.",
-   "timestamp": "2026-12-31T16:01:14+00:00",
-   "has_media": true
-  },
-  {
-   "id": "f78bd4304c0769dfd7a3a491ca7b7c51",
-   "url": "https://t.me/OSINTWarfare/9230",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇷🇺\n🇺🇦\n⚡️\n— Ukrainian missiles struck Khanskaya Air Base in Russia's Republic of Adygea tonight. The airbase is home to the 761st and 272nd Training Aviation Regiments.  Located near Maykop, approximately 450 km from the front line, the base hosts L-39C Albatros…",
-   "timestamp": "2026-12-31T14:51:38+00:00",
-   "has_media": true
-  },
-  {
-   "id": "c2ccd28db3ddd295550495500d6e560a",
-   "url": "https://t.me/MenchOsint/1812",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🚫\n🇺🇸\n⚡️\nOur powerful armed forces are locked and loaded. Any aggression will receive a prompt and decisive response, and any threat by the U.S. is doubtlessly against the whole region. The main motive of those who seek escalation is to undermine the current regional initiatives.\"\n— Sayed, Iranian Ministry of Foreign Affairs in x\n@MenchOsint",
-   "timestamp": "2026-12-31T14:28:10+00:00",
-   "has_media": true
-  },
-  {
    "id": "2550aceecfe72c0993aceb331e37c1c7",
    "url": "https://t.me/warmonitors/47249",
    "source": "telegram",
    "channel": "WarMonitors",
    "text": "⚡\nSources in the Lebanese presidency told Asharq Bloomberg: There are no direct channels of communication between the president and Hezbollah.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-31T13:32:38+00:00",
-   "has_media": false
-  },
-  {
-   "id": "a09867a7835cd0f3e4f95b85ba532cc6",
-   "url": "https://t.me/MenchOsint/1809",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🚫\n🇮🇱\n⚡️\nBeyond the announcement effect, the release of these images and videos confirms an operational breach: with proven access, the operation directly feeds an intelligence and targeting chain flight routines, sensitive infrastructure, exposed identities that carries weight well beyond psychological warfare, while openly exposing a security flaw in Tel Aviv.\n@MenchOsint",
-   "timestamp": "2026-12-31T13:24:58+00:00",
-   "has_media": false
-  },
-  {
-   "id": "1e0337627f27d7239b8dcf61d9bd8724",
-   "url": "https://t.me/MenchOsint/1797",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🚫\n🇮🇱\n⚡️\nPhotos taken inside the Israeli airbase infiltrated by the Iranian group Hanẓala.\nBY\n@Alfaqaar313\n@MenchOsint",
-   "timestamp": "2026-12-31T13:02:28+00:00",
-   "has_media": true
-  },
-  {
-   "id": "696ed222632ed24ea64064b746b4b6c2",
-   "url": "https://t.me/OSINTWarfare/9228",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "Everyone is focused on drones, while Cuba has a far more lethal weapon capable of inflicting devastating damage in the event of another US attack: the ICBC (Intercontinental Ballistic Cigar) system.",
-   "timestamp": "2026-12-31T12:35:14+00:00",
-   "has_media": true
-  },
-  {
-   "id": "afdb62324d177b1e70902a5acfab8785",
-   "url": "https://t.me/OSINTWarfare/9227",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇹🇷\n🇸🇾\n🇱🇧\n🇱🇧\n⚡️\n— i24NEWS claims that Syria has reopened a weapons supply route to Hezbollah following an order from Turkish President Recep Tayyip Erdoğan.",
-   "timestamp": "2026-12-31T12:22:31+00:00",
    "has_media": false
   },
   {
@@ -174,15 +264,6 @@
    "has_media": false
   },
   {
-   "id": "54fa73e8edbe5773f2d281ed134cbfcc",
-   "url": "https://t.me/OSINTWarfare/9224",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇸\n🇮🇱\n❌\n🇮🇷\n— According to\nAxios\n, citing two anonymous US officials, President Donald Trump met with his national security team on Wednesday evening, December 30, 2026, to weigh restarting major combat operations against Iran in an effort to push Tehran back into negotiations, though no final decision has been made.\nMeanwhile, an exclusive report by Belaaz News, citing an unnamed Israeli defense source, claims Israel is preparing to attack Iran and resume the war within 72 hours or by the weekend. The outlet reports that large numbers of Israeli Air Force fighter jets have been heavily armed, base leave has been canceled with overseas personnel recalled to Israel, and defense correspondents have been summoned to television studios overnight.\nDriven by these escalating war fears, global oil prices are booming on Thursday, December 31, 2026. International benchmark Brent crude surged by more than 4% to 5% toward $88–$89 per barrel while US West Texas Intermediate (WTI) climbed above $79–$80 per barrel.",
-   "timestamp": "2026-12-31T10:11:44+00:00",
-   "has_media": true
-  },
-  {
    "id": "da5ebea5f8488acbdb09b5bc9f5e5660",
    "url": "https://t.me/warmonitors/47246",
    "source": "telegram",
@@ -190,15 +271,6 @@
    "text": "⚡\nRussia announces a renewed exchange of 350 prisoners of war from each side with Ukraine.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2026-12-31T10:02:30+00:00",
    "has_media": false
-  },
-  {
-   "id": "8efe4d06ecbf7c1e552b4d43f3af070f",
-   "url": "https://t.me/OSINTWarfare/9223",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇸\n🇨🇺\n⚡️\n— U.S. intelligence assessments have found no evidence supporting President Donald Trump’s claim that Cuba is developing missiles capable of reaching the American mainland, according to media reports.\nFollowing early-morning U.S. airstrikes by F-35 fighter jets on a Havana naval shipyard earlier this week, Trump stated the operation targeted a covert program building \"aerial drones, menacing missiles, and unmanned underwater attack systems.\" However, sources familiar with the intelligence confirmed U.S. agencies have not determined that Havana has a missile development program or has tested missiles able to hit the U.S.\nIndependent analysts and satellite imagery reviews similarly found no missile production facilities on the island, noting Cuba relies on obsolete Soviet-era systems and that White House post-strike photos showed only drones and a submersible device. Cuban President Miguel Díaz-Canel dismissed the claims as \"slanderous,\" while U.S. lawmakers pledged to scrutinize the strikes' justification in January.",
-   "timestamp": "2026-12-31T08:32:17+00:00",
-   "has_media": true
   },
   {
    "id": "b204c58391c22ada472e6a548706a647",
@@ -309,24 +381,6 @@
    "has_media": false
   },
   {
-   "id": "6c3240c72081e2241dfafbc08877b1d9",
-   "url": "https://t.me/warmonitors/47231",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nROME (AP) — Pope calls for urgent talks between the United States and Cuba following US strikes on the island.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-30T10:21:37+00:00",
-   "has_media": false
-  },
-  {
-   "id": "60ce92e5d6ef8e244c952d76738355f1",
-   "url": "https://t.me/warmonitors/47230",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nIranian state television reports that the Revolutionary Guard Navy caused explosions on two oil tankers operating in violation of regulations east and west of the Strait of Hormuz.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2026-12-30T10:21:36+00:00",
-   "has_media": false
-  },
-  {
    "id": "30ceed2940b1dd8fdbdc58fe73035a69",
    "url": "https://t.me/TerrorAlarm/109",
    "source": "telegram",
@@ -433,60 +487,6 @@
    "text": "Syria\n✅\nIraq\n⏳\nIran\n⏳\nTurkey\n⏳\nLebanon\n⏳\nYemen\n⏳\nRussia\n⏳\nEgypt\n⏳\nSudan\n⏳\nOman\n⏳\nMyanmar\n⏳\nBelarus\n⏳\nTunisia\n⏳\nNorth Korea\n⏳\n2027: The Year of Liberation.",
    "timestamp": "2026-11-20T09:21:49+00:00",
    "has_media": true
-  },
-  {
-   "id": "0a4f7194e1c5d8c916bb2bc08b02ae91",
-   "url": "https://t.me/Intelsky/28418",
-   "source": "telegram",
-   "channel": "IntelSky",
-   "text": "BREAKING –\n⚡️\n🇵🇭\nA powerful earthquake of magnitude 7.4 struck off the coast of the Philippines\nThe Philippine Seismological Agency has issued a tsunami warning due to the threat of high waves. \"A destructive tsunami with life-threatening waves is expected,\" the statement said.\nKeep always informed\nSubscribe to\n@Intelsky\n💫",
-   "timestamp": "2025-10-10T06:14:10+00:00",
-   "has_media": true
-  },
-  {
-   "id": "85a79601e8f339d14522779232311963",
-   "url": "https://t.me/Intelsky/28414",
-   "source": "telegram",
-   "channel": "IntelSky",
-   "text": "❓\nHello,\nSince when is Israel\nlocated in Europe\n, Friedrich?\nKeep always informed\nSubscribe to\n@Intelsky\n💫",
-   "timestamp": "2025-10-06T16:34:25+00:00",
-   "has_media": true
-  },
-  {
-   "id": "48a1d9227cad03918b69ba365319fe78",
-   "url": "https://t.me/Intelsky/28410",
-   "source": "telegram",
-   "channel": "IntelSky",
-   "text": "World War fearmongering Putin regime wants to destroy Europe piece by piece with conventional war methods — NOW they will get destroyed their war related industrial complex piece by piece as long as they accept a FAIR PEACE DEAL for\n#UKRAINE\n.\n@\nWorldWarIIIInfo\n⚔️\n🌐",
-   "timestamp": "2025-10-06T15:17:30+00:00",
-   "has_media": false
-  },
-  {
-   "id": "d1cae5b36403856fa7bee10f84499eb3",
-   "url": "https://t.me/Intelsky/28409",
-   "source": "telegram",
-   "channel": "IntelSky",
-   "text": "#BREAKING\n–\n#Taiwan\n:\nThe\n🇹🇼\nROK Armed Forces are preparing plans in the event of an outbreak of a WAR on the Korean Peninsula in the immediate aftermath of a potential war in the Taiwan Strait\n- local media v/WarNewsPL1\nBoost\n👁️\n@ETReport\n- End Time Report",
-   "timestamp": "2025-10-06T11:56:30+00:00",
-   "has_media": false
-  },
-  {
-   "id": "0048615e958484c2a9adc6149892e610",
-   "url": "https://t.me/Intelsky/28406",
-   "source": "telegram",
-   "channel": "IntelSky",
-   "text": "U.S. Secretary of War Pete Hegseth says he has obtained all necessary authorizations to launch military strikes against ships off the coast of\n#Venezuela\n, -\nReuters\n.\nKeep always informed\nSubscribe to\n@Intelsky\n💫",
-   "timestamp": "2025-10-06T08:06:29+00:00",
-   "has_media": false
-  },
-  {
-   "id": "a4625c7970d72fcd0a7dfcfc06bb600d",
-   "url": "https://t.me/Intelsky/28401",
-   "source": "telegram",
-   "channel": "IntelSky",
-   "text": "BREAKING –\nThe\n🇺🇲\nSenate rejected the Republican bill on temporary funding of the U.S. Government. The shutdown continues!\n☢️\n⚡\nThe U.S. National Nuclear Security Administration may run out of funding to oversee the nuclear arsenal in just eight days due to a possible shutdown, the U.S. Secretary of Energy said.\n❌\n🏛️\n⛓️‍💥\nThe White House may lay off 16,000 federal employees during the US government shutdown\n— Fox News\n⚡\n🔥\nThe White House also intends to cut federal funding in states and cities controlled by the Democratic Party.\n🚨\nIf the shutdown lasts longer than mid-October, it could hit the US economy\n—\nThe Hill\nKeep always informed\nSubscribe to\n@Intelsky\n💫",
-   "timestamp": "2025-10-04T08:13:14+00:00",
-   "has_media": false
   },
   {
    "id": "fd7195e95f84dbf29ddd96efda38ae8c",
