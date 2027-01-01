@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T22:17:12Z",
+ "generated_utc": "2027-01-01T02:51:42Z",
  "countries": [
   {
    "code": "US",
@@ -52,7 +52,7 @@
      "symbol": "^nsei",
      "name": "NIFTY 50",
      "price": 25309.9,
-     "change_pct": 0.92,
+     "change_pct": 0.0,
      "currency": "INR"
     }
    ]
