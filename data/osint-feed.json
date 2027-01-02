@@ -1,203 +1,329 @@
 {
- "generated_utc": "2027-01-02T03:40:32Z",
- "count": 69,
+ "generated_utc": "2027-01-02T10:51:40Z",
+ "count": 66,
  "items": [
   {
-   "id": "3c97161c05994fe3698e2e796307d35c",
-   "url": "https://t.me/OSINTWarfare/9354",
+   "id": "10f96581428e9f095366b39657d4c957",
+   "url": "https://t.me/MenchOsint/2085",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇰🇼\n🇺🇸\n🚫\n🇮🇷\n⚡️\nKuwaiti defense forces: Three people killed and three others wounded following Iranian attacks.\n@MenchOsint",
+   "timestamp": "2027-01-02T10:48:45+00:00",
+   "has_media": false
+  },
+  {
+   "id": "2eeab7d5f13b941d5e85b244ff272e0f",
+   "url": "https://t.me/MenchOsint/2084",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🚫\n🇰🇼\n🇺🇸\n⚡️\nIran strikes Kuwait now\n@MenchOsint",
+   "timestamp": "2027-01-02T10:47:20+00:00",
+   "has_media": false
+  },
+  {
+   "id": "5494ef8596f852682b89cd3e657860da",
+   "url": "https://t.me/MenchOsint/2082",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🇮🇶\n🚫\n🇺🇸\n🇮🇱\n⚡️\nKamikaze drones moving through the skies of Iraq, heading toward enemy targets.\n@MenchOsint",
+   "timestamp": "2027-01-02T10:42:01+00:00",
+   "has_media": true
+  },
+  {
+   "id": "892c78b5a6b0b0a9c620881176f7af00",
+   "url": "https://t.me/MenchOsint/2081",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🚫\n🇺🇸\n🇮🇱\n⚡️\nAn Iranian official stated: Iran has decided to target ports, oil facilities, and internet infrastructure, and to intensify attacks against ships, should the attacks against it continue.\n@MenchOsint",
+   "timestamp": "2027-01-02T10:41:11+00:00",
+   "has_media": false
+  },
+  {
+   "id": "c3bc219c360f33232c0e8c8bef869702",
+   "url": "https://t.me/MenchOsint/2080",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🇮🇷\n🚫\n🇮🇱\n🇺🇸\n⚡️\nDestruction of the second \"Hermes 450\" drone belonging to the Zionist regime in the south of the country.\n🔹\nTwo \"Hermes 450\" drones, used for reconnaissance and combat and belonging to the Zionist enemy, were destroyed thanks to the efforts of the faithful youth and air defense experts of the Islamic Revolutionary Guard Corps Aerospace Force. These drones were targeted in the skies over the south of the country and destroyed by one of the force's most modern and advanced air defense systems.\n@MenchOsint",
+   "timestamp": "2027-01-02T10:39:21+00:00",
+   "has_media": true
+  },
+  {
+   "id": "eea21a1bd07a50393b67db647182495c",
+   "url": "https://t.me/OSINTWarfare/9396",
    "source": "telegram",
    "channel": "OSINTWarfare",
-   "text": "So far, there is no indication that the initial wave of U.S.-Israeli strikes caused any damage to IRGC or Iranian Army forces.",
-   "timestamp": "2027-01-02T03:36:02+00:00",
+   "text": "🇶🇦\n🇮🇷\n⚡️\n— Qatar's Ministry of Interior confirms a drone targeted a building in Doha's Education City, causing material damage but no casualties.",
+   "timestamp": "2027-01-02T10:34:13+00:00",
    "has_media": false
   },
   {
-   "id": "5dc63db397bb524a58c8a3b240fff0f7",
-   "url": "https://t.me/OSINTWarfare/9353",
+   "id": "ba733dce9e31e765110e924d76fb7840",
+   "url": "https://t.me/MenchOsint/2079",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🚫\n🇺🇸\n🇸🇦\n⚡️\nNBC News: A drone attack targeted the U.S. Embassy in Riyadh. Two of the drones struck the building, causing a fire and significant damage. No casualties have been reported.\n@MenchOsint",
+   "timestamp": "2027-01-02T10:29:56+00:00",
+   "has_media": false
+  },
+  {
+   "id": "6d6237d159d73e2a6fe5457cfe8e5abe",
+   "url": "https://t.me/OSINTWarfare/9395",
    "source": "telegram",
    "channel": "OSINTWarfare",
-   "text": "So far, there is no indication that the initial wave of U.S.-Israeli strikes caused any damage to IRGC or Iranian Army forces.",
-   "timestamp": "2027-01-02T03:31:45+00:00",
+   "text": "🇸🇦\n🇺🇸\n🇮🇷\n⚡️\n— Three drones targeted the U.S. Embassy in Riyadh, Saudi Arabia, today, with two striking the diplomatic compound and causing a fire and significant damage, NBC News reported, citing a source familiar with the matter.",
+   "timestamp": "2027-01-02T10:29:50+00:00",
    "has_media": false
   },
   {
-   "id": "0d02c602b4e8500ec72ee65c63b523c8",
-   "url": "https://t.me/OSINTWarfare/9351",
+   "id": "6aae97b502e7500df2e4511c595e5f1d",
+   "url": "https://t.me/TerrorAlarm/133",
+   "source": "telegram",
+   "channel": "terroralarm",
+   "text": "Major airstrikes rock multiple cities across Iraq, including Baghdad and Karbala, leaving at least 200 casualties among Iran-backed terror groups.",
+   "timestamp": "2027-01-02T10:26:54+00:00",
+   "has_media": false
+  },
+  {
+   "id": "fcb1074903b7ac28c78b5e844fc33a60",
+   "url": "https://t.me/MenchOsint/2078",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🚫\n🇦🇪\n🇺🇸\n⚡️\nIran strikes Emirates now\n@MenchOsint",
+   "timestamp": "2027-01-02T10:25:22+00:00",
+   "has_media": false
+  },
+  {
+   "id": "6e2c8ace151d4d67bd592ac8d0510c8a",
+   "url": "https://t.me/OSINTWarfare/9394",
    "source": "telegram",
    "channel": "OSINTWarfare",
-   "text": "🇮🇷\n❌\n🇮🇱\n— Footage filmed in Iraq shows an Iranian Sejjil two-stage Medium-Range Ballistic Missile (MRBM) being launched towards Israel.",
-   "timestamp": "2027-01-02T03:24:29+00:00",
+   "text": "🇮🇷\n⚡️\n— Brigadier General Ahmad Abdollahzadeh, deputy chief of the Iranian Armed Forces General Staff for intelligence and security, was killed alongside his wife in joint U.S.-Israeli airstrikes on Iran, according to Iranian and regional media reports.\nA veteran senior officer in Iran's armed forces, Abdollahzadeh previously led the intelligence protection organization of Iran's national police force (FARAJA) and served as deputy chief for inspection and safety at the Armed Forces General Staff.",
+   "timestamp": "2027-01-02T10:23:16+00:00",
    "has_media": true
   },
   {
-   "id": "797bab1f6b4bd99e302e54f62aa91e35",
-   "url": "https://t.me/OSINTWarfare/9350",
+   "id": "ae4ecbbc25a299cd2eaaca833a0a0226",
+   "url": "https://t.me/MenchOsint/2077",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🚫\n🇮🇱\n⚡️\n4 missiles struck Israel this morning; but this is located in the West Bank, near the fence with Israel\n@MenchOsint",
+   "timestamp": "2027-01-02T10:19:27+00:00",
+   "has_media": true
+  },
+  {
+   "id": "21abb7ea97409824699347a83a0e1e9f",
+   "url": "https://t.me/warmonitors/47360",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡️\nAirstrikes on Iran\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2027-01-02T10:19:24+00:00",
+   "has_media": true
+  },
+  {
+   "id": "e74fa7e8cdee5a102caf844a7383af7e",
+   "url": "https://t.me/TerrorAlarm/132",
+   "source": "telegram",
+   "channel": "terroralarm",
+   "text": "Iraq is an Iranian proxy.",
+   "timestamp": "2027-01-02T10:06:48+00:00",
+   "has_media": false
+  },
+  {
+   "id": "26512d0368f16dd4821b6e8658e42d37",
+   "url": "https://t.me/MenchOsint/2076",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🚫\n🇺🇸\n🇮🇱\n🇸🇦\n🇮🇶\n🇦🇪\n🇰🇼\n🇯🇴\n🇶🇦\n🇧🇭\n⚡️\nMap update based on Iranian Statements only, 08h00 UTC.\nMany targets, will have to check Satellite imagery in the coming days.\n@MenchOsint",
+   "timestamp": "2027-01-02T10:03:39+00:00",
+   "has_media": true
+  },
+  {
+   "id": "569ac07d8dc4bc04f39cfc51c3fecf21",
+   "url": "https://t.me/OSINTWarfare/9392",
    "source": "telegram",
    "channel": "OSINTWarfare",
-   "text": "🇺🇸\n❌\n🇮🇷\n— Iran’s Atomic Energy Organization has confirmed that U.S. airstrikes targeted the Fordow Fuel Enrichment Plant, which U.S. President Donald Trump previously claimed had been completely destroyed.",
-   "timestamp": "2027-01-02T03:15:10+00:00",
+   "text": "🇮🇷\n⚡️\n— Former Iranian Minister of Science, Research and Technology Kamran Daneshjoo was killed alongside his wife and child during overnight U.S. and Israeli airstrikes on Iran, according to Iranian state media and an official condolence statement issued Saturday by current Science Minister Hossein Simaei Sarraf.\nDaneshjoo, who served as science minister from 2009 to 2013 under former President Mahmoud Ahmadinejad, was a mechanical engineering professor at the Iran University of Science and Technology and previously held senior defense aerospace and satellite research posts. Long regarded as a key figure linked to Iran's nuclear and missile development programs, he had been under European Union and U.S. sanctions since 2011.",
+   "timestamp": "2027-01-02T10:03:02+00:00",
+   "has_media": true
+  },
+  {
+   "id": "f25fbfe351457b614a103f0d04bd26fc",
+   "url": "https://t.me/MenchOsint/2074",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇺🇸\n🇮🇱\n🚫\n🇮🇷\n⚡️\nA U.S. Navy MQ-4C Triton drone (169172, callsign OVRLD01) conducting active tactical surveillance over the Persian Gulf, off the coast of Saudi Arabia.\n@MenchOsint",
+   "timestamp": "2027-01-02T10:00:47+00:00",
+   "has_media": true
+  },
+  {
+   "id": "4af71486f64249c2a60d493806158a40",
+   "url": "https://t.me/MenchOsint/2073",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🚫\n🇯🇴\n🇺🇸\n⚡️\nExplosions in Jordan.\n@MenchOsint",
+   "timestamp": "2027-01-02T09:53:37+00:00",
    "has_media": false
   },
   {
-   "id": "d17288f4b6ad618ea0dd046ad1fe00cf",
-   "url": "https://t.me/OSINTWarfare/9349",
+   "id": "e05b37d6711177256eb7310ea04d2760",
+   "url": "https://t.me/MenchOsint/2071",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇵🇸\n🟢\n🇮🇷\n🚫\n🇺🇸\n🇮🇱\n⚡️\nSpokesperson for the Ezzedine al-Qassam Brigades, \"Abu Ubaida\":\n​\n▪️\nWe extend our hand to our brothers in the Islamic Republic and declare our full solidarity with the Iranian people, who are victims of a Nazi Zionist-American aggression, which is a continuation of the relentless aggressions against Gaza, Lebanon, Syria, and the peoples of our nation. All elements of the nation are called upon today to stand alongside the oppressed, as this aggression will not stop at Iran's borders.\n​\n▪️\nWe are convinced that this criminal act will only increase the strength, resilience, and unity between the people and their leadership in Iran, and that the Iranian forces and the Islamic Revolutionary Guard Corps will teach the aggressors severe lessons. We salute their swift response targeting the entity, within the framework of their legitimate right to self-defense; we call on them to intensify their strikes and avenge the blood of the martyrs of Iran, Gaza, and all victims of war crimes against the peoples of the region.\n​\n▪️\nThe aggressors wanted to start the new year by subjugating Iran and completing their plans to eliminate our nation's forces. They made a mistake, because perhaps this criminal act will help unite the efforts of the sons of the nation and make this year the stage for great changes, which will inflict strategic losses on the powerful and lay the foundations for the liberation of the Al-Aqsa Mosque and Palestine, and for the restoration of the standing and greatness of the Islamic nation.\n@MenchOsint",
+   "timestamp": "2027-01-02T09:51:16+00:00",
+   "has_media": false
+  },
+  {
+   "id": "0ebcc02dd93d2b7a813d64eee9d7b78e",
+   "url": "https://t.me/MenchOsint/2069",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇹🇷\n🇮🇷\n⚡️\nA Turkish Bayraktar TB2 drone (TC-T950) on a surveillance mission near the Iranian border, over Van province.\n@MenchOsint",
+   "timestamp": "2027-01-02T09:47:46+00:00",
+   "has_media": true
+  },
+  {
+   "id": "201ea43a895e025d85e8db58e6893879",
+   "url": "https://t.me/MenchOsint/2068",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🪃\n⚡️\nThe Shahed drones are heading toward their target.\n@MenchOsint",
+   "timestamp": "2027-01-02T09:43:57+00:00",
+   "has_media": true
+  },
+  {
+   "id": "9510fbcf443e2bdc7f337def1dd5f8e3",
+   "url": "https://t.me/MenchOsint/2067",
+   "source": "telegram",
+   "channel": "MenchOsint",
+   "text": "🇮🇷\n🚫\n🇺🇸\n🇮🇱\n⚡️\nIranian media:\nThe U.S. operation aimed at assassinating the heads of the branches of government, the vice president, the commander of the Islamic Revolutionary Guard Corps, and General Radan has failed.\n@MenchOsint",
+   "timestamp": "2027-01-02T09:42:07+00:00",
+   "has_media": false
+  },
+  {
+   "id": "94e3f8966a3f8c1df92704dd91384ef7",
+   "url": "https://t.me/warmonitors/47359",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡️\nMissiles launched from Iran towards central Israel now\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2027-01-02T09:39:22+00:00",
+   "has_media": true
+  },
+  {
+   "id": "6051f64af36215a980d5874a798d6b71",
+   "url": "https://t.me/OSINTWarfare/9391",
    "source": "telegram",
    "channel": "OSINTWarfare",
-   "text": "🇮🇷\n❌\n🇺🇸\n🇮🇱\n— The IRGC Aerospace Force has released footage showing solid-fuel ballistic missiles and Shahed-136 loitering munitions being launched towards Israel and U.S. military bases across the Middle East during the second wave of Operation “Fath-ol-Mobin” (Clear Victory).",
-   "timestamp": "2027-01-02T03:12:35+00:00",
+   "text": "🇺🇸\n⚡️\n— The U.S. military has suspended security support for commercial vessels seeking to cross the Strait of Hormuz following renewed U.S. and Israeli airstrikes on Iran on Saturday, according to a Bloomberg News report citing people involved in regional shipments.\nShipowners were informed that Washington does not recommend transiting the strategic chokepoint, cannot guarantee the safety of vessels or crews, and has provided no timeline for when assistance—which previously included air cover and threat intelligence—will resume.",
+   "timestamp": "2027-01-02T09:38:02+00:00",
    "has_media": true
   },
   {
-   "id": "e48b7f4c1cef32113780980575d3e396",
-   "url": "https://t.me/OSINTWarfare/9347",
+   "id": "2d80691639d22ddf7dc7906c7a7eb7f1",
+   "url": "https://t.me/OSINTWarfare/9390",
    "source": "telegram",
    "channel": "OSINTWarfare",
-   "text": "🇺🇸\n❌\n🇮🇷\n— U.S. Central Command (CENTCOM) has released footage showing U.S. Navy warships launching BGM-109E Tomahawk Land Attack Cruise Missiles (LACMs) during the opening phase of the renewed Operation Epic Fury against Iran.",
-   "timestamp": "2027-01-02T02:54:15+00:00",
+   "text": "🇶🇦\n🇴🇲\n🇮🇷\n⚡️\n— QatarEnergy has suspended all port operations at Ras Laffan and Mesaieed Industrial City until further notice, citing a direct threat to regional ports. All vessels, including oil and gas tankers, have been ordered to leave immediately, while the company stated it is closely monitoring the situation and prioritizing the safety of its employees and operations.\nIn neighboring Oman, authorities at Sohar Port similarly instructed vessels to depart and move into international waters following threats against tankers in the region.\nThe twin measures follow an announcement on Saturday by Iran's Islamic Revolutionary Guard Corps banning oil tankers from berthing at terminals in the Persian Gulf and Gulf of Oman from 5:00 p.m. Tehran time and warning that any facility allowing tankers to dock will be treated as a legitimate military target.",
+   "timestamp": "2027-01-02T09:23:15+00:00",
    "has_media": false
   },
   {
-   "id": "900413dcc23e479d9f68e4e32545e8bf",
-   "url": "https://t.me/MenchOsint/2037",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🚫\n🇶🇦\n🇺🇸\n⚡️\nExplosions in Qatar\n@MenchOsint",
-   "timestamp": "2027-01-02T02:47:42+00:00",
-   "has_media": false
-  },
-  {
-   "id": "75a0dc3cbda46c3ae7cfa5e9ee27b2a3",
-   "url": "https://t.me/MenchOsint/2036",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🚫\n🇮🇱\n⚡️\nFootage bears witness to Iranian attacks against Israël, showing the moments when missiles strike their targets directly.\n@MenchOsint",
-   "timestamp": "2027-01-02T02:41:19+00:00",
-   "has_media": true
-  },
-  {
-   "id": "7a83cbb5c2ca4e0a19ac7ebd98d802e2",
-   "url": "https://t.me/MenchOsint/2035",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🚫\n🇺🇸\n🇮🇱\n⚡️\nMajor General Mohsen Rezaei:\nOur armed forces will deliver harsh strikes against American and Israeli interests and all those participating in the war inside and outside the region.\nWe will teach the enemy a historic lesson it will never forget, and it will be left in a deplorable state.\n@MenchOsint",
-   "timestamp": "2027-01-02T02:39:22+00:00",
-   "has_media": false
-  },
-  {
-   "id": "711d5a8d8e4c681ca5e59e1bc7f9482c",
-   "url": "https://t.me/MenchOsint/2034",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇺🇸\n🇮🇱\n🚫\n🇮🇷\n⚡️\nTrump: We will know within a day or two the fate of Iran's Supreme Leader and the commander of the Islamic Revolutionary Guard Corps (IRGC).\n@MenchOsint",
-   "timestamp": "2027-01-02T02:37:37+00:00",
-   "has_media": false
-  },
-  {
-   "id": "31deafc42df238ffe4297236639ee113",
-   "url": "https://t.me/OSINTWarfare/9345",
+   "id": "bb5faa6b6df4e70e4e969370a272fa88",
+   "url": "https://t.me/OSINTWarfare/9388",
    "source": "telegram",
    "channel": "OSINTWarfare",
-   "text": "🇮🇷\n❌\n🇮🇱\n— CCTV footage shows Israeli air defense interceptors being launched to engage an incoming Iranian ballistic missile over Tel Aviv.",
-   "timestamp": "2027-01-02T02:35:29+00:00",
+   "text": "🇺🇸\n🇮🇱\n❌\n🇮🇶\n— U.S.-Israeli airstrike hit an industrial zone in northern Iraq’s\nKirkuk\n, an oil-rich city bordering the Kurdistan Region,Northern Iraq.",
+   "timestamp": "2027-01-02T09:05:44+00:00",
    "has_media": true
   },
   {
-   "id": "5f1d1185da0ccc7a2b9b55202c45915d",
-   "url": "https://t.me/MenchOsint/2032",
+   "id": "e81cf31b230a77549ed5fc0aabb3b730",
+   "url": "https://t.me/warmonitors/47356",
    "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🚫\n🇸🇦\n🇺🇸\n⚡️\nExplosions in Saudi Arabia\n@MenchOsint",
-   "timestamp": "2027-01-02T02:33:10+00:00",
+   "channel": "WarMonitors",
+   "text": "⚡\nAl Arabiya: Trump publishes a map of strike locations in 27 Iranian provinces\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2027-01-02T08:49:20+00:00",
    "has_media": false
   },
   {
-   "id": "1984e68b31e76c086fd711222ee04a50",
-   "url": "https://t.me/MenchOsint/2028",
+   "id": "fc467f613336918d8bea67f53c7eb2d5",
+   "url": "https://t.me/warmonitors/47357",
    "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🚫\n🇮🇱\n⚡️\nMissiles lunched from Iran to Israël\n@MenchOsint",
-   "timestamp": "2027-01-02T02:27:05+00:00",
-   "has_media": true
+   "channel": "WarMonitors",
+   "text": "⚡\nIraq: Al-Mayadeen correspondent: Explosions heard in the desert near Samawah, the center of Muthanna province in the south of the country.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2027-01-02T08:49:20+00:00",
+   "has_media": false
   },
   {
-   "id": "608708889424aa3cd6b4a7485fc71e85",
-   "url": "https://t.me/MenchOsint/2027",
+   "id": "c91e320476fb406c047e82deb6cfed1a",
+   "url": "https://t.me/warmonitors/47358",
    "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇱\n🇺🇸\n🚫\n🇮🇷\n⚡️\nEvacuation warning issued by the Israeli military for residents living near Iranian military and nuclear facilities.\n@MenchOsint",
-   "timestamp": "2027-01-02T02:20:13+00:00",
-   "has_media": true
+   "channel": "WarMonitors",
+   "text": "⚡\nAl-Hadath correspondent: Explosions in the capital, Baghdad\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2027-01-02T08:49:20+00:00",
+   "has_media": false
   },
   {
-   "id": "7e0df314f639e1fc79a8f4d29e6083c7",
-   "url": "https://t.me/MenchOsint/2026",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🚫\n🇮🇱\nIran missiles in sky of Israël\n@MenchOsint",
-   "timestamp": "2027-01-02T02:18:31+00:00",
-   "has_media": true
-  },
-  {
-   "id": "ecb77de52812ba1c6f59d1a74145632f",
-   "url": "https://t.me/OSINTWarfare/9344",
+   "id": "daed8a067cd2802e464cbcd0e1352914",
+   "url": "https://t.me/OSINTWarfare/9385",
    "source": "telegram",
    "channel": "OSINTWarfare",
-   "text": "🇮🇷\n❌\n🇮🇱\n—  Alerts in Central & Northern Israel",
-   "timestamp": "2027-01-02T02:16:09+00:00",
+   "text": "🇺🇸\n🇮🇱\n❌\n🇮🇶\n— U.S.-Israeli airstrikes have targeted Popular Mobilization Forces (PMF) positions in northwestern Iraq's Nineveh Governorate.",
+   "timestamp": "2027-01-02T08:45:40+00:00",
    "has_media": true
   },
   {
-   "id": "8a63787077e7c6d7aa566eac1cf8f24a",
-   "url": "https://t.me/MenchOsint/2023",
+   "id": "9db49748a6450059ecfb1263862d957a",
+   "url": "https://t.me/warmonitors/47355",
    "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "Iran's Red Crescent stated that 27 out of 31 Iranian regions have been hit by US/Israeli airstrikes so far tonight.",
-   "timestamp": "2027-01-02T02:13:26+00:00",
+   "channel": "WarMonitors",
+   "text": "⚡\nIsraeli military: More than 200 aircraft attacked hundreds of military targets across Iran\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2027-01-02T08:39:20+00:00",
    "has_media": false
   },
   {
-   "id": "9b1f7767227f88b647aa4b2e2f6a6f39",
-   "url": "https://t.me/MenchOsint/2021",
+   "id": "ab3de092ad6f1ff797884da5b917d1ff",
+   "url": "https://t.me/warmonitors/47354",
    "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🚫\n🇮🇱\n⚡️\nMissiles lunched from Iran to Israël\n@MenchOsint",
-   "timestamp": "2027-01-02T02:11:46+00:00",
+   "channel": "WarMonitors",
+   "text": "⚡️\nReports from Iran indicate an explosion at a petrochemical plant in Shazand, in the western part of the country.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2027-01-02T08:34:21+00:00",
    "has_media": true
   },
   {
-   "id": "8897270b8fd864ce19f47296d418da61",
-   "url": "https://t.me/MenchOsint/2020",
+   "id": "a1e5639094ad8a99cb466595e285ec6e",
+   "url": "https://t.me/warmonitors/47352",
    "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🚫\n🇺🇸\n🇮🇱\n⚡️\nLatest photo of Dr. Saïd Jalili, taken this evening at Imam Hussein Square.\nCredit By\n@Iranian_Militarism\n@MenchOsint",
-   "timestamp": "2027-01-02T02:09:22+00:00",
+   "channel": "WarMonitors",
+   "text": "⚡\nSaudi Arabia: Early warning system activated in Dammam and Khobar, in the east of the country.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2027-01-02T08:34:20+00:00",
+   "has_media": false
+  },
+  {
+   "id": "3f2f276f99652be4a33cabe6946437cd",
+   "url": "https://t.me/warmonitors/47353",
+   "source": "telegram",
+   "channel": "WarMonitors",
+   "text": "⚡️\nUS CENTCOM has released footage showing the attack using a GBU-43 MOAB “Mother of All Bombs” on Iran\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
+   "timestamp": "2027-01-02T08:34:20+00:00",
    "has_media": true
   },
   {
-   "id": "50c035ebdda0d97686d9c153593ac95f",
-   "url": "https://t.me/MenchOsint/2019",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "The entire Middle East is being targeted.\nIt should be noted that Iran's missile cities are operating with full autonomy in both functionality and targeting.",
-   "timestamp": "2027-01-02T02:06:14+00:00",
-   "has_media": false
-  },
-  {
-   "id": "4b601b19dfe7ed607a53b6434b7be225",
-   "url": "https://t.me/MenchOsint/2018",
-   "source": "telegram",
-   "channel": "MenchOsint",
-   "text": "🇮🇷\n🚫\n🇴🇲\n🇺🇸\n⚡️\nExplosions in Oman\n@MenchOsint",
-   "timestamp": "2027-01-02T02:04:39+00:00",
-   "has_media": false
-  },
-  {
-   "id": "2c1170b36ea38cfaa7a384cd1485353f",
-   "url": "https://t.me/OSINTWarfare/9343",
+   "id": "d9348ab658f09fe9a79d54ae76a4f70f",
+   "url": "https://t.me/OSINTWarfare/9377",
    "source": "telegram",
    "channel": "OSINTWarfare",
-   "text": "🇮🇷\n❌\n🇺🇸\n— The Islamic Republic of Iran Army has released footage showing the launch of Arash-2 loitering munitions targeting U.S. military bases across the Middle East.",
-   "timestamp": "2027-01-02T02:01:19+00:00",
+   "text": "🇺🇸\n🇮🇱\n❌\n🇮🇶\n— NOW : U.S. and Israeli forces carried out an airstrike in Karbala, central Iraq.",
+   "timestamp": "2027-01-02T07:48:22+00:00",
+   "has_media": true
+  },
+  {
+   "id": "1dc49205cb4b781640a96f9d10f150e9",
+   "url": "https://t.me/OSINTWarfare/9376",
+   "source": "telegram",
+   "channel": "OSINTWarfare",
+   "text": "🇮🇶\n🇺🇸\n⚡️\n— Footage shows the moment a Shahed one-way attack (OWA) drone targeted the U.S. Embassy compound in Baghdad's Green Zone.",
+   "timestamp": "2027-01-02T07:12:07+00:00",
    "has_media": true
   },
   {
@@ -208,15 +334,6 @@
    "text": "The US has dropped the “Mother of All Bombs” (MOAB), its largest non-nuclear bomb, on Iran for the first time.",
    "timestamp": "2027-01-02T01:49:03+00:00",
    "has_media": true
-  },
-  {
-   "id": "e461bf4830fd275f94ef6b3c07410214",
-   "url": "https://t.me/OSINTWarfare/9342",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇷\n❌\n🇮🇱\n— So far, Iran has launched more than 60 ballistic missiles at Israel alone.",
-   "timestamp": "2027-01-02T01:46:55+00:00",
-   "has_media": false
   },
   {
    "id": "4e001a6c0d975814464f416f68f6d107",
@@ -234,15 +351,6 @@
    "channel": "WarMonitors",
    "text": "⚡️\nWest Tehran\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2027-01-02T01:39:04+00:00",
-   "has_media": true
-  },
-  {
-   "id": "c2f0d5bcc74449db8ff2f94cd7731909",
-   "url": "https://t.me/OSINTWarfare/9341",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇷\n❌\n🇮🇱\n— Footage filmed from Nablus approximately an hour ago shows the impact of an Iranian ballistic missile in central Israel.",
-   "timestamp": "2027-01-02T01:34:46+00:00",
    "has_media": true
   },
   {
@@ -273,24 +381,6 @@
    "has_media": false
   },
   {
-   "id": "6fbed5f6af5df3fe5d31218440fd1e6a",
-   "url": "https://t.me/OSINTWarfare/9340",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇸\n❌\n🇮🇶\n— Reports of U.S. airstrikes targeting the headquarters of the 17th Brigade (Saraya al-Jihad) of Iraq's Popular Mobilization Forces (PMF) in Akashat, Al-Anbar Governorate.",
-   "timestamp": "2027-01-02T01:28:21+00:00",
-   "has_media": false
-  },
-  {
-   "id": "da9dba801dfc521b0e78d2683edb764e",
-   "url": "https://t.me/OSINTWarfare/9339",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇷\n❌\n🇺🇸\n🇮🇱\n— The IRGC Aerospace Force has released footage showing ballistic missiles and Shahed-136 loitering munitions being launched towards Israel and U.S. military bases across the Middle East.",
-   "timestamp": "2027-01-02T01:26:21+00:00",
-   "has_media": false
-  },
-  {
    "id": "ab46c549a3ca9c45ffd86a9367e6c17a",
    "url": "https://t.me/warmonitors/47345",
    "source": "telegram",
@@ -306,15 +396,6 @@
    "channel": "WarMonitors",
    "text": "⚡\nIsraeli Army Radio: We attempted to target Mojtaba Khamenei and Ahmad Vahidi; we await the results.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2027-01-02T01:24:03+00:00",
-   "has_media": false
-  },
-  {
-   "id": "2379de749a4d57f9889b9756ba104c6f",
-   "url": "https://t.me/OSINTWarfare/9338",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇮🇱\n❌\n🇮🇷\n— Israeli Army Radio reports that the Israeli security establishment is working to assess the outcome of operations targeting senior Iranian officials.",
-   "timestamp": "2027-01-02T01:21:38+00:00",
    "has_media": false
   },
   {
@@ -345,102 +426,12 @@
    "has_media": false
   },
   {
-   "id": "13f951df31f0ac02b12cf88ba4ed34e4",
-   "url": "https://t.me/OSINTWarfare/9337",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇸\n🇮🇱\n❌\n🇮🇷\n— Multiple U.S.-Israeli airstrikes targeted Sharifabad in Iran's Tehran Province.",
-   "timestamp": "2027-01-02T01:17:50+00:00",
-   "has_media": true
-  },
-  {
    "id": "66b3c2cf8d950fe9d6b062aa7a3d5e4e",
    "url": "https://t.me/warmonitors/47341",
    "source": "telegram",
    "channel": "WarMonitors",
    "text": "⚡\nIsraeli military official says regime change is not the goal of the renewed US-Israeli operations against Iran.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
    "timestamp": "2027-01-02T01:14:18+00:00",
-   "has_media": false
-  },
-  {
-   "id": "5537528832419d72cc0d2287ca6ac2ab",
-   "url": "https://t.me/OSINTWarfare/9335",
-   "source": "telegram",
-   "channel": "OSINTWarfare",
-   "text": "🇺🇸\n🇮🇱\n❌\n🇮🇷\n— Footage shows the aftermath of a U.S.-Israeli strike on Chabahar in southeastern Iran.",
-   "timestamp": "2027-01-02T01:08:20+00:00",
-   "has_media": true
-  },
-  {
-   "id": "b3be9ba362595279b6734a28c577d225",
-   "url": "https://t.me/warmonitors/47338",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡️\nEarlier tonight, massive salvo of Iranian missiles\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2027-01-02T01:04:02+00:00",
-   "has_media": true
-  },
-  {
-   "id": "8fdfddaaf0ff2d082190a2fffb8805b0",
-   "url": "https://t.me/warmonitors/47339",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡️\n#BREAKING\nIranian missiles towards Tel Aviv now\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2027-01-02T01:04:02+00:00",
-   "has_media": true
-  },
-  {
-   "id": "8043acc1ec77a1a9fef83001ea03bcdb",
-   "url": "https://t.me/warmonitors/47340",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\n#BREAKING\nCNN reports that the US used the mother of all bombs in attacks on Iran\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2027-01-02T01:04:02+00:00",
-   "has_media": false
-  },
-  {
-   "id": "79d3b1636efc334b440e9272236888b3",
-   "url": "https://t.me/warmonitors/47337",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nIran's Revolutionary Guard: We carried out the first wave of missile and drone strikes\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2027-01-02T00:59:02+00:00",
-   "has_media": false
-  },
-  {
-   "id": "a78fad48da65694d2492e85bdd74f62e",
-   "url": "https://t.me/warmonitors/47332",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nUS Central Command: Iranian civilians should stay inside their homes and away from Revolutionary Guard elements.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2027-01-02T00:54:01+00:00",
-   "has_media": false
-  },
-  {
-   "id": "cfdcc754e719f104ffbc8accab6a3cbf",
-   "url": "https://t.me/warmonitors/47333",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nIsraeli media: 40 people injured while heading to shelters in Israel\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2027-01-02T00:54:01+00:00",
-   "has_media": false
-  },
-  {
-   "id": "299027b5fdf33d92e9513f190248d1ab",
-   "url": "https://t.me/warmonitors/47334",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nUS Secretary of Defense: We carried out precision strikes using missiles, aircraft, and drones against the Revolutionary Guard.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2027-01-02T00:54:01+00:00",
-   "has_media": false
-  },
-  {
-   "id": "c5e0b50246ccd16933c54195c49eb331",
-   "url": "https://t.me/warmonitors/47335",
-   "source": "telegram",
-   "channel": "WarMonitors",
-   "text": "⚡\nIran's Revolutionary Guard: The enemy targeted various regions of the country and failed to achieve its malicious goals.\n💧\nRainbet.com\nthe #1 Non-KYC Crypto Casino & Sportsbook\n@rainbetcom\n+18",
-   "timestamp": "2027-01-02T00:54:01+00:00",
    "has_media": false
   },
   {
@@ -523,24 +514,6 @@
    "text": "Multiple explosions heard in Iranian city of Mashhad.",
    "timestamp": "2027-01-01T22:15:15+00:00",
    "has_media": false
-  },
-  {
-   "id": "01bc0f71c4ed4387ebbadca3881bf8a1",
-   "url": "https://t.me/TerrorAlarm/113",
-   "source": "telegram",
-   "channel": "terroralarm",
-   "text": "Just in: Saudi intelligence has reportedly foiled an assassination plot targeting Iraq PM in Mecca.\nAuthorities believe the suspect is linked to the Iran-backed Houthis and the IRGC.\nSaudi officials have been ordered not to release details about the incident.",
-   "timestamp": "2026-12-31T22:22:56+00:00",
-   "has_media": true
-  },
-  {
-   "id": "9a04f107fe50bde865801cd9eea26eb3",
-   "url": "https://t.me/TerrorAlarm/112",
-   "source": "telegram",
-   "channel": "terroralarm",
-   "text": "Turkey may eventually secure its coveted F-35s. Yet, much like Pakistan’s nuclear deterrent, possession does not equal unrestrained autonomy. Through sustainment, software, and supply chains, the ultimate operational \"kill switch\" remains firmly in the hands of the Free World\n🇮🇱\n🇺🇸\n.",
-   "timestamp": "2026-12-31T18:36:03+00:00",
-   "has_media": true
   },
   {
    "id": "0a4f7194e1c5d8c916bb2bc08b02ae91",
